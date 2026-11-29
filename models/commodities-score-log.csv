@@ -59,7 +59,7 @@ month,commodity,price_usd,oscillator,valuation,timing,filter,coverage,live,signa
 2026-08,ALUMINIUM,3251.0,60.6,94.6,35.9,56.4,0.9,8/9,HOLD,reconstructed (approx.): prices/macro copied from gold-input
 2026-09,ALUMINIUM,3283.0,61.4,94.7,37.7,56.3,0.9,8/9,HOLD,reconstructed (approx.): prices/macro copied from gold-input
 2026-10,ALUMINIUM,3061.0,51.4,87.6,26.9,43.2,1.0,9/9,HOLD,reconstructed (approx.): prices/macro copied from gold-input
-2026-11,ALUMINIUM,2786.0,43.8,78.5,23.1,29.7,1.0,9/9,ACCUMULATE,live run 21-Nov-2026 (month in progress). Shared with gold m
+2026-11,ALUMINIUM,2822.25,45.3,80.3,24.2,31.4,1.0,9/9,ACCUMULATE,live run 21-Nov-2026 (month in progress). Shared with gold m
 2022-11,BRENT,85.4,43.2,65.7,20.1,55.7,0.57,6/11,ACCUMULATE,reconstructed (approx.): prices/macro copied from gold-input
 2022-12,BRENT,85.9,42.6,66.7,20.3,50.4,0.57,6/11,ACCUMULATE,reconstructed (approx.): prices/macro copied from gold-input
 2023-01,BRENT,84.5,43.1,63.3,28.1,41.7,0.63,7/11,ACCUMULATE,reconstructed (approx.): prices/macro copied from gold-input

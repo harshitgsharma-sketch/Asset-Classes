@@ -1,5 +1,5 @@
 {
- "prices_at": "2026-11-28T02:31:31+00:00",
+ "prices_at": "2026-11-29T02:30:30+00:00",
  "items": {
   "GOLD": {
    "month": "2026-11",
@@ -62,16 +62,16 @@
   "BTC": {
    "month": "2026-11",
    "official_recomputed": 27.1,
-   "score": 28.3,
+   "score": 27.8,
    "buckets": {
-    "Valuation": 12.5,
-    "Timing": 19.5,
+    "Valuation": 11.8,
+    "Timing": 19.0,
     "Filter": 79.1
    },
    "prices": {
     "btc_usd": [
      58027.0,
-     60102.0
+     59286.0
     ],
     "usdinr": [
      93.55,
