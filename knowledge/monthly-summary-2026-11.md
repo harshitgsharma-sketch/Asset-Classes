@@ -4,7 +4,7 @@ Written by the board from the 2026-11-19 model run. Not investment advice: the a
 
 ## In one line
 
-This month: market mood **18/100 (fearful)**; **8** readings changed band; **15** in Buy or Strong buy, **11** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
+This month: market mood **18/100 (fearful)**; **7** readings changed band; **15** in Buy or Strong buy, **11** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
 
 ## Asset classes
 
@@ -20,31 +20,30 @@ This month: market mood **18/100 (fearful)**; **8** readings changed band; **15*
 | Silver | Commodities | Accumulate (48.5) | **Buy** (34.5) |
 | Bitcoin | Crypto | Accumulate (39.9) | **Buy** (27.1) |
 | Zinc | Commodities | Trim (73.3) | **Hold** (63.2) |
-| Aluminium | Commodities | Hold (51.4) | **Accumulate** (44.5) |
+| Iron ore | Commodities | Buy (28.7) | **Strong buy** (19.6) |
 | Nifty 50 | Indian equities | Accumulate (45.0) | **Hold** (51.3) |
-| Iron ore | Commodities | Strong buy (19.6) | **Buy** (21.7) |
 | Natural gas | Commodities | Buy (34.3) | **Accumulate** (35.8) |
 
 ## Cheapest readings (score 35 or lower)
 
-- **Iron ore** (Commodities): 21.7, Buy
-- **Ethereum** (Crypto): 23.8, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Iron ore** (Commodities): 19.6, Strong buy
+- **Ethereum** (Crypto): 22.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 24.5, Buy · Park new money here
+- **Solana** (Crypto): 25.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 27.1, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 27.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
-- **XRP** (Crypto): 28.1, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 28.8, Buy · Enter in 3 tranches over ~6 m
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
 - **RBI Floating Rate Savings Bond 2020 (T), 7-yr** (Fixed income): 29.3, Buy · Buy floating
 
 ## Buy in stages rather than at once
 
-- **Ethereum** (Crypto): 23.8, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 22.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 25.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 27.1, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 27.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
-- **XRP** (Crypto): 28.1, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 28.8, Buy · Enter in 3 tranches over ~6 m
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
 - **Ibovespa** (International): 33.2, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
