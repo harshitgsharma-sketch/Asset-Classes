@@ -177,6 +177,23 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "bravos-research-channel",
+      "title": "Bravos Research: macro signals for stocks, gold, bonds and Bitcoin (channel study)",
+      "file": "bravos-research-channel.md",
+      "source": "Bravos Research (YouTube)",
+      "source_url": "https://www.youtube.com/@bravosresearch",
+      "added": "2026-12-05",
+      "tags": [
+        "credit spreads",
+        "liquidity",
+        "PMI",
+        "breadth",
+        "Dow-to-gold",
+        "channel study"
+      ],
+      "pinned": false
     }
   ]
 }

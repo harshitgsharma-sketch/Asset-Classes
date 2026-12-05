@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 5 · **Built:** 4 (1 flag, 2 scored, 1 display) · **Checked against data:** 1
+**Open candidates:** 9 · **Built:** 4 (1 flag, 2 scored, 1 display) · **Checked against data:** 1
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -20,6 +20,20 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-05: [Bravos Research channel study](bravos-research-channel.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 28 | **Nifty-to-gold ratio** (INR version of Dow-to-gold) against its own history | **Board: candidate (checked against data)** | Asset-class model: a relative-value indicator on the Nifty and gold rows (cheap side of one is the rich side of the other); shown first as display-only in both panels | Passes tests 1–3, data already fetched daily. Back-check 2005–2026: ratio in its bottom third → Nifty beat gold by a median +33% over 12 months and +51% over 3 years; top third → −6% and +1%. Today: 11th percentile (Nifty cheap vs gold). Blocker: only about two cycles, so ship as display first and decide the weight after review. **Would change scores if weighted.** |
+| 29 | **Change in US HY spread** (3–6 month widening), not just its level | **Board: candidate** | Nifty 50 i18 and the global-indices T3 block: add a rate-of-change input next to the level | The level (6.0 → 2.5%) is already scored; the channel's point is that credit *moves first*. FRED series is free and daily. Blocker: back-test widening episodes against Nifty and global indices; check it adds to the level and to DXY. |
+| 30 | **PMI direction for duration** (falling PMI → long bonds rally) | **Board: candidate** | Fixed-income model, Timing bucket for long G-secs and gilt funds | The fixed-income model has no growth input today; India manufacturing PMI is already collected for Nifty i28, so no new source. Blocker: test 3- and 6-month PMI change against 10-yr G-sec yield changes since 2012. |
+| 31 | **Narrow rally:** index near a high while under 35–40% of members are above their 50-day average | **Board: candidate** | Nifty 50 and sector euphoria vetoes, as a flag next to the parabolic check | The vetoes catch broad euphoria (≥80–85% above 200-DMA), not a narrow top. Blocker: Nifty #9 breadth feed is still missing; needs member-level daily prices (the stocks model has the Nifty 50 names). |
+| 32 | Global liquidity (US + China + euro area + Japan M2 in USD) instead of US M2, and a gold-vs-liquidity divergence flag | **Already covered (partly) / knowledge** | Gold model #10 (gold per $1T US M2), #15 US M2 YoY | US M2 is a fair proxy; a four-bloc series needs several central-bank sources each month (fails test 4 for now). |
+| 33 | Big equity bottoms need HY spread near 10% and rising unemployment | **Already covered** | Nifty i18 cheap anchor 6.0% | A 10% anchor would rarely fire for India; the existing scale is kept. |
+| 34 | Bitcoin long-term vs short-term holder supply | **Already covered (roadmap)** | BTC model roadmap item 2 (STH cost basis) | Blocked on a free on-chain history source, as before. |
+| 35 | Small-cap turn from under- to outperformance as a buy signal | **Already covered** | Sectors model C8 (contrarian relative strength) and size rotation | Our momentum test (#10) found the contrarian reading right for India. |
+| 36 | Bank lending standards, corporate yield curve, hyperscaler CDS, dollar breakout, "monetary reset" | **Knowledge only** | — | US-specific series with no Indian equivalent, already scored elsewhere (DXY), or narrative. |
 
 ## Research batch, 2026-11-22: desk research on sector investing
 
