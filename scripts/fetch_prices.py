@@ -69,7 +69,8 @@ if __name__ == '__main__':
     # model S4). Only new months are downloaded, so on most days this does nothing; the
     # sectors model picks up a new month on the next run.
     import subprocess, sys
-    for script in ('fetch_parabolic.py', 'fetch_amfi_thematic.py'):
+    # And the Nifty-to-gold ratio (data/nifty_gold.json, display only, backlog #28).
+    for script in ('fetch_parabolic.py', 'fetch_amfi_thematic.py', 'fetch_nifty_gold.py'):
         try:
             subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', script)], timeout=600)
         except Exception as e:

@@ -27,17 +27,21 @@ Every video makes one macro chart the hero and reads the market through it. The 
 
 ## What we checked: Nifty-to-gold ratio (an INR version of Dow-to-gold)
 
-Nifty 50 total return index ÷ gold in INR, monthly, Jan 2005 to Sep 2026 (205 months, NSE TRI and Yahoo gold and USD/INR). Each month is placed in its **own past-only** percentile (at least 5 years of history), then we look at how the Nifty did against gold afterwards.
+Nifty 50 total return index ÷ gold in INR, month-end, Jan 2005 to Dec 2026 (264 months; NSE TRI, Yahoo gold and USD/INR daily closes). Each month is placed in its **own past-only** percentile (at least 5 years of history), then we look at how the Nifty did against gold afterwards.
 
 | Ratio percentile | Next 12 months | Next 3 years | Next 5 years |
 |---|---|---|---|
-| Bottom third (Nifty cheap vs gold) | +33% (Nifty ahead 91% of the time) | +51% (100%) | +61% (87%) |
-| Middle third | +14% (76%) | +21% (72%) | +17% (69%) |
-| Top third (Nifty rich vs gold) | −6% (39%) | +1% (52%) | +9% (67%) |
+| Bottom third (Nifty cheap vs gold) | +15% (Nifty ahead 62% of the time) | +39% (76%) | +47% (96%) |
+| Middle third | +16% (60%) | +25% (88%) | +26% (79%) |
+| Top third (Nifty rich vs gold) | −6% (38%) | −5% (43%) | −1% (45%) |
 
-Figures are median log-return gaps, Nifty TRI minus gold INR. **Today (Sep 2026):** the ratio is in the 11th percentile of its 2005–2026 range: the Nifty is cheap against gold. Peak Dec 2007, trough Nov 2011.
+Figures are median log-return gaps, Nifty TRI minus gold INR. **Today (Dec 2026):** the ratio is at the 23rd percentile of its past: the Nifty is cheap against gold, though less so than in March 2026 (5th). Peak Oct 2007, trough Nov 2011.
 
-**Caveat:** about two full cycles, overlapping windows, and the cheap months bunch in 2011–13 and 2025–26. Strong direction, weak sample. Script: scratch test only; to be moved to `scripts/research/` if built.
+The signal is in the **rich** side: when the Nifty was expensive against gold it lagged gold over every horizon; when it was cheap or middling it led, more so over 3–5 years than over one. A first quick test on gappy monthly data overstated the 12-month edge (+33%); these are the corrected figures.
+
+**Caveat:** about two full cycles and overlapping windows. Strong direction, weak sample.
+
+**Built (display only), 2026-12-05:** `scripts/fetch_nifty_gold.py` recomputes this daily (`data/nifty_gold.json`), and the Nifty 50 and gold panels show it under "Nifty vs gold". It does not change any score.
 
 ## What it means for the board
 
