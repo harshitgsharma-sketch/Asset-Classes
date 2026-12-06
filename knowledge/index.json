@@ -179,6 +179,24 @@
       "pinned": false
     },
     {
+      "slug": "in-the-money-zerodha-channel",
+      "title": "In The Money by Zerodha: backtests on Indian markets (channel study)",
+      "file": "in-the-money-zerodha-channel.md",
+      "source": "In The Money by Zerodha (YouTube)",
+      "source_url": "https://www.youtube.com/@InTheMoneybyZerodha",
+      "added": "2026-12-06",
+      "tags": [
+        "backtests",
+        "FII/DII flows",
+        "dual momentum",
+        "52-week high",
+        "IPOs",
+        "seasonality",
+        "channel study"
+      ],
+      "pinned": false
+    },
+    {
       "slug": "hedge-fund-explained-channel",
       "title": "Hedge Fund Explained: reading a stock like an analyst (channel study)",
       "file": "hedge-fund-explained-channel.md",

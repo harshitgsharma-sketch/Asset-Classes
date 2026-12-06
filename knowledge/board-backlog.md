@@ -23,6 +23,16 @@ Everything else is blocked on data.
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
 
+## Week of 2026-12-06: [In The Money by Zerodha channel study](in-the-money-zerodha-channel.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 58 | Daily FII and DII flows show no edge over 15 years; DII ownership has passed FII ownership | **Adds evidence to #39** | Nifty #10 (3-m FII flow, W 9.0) | Their test used a one-week horizon, ours uses 3 months, so #39's split-sample test is still needed before cutting the weight. The evidence now leans towards down-weighting. |
+| 59 | New 52-week closing highs: 1-yr median +16.6%, 5-yr +78.4%, 65–78% positive (Nifty 750, 2016–26) | **Already covered (stocks roadmap v1.2)** | Stocks model, a momentum measure next to the falling-knife leg | Indian evidence for the planned measure. It conflicts with the contrarian sector C8 only at the index level, where our own test applies. |
+| 60 | Dual momentum (Nifty vs gold vs cash) as a timing tool | **Already covered / knowledge** | Our trend-rule test (#47); Nifty-to-gold display (#28) | Cuts drawdowns, not returns; their test window had no crash. |
+| 61 | IPO wave counts (104 mainboard IPOs in 2025), listing-day gains, winner's curse | **Already covered** | Nifty #32 primary issuance (feed missing), sectors IPO and SME froth | Annual counts are useful for building #32's history. |
+| 62 | Index inclusion and exclusion trades, sub-sector seasonality, overnight drift, bear-market definitions, regimes, Fibonacci, index construction | **Knowledge only** | — | Trading-horizon effects or concepts; outside the board's 5-year entry/exit job. |
+
 ## Week of 2026-12-06: [Hedge Fund Explained channel study](hedge-fund-explained-channel.md)
 
 | # | Idea | Decision | Where it would go | Why / blocker |
@@ -50,7 +60,7 @@ No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select
 |---|---|---|---|---|
 | 37 | **Splice the Nifty P/B series** across NSE's Sep-2023 standalone → consolidated switch | **Built, 2026-12-06** (approved) | See Built | P/B fell 21% in Sep 2023 while the TRI rose 2%. On raw history today's 3.11 is at the 17th percentile; on the spliced series it is at the 62nd. The current 2.2 → 4.2 anchors score it about 45, leaning cheap by roughly 10–15 points. Effect on the oscillator is under 1 point (W 5.1). |
 | 38 | **SIP stoppage ratio** (SIP closures ÷ new registrations) as a contrarian capitulation gauge | **Board: candidate** | Nifty 50 Timing bucket, next to #24 (equity MF net inflows); also the size indices | Retail giving up (ratio above 100%) is a sentiment extreme that #24's rupee inflows don't show. AMFI publishes it monthly (free), and `fetch_amfi_thematic.py` already reads the AMFI report. Blocker: build a history back to about 2016 and test it against 12-month Nifty and Smallcap 250 returns. |
-| 39 | **DII buying now absorbs FII selling** (₹19.2L cr DII vs −₹10L cr FII over 36 months) | **Board: candidate** | Nifty 50 #10: test whether the 3-month FII flow still predicts returns since 2021, and whether net institutional flow (FII + DII) or FII flow ÷ DII flow works better | If FII flow has lost its signal, #10 (W 9.0) is over-weighted. Blocker: monthly DII flow history (NSE provisional data) and a split-sample test before and after 2021. |
+| 39 | **DII buying now absorbs FII selling** (₹19.2L cr DII vs −₹10L cr FII over 36 months) | **Board: candidate** | Nifty 50 #10: test whether the 3-month FII flow still predicts returns since 2021, and whether net institutional flow (FII + DII) or FII flow ÷ DII flow works better | If FII flow has lost its signal, #10 (W 9.0) is over-weighted (Zerodha's 15-year test found no edge in daily flows: see #58). Blocker: monthly DII flow history (NSE provisional data) and a split-sample test before and after 2021. |
 | 40 | Earnings upgrades vs downgrades, earnings breadth | **Already covered** | Nifty #7 (3-m EPS revisions), falling-knife veto | No change. |
 | 41 | "Real correction" = price + time + valuation (EPS growth while price is flat) | **Already covered** | Own-history P/E in the Valuation buckets; #20 drawdown and years-below display | A flat index with rising EPS already shows up as a lower P/E percentile. |
 | 42 | RBI hike cycles hurt only when earnings are weak | **Already covered / knowledge** | Nifty #3 (expected repo change), #26 EPS growth | Five episodes are too few for an interaction rule. |
