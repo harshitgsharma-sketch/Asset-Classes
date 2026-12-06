@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 8 · **Built:** 5 (1 flag, 2 scored, 2 display) · **Checked against data:** 1
+**Open candidates:** 10 · **Built:** 5 (1 flag, 2 scored, 2 display) · **Checked against data:** 2 (one fix awaiting OK: #37)
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -21,6 +21,21 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-06: [Yadnya and Parimal Ade channel study](yadnya-parimal-ade-channels.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 37 | **Splice the Nifty P/B series** across NSE's Sep-2023 standalone → consolidated switch | **Checked against data: fix proposed, needs OK** (moves a live score) | Nifty 50 #23: rescale pre-Sep-2023 P/B by 3.46 ÷ 4.40 and re-anchor to about 2.35 → 3.9 (spliced 10th–90th percentile), or score it as an own-history percentile on the spliced series | P/B fell 21% in Sep 2023 while the TRI rose 2%. On raw history today's 3.11 is at the 17th percentile; on the spliced series it is at the 62nd. The current 2.2 → 4.2 anchors score it about 45, leaning cheap by roughly 10–15 points. Effect on the oscillator is under 1 point (W 5.1). |
+| 38 | **SIP stoppage ratio** (SIP closures ÷ new registrations) as a contrarian capitulation gauge | **Board: candidate** | Nifty 50 Timing bucket, next to #24 (equity MF net inflows); also the size indices | Retail giving up (ratio above 100%) is a sentiment extreme that #24's rupee inflows don't show. AMFI publishes it monthly (free), and `fetch_amfi_thematic.py` already reads the AMFI report. Blocker: build a history back to about 2016 and test it against 12-month Nifty and Smallcap 250 returns. |
+| 39 | **DII buying now absorbs FII selling** (₹19.2L cr DII vs −₹10L cr FII over 36 months) | **Board: candidate** | Nifty 50 #10: test whether the 3-month FII flow still predicts returns since 2021, and whether net institutional flow (FII + DII) or FII flow ÷ DII flow works better | If FII flow has lost its signal, #10 (W 9.0) is over-weighted. Blocker: monthly DII flow history (NSE provisional data) and a split-sample test before and after 2021. |
+| 40 | Earnings upgrades vs downgrades, earnings breadth | **Already covered** | Nifty #7 (3-m EPS revisions), falling-knife veto | No change. |
+| 41 | "Real correction" = price + time + valuation (EPS growth while price is flat) | **Already covered** | Own-history P/E in the Valuation buckets; #20 drawdown and years-below display | A flat index with rising EPS already shows up as a lower P/E percentile. |
+| 42 | RBI hike cycles hurt only when earnings are weak | **Already covered / knowledge** | Nifty #3 (expected repo change), #26 EPS growth | Five episodes are too few for an interaction rule. |
+| 43 | Stagger lump sums by valuation (9–12 months for large caps, 18–24 for mid and small) | **Already covered** | Model action text ("Enter in 3 tranches…"), the fixed-income stagger veto | The board already turns scores into tranche advice. |
+| 44 | Cyclical P/E trap at peak earnings (NALCO) | **Already covered** | Sectors peak-earnings guard (#19) | Same idea, at stock level. |
+| 45 | US CAPE above 40 and US market cap to GDP of 233% | **Already covered** | Global indices G5 (CAPE z) | No change. |
+| 46 | Rebalance bands (5 pp), yearly review, take the year's target return at highs; gold at 10–15%; factors take turns; behaviour rules | **Knowledge only** | — | Allocation and behaviour rules, not entry/exit signals. The 5-pp band is a useful default for the factors model's planned "Rebalance and SIP engine". |
 
 ## Week of 2026-12-05: [Bravos Research channel study](bravos-research-channel.md)
 
