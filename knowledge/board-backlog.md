@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 10 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 2
+**Open candidates:** 11 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 3
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -22,6 +22,18 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-06: [WeekendInvesting (Alok Jain) channel study](weekendinvesting-alok-jain-channel.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 47 | **Two-rule trend filter** (12-m return above cash, price above 12-m average) as an exit or de-risk signal for equity indices | **Checked against data: model unchanged** | — | NSE TRIs 2006–2026: drawdowns cut by about 40–45%, but the Nifty 50 lost 2.5 pp a year and Midcap 150 3.6 pp. Months below the 12-m average were followed by *higher* Nifty 50 12-m returns (16.9% against 11.3%), which supports the contrarian reading in #4 and C8 for holds of up to 5 years. |
+| 48 | **Small-cap drawdown flag:** Smallcap 250 below its 12-m average and behind cash over 12 months | **Board: candidate (display only)** | Smallcap 250 drawer and the size-rotation panel, next to the parabolic and drawdown checks | The only index where the rule kept return (+0.6 pp) and nearly halved the worst fall (−73% → −39%). Blocker: 48 switches in 20 years and 79 months in cash, so check it after tax before showing it; it should never move a score. |
+| 49 | Small-cap ÷ large-cap ratio at a 5-year high read as "tilt to small caps" | **Already covered (opposite reading)** | `scripts/size_rotation.py`, sectors C8 | Our momentum test (#10) found the contrarian reading right over 12–36 months. |
+| 50 | Momentum is the best factor in India (24.9% a year, 2016–26) | **Already covered / knowledge** | Factors model (momentum indices scored for valuation) | The board times entries; it doesn't run a momentum strategy. |
+| 51 | Sensex ÷ gold 40-year channel; 80:20 equity–gold with yearly rebalance | **Already covered** | Nifty-to-gold ratio display (#28), Nifty #40, gold model | Same signal with a longer history (Sensex from 1990). Could extend #28's history before 2005 later. |
+| 52 | Copper weakness as an early warning for equities | **Already covered / knowledge** | Commodities CV2 (copper ÷ gold), ST10 global PMI | Anecdotal for India; no new input. |
+| 53 | Nine red days in a row; days between new highs; SIP odds by horizon; positive-expectancy maths; exit-rule width | **Knowledge only** | — | Tiny samples (7 streaks) or behaviour and strategy-design points. Days since the high is already in the #20 display. |
 
 ## Week of 2026-12-06: [Yadnya and Parimal Ade channel study](yadnya-parimal-ade-channels.md)
 
