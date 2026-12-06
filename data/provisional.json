@@ -1,5 +1,5 @@
 {
- "prices_at": "2026-12-06T02:32:56+00:00",
+ "prices_at": "2026-12-06T05:17:29+00:00",
  "items": {
   "GOLD": {
    "month": "2026-11",
@@ -32,10 +32,10 @@
   },
   "NIFTY50": {
    "month": "2026-11",
-   "official_recomputed": 51.3,
+   "official_recomputed": 51.4,
    "score": 52.6,
    "buckets": {
-    "Valuation": 48.6,
+    "Valuation": 48.7,
     "Timing": 63.8,
     "Filter": 38.2
    },
@@ -71,7 +71,7 @@
    "prices": {
     "btc_usd": [
      58027.0,
-     43665.0
+     43793.0
     ],
     "usdinr": [
      93.55,
