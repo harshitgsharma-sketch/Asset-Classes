@@ -67,13 +67,13 @@ The channel is right: P/B fell 21% in a month in which the index rose 2%. That f
 | 10th–90th percentile | — | 2.35 – 3.87 |
 | Today's 3.11 (Nov 2026) sits at | **17th percentile (looks cheap)** | **62nd percentile (slightly rich)** |
 
-Nifty #23 scores P/B on fixed anchors of 2.2 → 4.2, so today's 3.11 scores about 45. That is close to the spliced range, but its midpoint (3.2) is above the spliced median (2.91), so the indicator still leans cheap by roughly 10–15 points. P/B terciles also predicted 3-year returns poorly (median 16%, 9% and 12% a year from the cheapest to the richest third, n = 227), which supports its low weight (5.1). The effect on the Nifty oscillator is well under one point. The fix is logged as #37 and needs your OK, because it changes a live score.
+Nifty #23 scores P/B on fixed anchors of 2.2 → 4.2, so today's 3.11 scores about 45. That is close to the spliced range, but its midpoint (3.2) is above the spliced median (2.91), so the indicator still leans cheap by roughly 10–15 points. P/B terciles also predicted 3-year returns poorly (median 16%, 9% and 12% a year from the cheapest to the richest third, n = 227), which supports its low weight (5.1). The effect on the Nifty oscillator is well under one point. **Built 2026-12-06 (#37):** #23's anchors are now 2.35 → 3.87 on the spliced series. On the stored November reading (2.95) the indicator moves 38 → 40 and the Nifty oscillator stays at 51.3.
 
 The P/E break the channel describes (about 15–20% in 2021) is less clear in the month-end data. P/E fell from 39.7 to 33.2 between Feb and Mar 2021 while the TRI rose 1%, but strong Q3 FY21 results came in at the same time. The models already handle this: PE stability is set to 0.75 and the sector model uses 5-year medians.
 
 ## What it means for the board
 
-Most of what the channels say is already on the board: BEER, P/E, EPS revisions, the RBI path, FII flows, the peak-earnings guard for cyclicals, staggered entry in tranches, and the CAPE inputs for global indices. Three ideas are new or sharper and are logged in the [board backlog](board-backlog.md) as #37–#39: splice the Nifty P/B series, add the SIP stoppage ratio, and test whether DII buying has weakened the FII-flow signal. The rest stays here: portfolio and behaviour rules, gold-share advice, and narrative calls (gold at $10,000, Nifty at 1 lakh by 2034).
+Most of what the channels say is already on the board: BEER, P/E, EPS revisions, the RBI path, FII flows, the peak-earnings guard for cyclicals, staggered entry in tranches, and the CAPE inputs for global indices. Three ideas are new or sharper and are logged in the [board backlog](board-backlog.md) as #37–#39: splice the Nifty P/B series (built), add the SIP stoppage ratio, and test whether DII buying has weakened the FII-flow signal. The rest stays here: portfolio and behaviour rules, gold-share advice, and narrative calls (gold at $10,000, Nifty at 1 lakh by 2034).
 
 ## Videos read
 

@@ -54,7 +54,7 @@ SPEC = {
  20: ("India CPI YoY", "Timing", "Coincident", 3, 3, 0.875, 0.75, 2, 7, "%"),
  21: ("Market cap / GDP", "Valuation", "Leading", 4, 3, 0.625, 0.75, 60, 150, "%"),
  22: ("Shiller CAPE", "Valuation", "Leading", 3, 3, 0.625, 1.0, 16, 36, "x"),
- 23: ("Nifty price-to-book", "Valuation", "Leading", 3, 3, 0.75, 0.75, 2.2, 4.2, "x"),
+ 23: ("Nifty price-to-book", "Valuation", "Leading", 3, 3, 0.75, 0.75, 2.35, 3.87, "x"),  # p10-p90 of NSE P/B 2005-26, pre-Sep-2023 standalone history scaled x0.786 (backlog #37)
  24: ("Equity MF net inflow, 3-m avg", "Timing", "Coincident", 3, 3, 0.75, 0.75, 8, 45, "Rs '000 cr"),
  25: ("System liquidity (LAF % NDTL)", "Timing", "Leading", 3, 3, 0.75, 0.75, 1.5, -1.0, "%"),
  26: ("Nifty EPS growth, TTM YoY", "Filter", "Lagging", 3, 3, 0.75, 0.75, 25, -5, "%"),

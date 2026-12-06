@@ -47,7 +47,7 @@ I = Impact, S = Severity, R = Reliability, St = Stability, W = I×S×R×St. V/T/
 | 20 | India CPI YoY | Coincident | T | 3 | 3 | 0.875 | 0.75 | **5.9** | 2% → 7% | 6.09% | 82 |
 | 21 | Market cap ÷ GDP | Leading (very slow) | V | 4 | 3 | 0.625 | 0.75 | **5.6** | 60% → 150% | ~130% | 78 |
 | 22 | Shiller CAPE | Leading (5-yr) | V | 3 | 3 | 0.625 | 1.0 | **5.6** | 16 → 36 | missing | — |
-| 23 | Nifty price-to-book | Leading (slow) | V | 3 | 3 | 0.75 | 0.75 | **5.1** | 2.2 → 4.2 | 2.95 | 38 |
+| 23 | Nifty price-to-book | Leading (slow) | V | 3 | 3 | 0.75 | 0.75 | **5.1** | 2.35 → 3.87 | 2.95 | 40 |
 | 24 | Equity MF net inflows, 3-m avg | Coincident | T | 3 | 3 | 0.75 | 0.75 | **5.1** | ₹8k → ₹45k cr | ₹27k cr | 52 |
 | 25 | System liquidity (LAF % NDTL) | Leading | T | 3 | 3 | 0.75 | 0.75 | **5.1** | +1.5% → −1.0% | missing | — |
 | 26 | Nifty EPS growth, TTM YoY | Lagging | F | 3 | 3 | 0.75 | 0.75 | **5.1** | +25% → −5% | +5.9% (TTM) | 64 |
@@ -75,6 +75,7 @@ I = Impact, S = Severity, R = Reliability, St = Stability, W = I×S×R×St. V/T/
 - **EPS revisions get top-tier impact.** The 2025–26 drawdown was driven by about 9% EPS cuts, not by the multiple.
 - **Flows are mid-weight** because they are noisy month to month. FII ownership is a slow contrarian anchor.
 - **Market cap ÷ GDP is down-weighted** because it drifts structurally higher.
+- **P/B anchors are on a spliced series (6-Dec-2026, backlog #37).** NSE switched Nifty P/B from standalone to consolidated in Sep 2023 (4.40 → 3.46 in a month the index rose 2%). The anchors are the 10th–90th percentile of the 2005–2026 history with the pre-switch values scaled by 3.46 ÷ 4.40 (was 2.2 → 4.2 on the unspliced history).
 - **The v2 additions** (US HY spread, GDP, REER, MTF, dividend yield, credit, promoter holding, Bank Nifty relative return, PCR, Nifty ÷ Gold) add global risk appetite, leverage froth and cross-asset checks.
 - **Excluded:** new demat accounts, GST collections and USD/INR 12-m change.
 
