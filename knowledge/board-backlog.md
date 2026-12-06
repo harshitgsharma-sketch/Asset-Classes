@@ -23,6 +23,15 @@ Everything else is blocked on data.
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
 
+## Week of 2026-12-06: [Hedge Fund Explained channel study](hedge-fund-explained-channel.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 54 | A very low forward P/E means the market expects earnings to fall; check whether the feared decline is real | **Already covered** | Peak-earnings guard (#19), Nifty falling-knife veto (EPS revisions ≤ −3%) | No change. |
+| 55 | Watch the growth *rate* (and new contracts), not record sales: the BlackBerry and SaaS cases | **Already covered (candidate #3)** | Stocks model exit-side indicator | More support for #3; still blocked on quarterly revenue history per stock. |
+| 56 | Money rotating from a hot sector into defensives (US chips → Walmart, Costco, Coca-Cola; 2000 → Berkshire) | **Knowledge only** | — | One US episode and one analogy. Could later be tested in India as "defensive sector relative strength after a sector's parabolic flag fires". |
+| 57 | Investor return gap ("the chase" and "the flinch"), Buffett's method, value-trap vs bargain checks, follow receivables and vendor financing | **Already covered / knowledge** | Thematic-fund froth (#17) | Behaviour and stock-research points. |
+
 ## Week of 2026-12-06: [WeekendInvesting (Alok Jain) channel study](weekendinvesting-alok-jain-channel.md)
 
 | # | Idea | Decision | Where it would go | Why / blocker |

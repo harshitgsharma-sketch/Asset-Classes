@@ -26,6 +26,7 @@ Notes from videos, articles and books that inform the Entry/Exit Board models. T
 | [Bravos Research: macro signals for stocks, gold, bonds and Bitcoin](bravos-research-channel.md) | [Bravos Research (YouTube channel)](https://www.youtube.com/@bravosresearch) | 2026-12-05 | credit spreads, liquidity, PMI, breadth, Dow-to-gold |
 | [Yadnya and Parimal Ade: valuation, flows and investor behaviour](yadnya-parimal-ade-channels.md) | [Yadnya](https://www.youtube.com/@InvestYadnya) and [Parimal Ade](https://www.youtube.com/@ParimalAde) (YouTube channels) | 2026-12-06 | valuation, P/B break, FII vs DII, SIP flows, rebalancing |
 | [WeekendInvesting (Alok Jain): rule-based momentum, exits and gold](weekendinvesting-alok-jain-channel.md) | [WeekendInvesting (YouTube channel)](https://www.youtube.com/@AlokJain) | 2026-12-06 | momentum, trend following, exits, equity-to-gold |
+| [Hedge Fund Explained: reading a stock like an analyst](hedge-fund-explained-channel.md) | [Hedge Fund Explained (YouTube channel)](https://www.youtube.com/@HedgeFundExplained) | 2026-12-06 | valuation, value traps, bubbles, US stocks |
 
 Decisions on what moves into the board are logged in [board-backlog.md](board-backlog.md).
 
