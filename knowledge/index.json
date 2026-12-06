@@ -166,19 +166,6 @@
       ]
     },
     {
-      "slug": "monthly-summary-2026-11",
-      "title": "Monthly summary: November 2026",
-      "file": "monthly-summary-2026-11.md",
-      "source": "Board, generated",
-      "source_url": "",
-      "added": "2026-11-19",
-      "tags": [
-        "monthly",
-        "summary"
-      ],
-      "pinned": false
-    },
-    {
       "slug": "et-money-channel",
       "title": "ET Money: valuation dashboards, asset allocation and dip-buying (channel study)",
       "file": "et-money-channel.md",
@@ -278,6 +265,19 @@
         "breadth",
         "Dow-to-gold",
         "channel study"
+      ],
+      "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-11",
+      "title": "Monthly summary: November 2026",
+      "file": "monthly-summary-2026-11.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-11-19",
+      "tags": [
+        "monthly",
+        "summary"
       ],
       "pinned": false
     }
