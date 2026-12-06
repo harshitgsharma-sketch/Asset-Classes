@@ -179,6 +179,23 @@
       "pinned": false
     },
     {
+      "slug": "et-money-channel",
+      "title": "ET Money: valuation dashboards, asset allocation and dip-buying (channel study)",
+      "file": "et-money-channel.md",
+      "source": "ET Money (YouTube)",
+      "source_url": "https://www.youtube.com/@ETMONEY",
+      "added": "2026-12-06",
+      "tags": [
+        "valuation",
+        "bubbles",
+        "valuation speed",
+        "asset allocation",
+        "dip-buying",
+        "channel study"
+      ],
+      "pinned": false
+    },
+    {
       "slug": "in-the-money-zerodha-channel",
       "title": "In The Money by Zerodha: backtests on Indian markets (channel study)",
       "file": "in-the-money-zerodha-channel.md",

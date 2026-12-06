@@ -28,6 +28,7 @@ Notes from videos, articles and books that inform the Entry/Exit Board models. T
 | [WeekendInvesting (Alok Jain): rule-based momentum, exits and gold](weekendinvesting-alok-jain-channel.md) | [WeekendInvesting (YouTube channel)](https://www.youtube.com/@AlokJain) | 2026-12-06 | momentum, trend following, exits, equity-to-gold |
 | [Hedge Fund Explained: reading a stock like an analyst](hedge-fund-explained-channel.md) | [Hedge Fund Explained (YouTube channel)](https://www.youtube.com/@HedgeFundExplained) | 2026-12-06 | valuation, value traps, bubbles, US stocks |
 | [In The Money by Zerodha: backtests on Indian markets](in-the-money-zerodha-channel.md) | [In The Money by Zerodha (YouTube channel)](https://www.youtube.com/@InTheMoneybyZerodha) | 2026-12-06 | backtests, FII/DII flows, dual momentum, 52-week high, IPOs |
+| [ET Money: valuation dashboards, asset allocation and dip-buying](et-money-channel.md) | [ET Money (YouTube channel)](https://www.youtube.com/@ETMONEY) | 2026-12-06 | valuation, bubbles, valuation speed, asset allocation, dip-buying |
 
 Decisions on what moves into the board are logged in [board-backlog.md](board-backlog.md).
 

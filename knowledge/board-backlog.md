@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 11 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 3
+**Open candidates:** 12 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -22,6 +22,16 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-06: [ET Money channel study](et-money-channel.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 63 | **Speed of rerating:** a fast 12-month rise in P/E marks a bubble, more than the level | **Checked against data: candidate (Nifty 50 only, flag)** | A third leg in the Nifty 50 euphoria rule (today: Osc ≥ 66, Nifty ÷ 200-DMA ≥ 1.12, breadth ≥ 80): P/E up ≥ 25% in 12 months | Nifty 50, 2005–26: the fastest fifth of P/E rises was followed by 8.8% a year over 3 years against 12.4% for the middle; among rich months a fast rise gave +4.5% over 12 months against +11.4% for a slow one. Not consistent for Midcap 150 or Smallcap 250. It overlaps with price momentum (#4), so it should be a veto leg, not a scored input. Blocker: needs the breadth feed (#9) for the rule to be complete. |
+| 64 | **Small-cap share of Nifty 500 market cap** (7% normal → 9.5%) and the small-cap P/E premium to large caps as froth | **Already covered (partly)** | Nifty #16 midcap ÷ Nifty P/E (feed missing), size rotation, sectors euphoria vetoes | The share is mostly a price ratio, like the small ÷ large ratio. Filling the #16 feed covers the valuation side. |
+| 65 | Lump sums on 5–15% dips on top of a SIP added nothing (13.77% against 13.78%) | **Knowledge (supports the board's design)** | — | Drawdown-timed buying doesn't help; the board times lump sums by valuation and leaves SIPs alone. |
+| 66 | Value P/B against its rolling 5-year average; judge the premium relative to its usual premium | **Already covered** | Sectors C3, factors C18 (own 5-yr median); Nifty P/B splice (#37) | No change. |
+| 67 | Balanced advantage fund net equity (54–58% in 2026), elections, time correction, factor-fund tracking gap, 70:30 and 80:20 drawdown tables | **Knowledge only** | — | Fund factsheet data and allocation or behaviour points. BAF net equity could later be shown as a reference, not scored. |
 
 ## Week of 2026-12-06: [In The Money by Zerodha channel study](in-the-money-zerodha-channel.md)
 
