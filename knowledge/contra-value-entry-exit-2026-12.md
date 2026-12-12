@@ -1,7 +1,7 @@
 # Contra and value investing: entry and exit points by sector, December 2026
 
 - **Source:** Synthesis of every contrarian or value note in this folder, plus a back-test on NSE month-end sector P/E, P/B, dividend yield and total-return indices (`scripts/research/contra_entry_exit_test.py`, data in `models/nse-history/nse_sector_data.csv`). Index closes for 23 Nov and 11 Dec 2026 from Yahoo Finance. Stock readings from the board's stock model (`data/signals.json`, 12 Dec 2026).
-- **Added:** 2026-12-12
+- **Added:** 2026-12-12 (all-index section and P/B splice added the same day)
 - **Tags:** research, contrarian, value, entry, exit, sectors, back-test
 - **Relevant models here:** Nifty sectors oscillator (Valuation bucket, C8/C16 contrarian relative strength, peak-earnings guard); stocks model; parabolic flag.
 
@@ -45,8 +45,11 @@ For each sector index, every month from about 2010: where the valuation stood in
 | Midcap 100 (P/B) | +10.2 (100%) | +1.5 | +6.2 | +5.7 | +8.8 | Cheap helps; rich didn't hurt |
 | FMCG (P/E, P/B, yield) | no history / +2.5 | −2.8 | +3.9 | +1.6 | +0.4 | **Valuation did not predict** |
 | Realty (P/B) | −4.5 (30%) | 0.0 | −9.0 | −6.1 | **+12.5** | **Inverted: cheap was a trap** |
+| PSU Bank (P/B, price only) | **+19.5** (67%) | −16.9 | −20.0 | −23.4 | +15.0 (n=8) | Only the cheapest fifth worked |
+| Fin Services (P/B, price only) | +0.5 (n=4) | +3.4 | +2.2 | +2.3 | −1.7 (38%) | Weak; rich end mildly negative |
+| Media (P/B, price only) | **−13.5 (0%)** | — | — | — | −27.2 | Structural decline: cheap was a trap |
 
-Full 12-month and absolute figures are in the script output. Smallcap (P/B from 2016) has too few cheap months to judge.
+Full 12-month and absolute figures are in the script output. PSU Bank, Fin Services and Media have no TRI in the NSE file, so they use Yahoo price indices against the Nifty 50 price index (dividends left out); Private Bank has too little overlapping history to judge. Smallcap (P/B from 2016) has too few cheap months to judge.
 
 ### Should you wait for price to turn? (cheapest 30% of months, 12-month relative return)
 
@@ -56,16 +59,18 @@ Full 12-month and absolute figures are in the script output. Smallcap (P/B from 
 | Bank | +6.6 | +16.2 | Buying weakness was fine |
 | Metal | +57.0 (n=4) | +23.8 | Both fine; tiny sample |
 | Pharma | +10.4 | +18.2 | Buying weakness was fine |
+| PSU Bank | **+20.6** | +2.6 | Wait for confirmation |
+| Media | +6.5 | −24.9 | Wait (and mostly avoid) |
 | Auto | −4.5 | +4.8 | Buying weakness was fine |
 
-So Tudor Jones is right for IT (a de-rating sector where cheap got cheaper), and Niederhoffer is right for banks and cyclicals at a valuation low.
+So Tudor Jones is right for IT and PSU Bank (sectors where cheap got cheaper), and Niederhoffer is right for banks and cyclicals at a valuation low.
 
 ## 3. The rules this supports
 
 **Entry (per sector, on the yardstick that worked above):**
 1. Valuation at or below the **30th percentile** of its own 10 years.
 2. Cyclicals (Metal, Auto, Energy, PSU Bank, Realty): the board's peak-earnings guard is off, and P/B, not P/E, is cheap.
-3. IT only: price above its 10-month average or 150-day EMA.
+3. IT and PSU Bank: price above its 10-month average or 150-day EMA.
 4. Buy in thirds: one third at the 30th percentile, one at the 20th (or 3 months later), one at the 10th (or 6 months later).
 5. Size each sector for a 60–70% fall and a 3–5 year wait.
 
@@ -77,17 +82,17 @@ So Tudor Jones is right for IT (a de-rating sector where cheap got cheaper), and
 
 ## 4. Where the sectors stand now (11 Dec 2026)
 
-Levels translate the valuation thresholds into index points, **assuming earnings and book value stay where they were on 23 Nov**. Earnings grow, so the levels drift up over time: recompute each month.
+Levels translate the valuation thresholds into index points (P/B levels on the spliced history, see section 7), **assuming earnings and book value stay where they were on 23 Nov**. Earnings grow, so the levels drift up over time: recompute each month.
 
 | Priority | Sector | Index (11 Dec) | Valuation now (pct of own 10 yrs) | Entry zones (thirds) | Trim zones (thirds) | Board score | Call |
 |---|---|---|---|---|---|---|---|
 | 1 | **Nifty IT** | 34,192 | P/E ~20.8 (~30th); P/B ~5.95 | 33,900 (p30) · 32,150 (p20) · 28,450 (p10) | 45,600 (p70) · 49,200 (p80) · 54,900 (p90) | 27.9 Buy | **Entry zone, confirmation present** (9.6% above the 150-EMA). First third now-ish; add on dips toward 32,150. Caveat: cheap against the post-2021 range, at the top of the pre-Covid 15–20× range; AI de-rating may be structural. |
-| 2 | **Nifty Bank / Fin Services** | 64,553 | P/B ~1.94 (~10th) | already below p20 (72,200) | 96,500 (p70) · 99,200 (p80) · 104,500 (p90) | 44.2 Accumulate | **Value with momentum**, not a hated trade: index at its high, but book has grown faster than price. Accumulate; no need to wait for a dip. |
+| 2 | **Nifty Bank / Fin Services** | 64,553 | P/B ~1.94 (~12th, spliced) | already below p20 (72,400) | 92,400 (p70) · 95,200 (p80) · 98,800 (p90) | 44.2 Accumulate | **Value with momentum**, not a hated trade: index at its high, but book has grown faster than price. Accumulate; no need to wait for a dip. |
 | 3 | **Nifty FMCG** | 49,150 | P/B ~8.2, below its 10-yr low (p10 8.9) | — | — | 38.2 Accumulate | Cheapest in 10+ years, but valuation never predicted FMCG returns. Accumulate slowly as a defensive; judge on volume growth, not multiples. |
-| 4 | Nifty Auto | 28,700 | P/B ~4.48 (~30th) | 28,200 (p30) · 26,200 (p20) · 22,900 (p10) | 34,100 (p70) · 37,300 (p80) | 53.5 Hold | Fair. Hold; the trim zone matters most here (rich Auto lost 17 pp/yr). |
+| 4 | Nifty Auto | 28,700 | P/B ~4.48 (~60th once the 2023 P/B switch is spliced; 32nd raw) | 22,100 (p30) · 20,100 (p20) · 17,300 (p10) | 29,400 (p70) · 30,650 (p80) · 33,100 (p90) | 53.5 Hold | **Fair, close to the trim zone.** Rich Auto lost 17 pp/yr, so start trimming above ~29,400. |
 | 5 | Oil & Gas / Energy | 36,702 (Energy) | Oil & Gas P/B 1.39 (~6th) | — | — | 50.1 Hold | Cheap on book, but no TRI to test and Brent ($82.7) near the top of its range: a possible peak-earnings trap. Small, stock-level only. |
-| — | Nifty Metal | 11,642 | P/B ~2.47 (~78th) | 6,800 (p30) · 6,200 (p20) | 12,150 (p80) · 13,000 (p90) | 64.1 Hold | **Not value now.** The best entry signal in the test, but it needs a ~40% lower index. Wait. |
-| — | **Nifty Pharma** | 30,224 | P/E ~48.6 (above p90); P/B 89th | re-entry ≈ 20,400 (P/E p30) | **in the trim zone now** | 72.7 Trim | **Exit side.** Rich Pharma P/B was followed by −17 pp/yr vs Nifty (n=14). Trim in thirds. |
+| — | Nifty Metal | 11,642 | P/B ~2.47 (~78th) | 6,400 (p30) · 5,900 (p20) | 11,000 (p70) · 12,150 (p80) · 13,000 (p90) | 64.1 Hold | **Not value now.** The best entry signal in the test, but it needs a ~40% lower index. Wait. |
+| — | **Nifty Pharma** | 30,224 | P/E ~48.6 (above p90); P/B 92nd spliced (p90 ≈ 28,100) | re-entry ≈ 20,400 (P/E p30) | **in the trim zone now** | 72.7 Trim | **Exit side.** Rich Pharma P/B was followed by −17 pp/yr vs Nifty (n=14). Trim in thirds. |
 | — | Midcap / Smallcap | — | P/B 73rd–84th | — | — | 48.6 / 63.3 | Not value; the crowded trade. |
 | — | Realty | 947 | P/B ~4.1 (78th) | — | — | 45.8 Accumulate | Valuation not predictive; leave to the board's other inputs. |
 
@@ -117,7 +122,69 @@ Board stock model, 12 Dec 2026 (1 cheap → 100 rich; ≤35 Buy). Same rules: ch
 - **Series breaks.** NSE moved P/E to consolidated earnings in Apr 2021 and P/B in Sep 2023 (IT P/B fell 19% on the switch, Nifty 50 21%, Bank 4%). Both make today look cheaper against older months. IT is cheap on every window from 2021 on, but only middling against 2005–2026 as a whole.
 - **Price indices only for the levels.** The back-test uses TRIs; the index levels in section 4 are price indices.
 - **Structural breaks.** IT (AI and services demand) and FMCG (quick commerce, new competitors) may have lower normal multiples from here. The test cannot see that.
-- **No tested Oil & Gas, PSU Bank, Fin Services or Pvt Bank TRIs** in the NSE file yet.
+- **No TRIs for Oil & Gas, PSU Bank, Fin Services or Pvt Bank** in the NSE file yet; the last three are tested on price only.
+- **The 2023 P/B switch matters a lot for some indices** (section 7): Nifty 50 P/B is 8th percentile raw but 48th spliced, Auto 32nd → 60th. The first version of this note used raw P/B for Auto; corrected the same day.
+
+## 7. Every sector and market-cap index, 11 Dec 2026
+
+Current P/E, P/B and dividend-yield percentiles against each index's own 10 years (daily data from [indexpe.in](https://indexpe.in), 11 Dec 2026). "P/B spliced" rescales pre-Sep-2023 values by the size of NSE's switch for that index (our NSE file), so it is the fairer number where shown. Yield percentile: high = cheap. "5-yr EPS / price" is compound growth a year; EPS well ahead of price means the multiple has compressed.
+
+**Reading:** the yardstick the back-test supports for that index (P/E for IT, P/B for the financial, cyclical and size indices); for untested indices the average of P/E and P/B (P/B alone for cyclicals). ≤30 value zone · 30–45 leaning cheap · 45–60 fair · 60–75 leaning rich · ≥75 trim zone.
+
+### Market-cap indices
+
+| Index | P/E | P/E pct | P/B | P/B pct (raw) | P/B spliced | Yield pct | 5-yr EPS / price | Reading |
+|---|---|---|---|---|---|---|---|---|
+| Nifty Next 50 | 17.8 | **2** | 3.54 | 22* | — | 61 | 17.4% / 11.4% | **Cheapest broad index.** Value zone on P/E even allowing for the 2021 switch |
+| Nifty 100 | 20.5 | 8 | 3.24 | 11* | — | 68 | 12.2% / 8.5% | Leaning cheap |
+| Nifty 200 | 21.6 | 10 | 3.36 | 22* | — | 60 | 12.5% / 9.5% | Leaning cheap |
+| Nifty 500 | 22.6 | 16 | 3.39 | 34* | — | 58 | 12.5% / 9.8% | Leaning cheap |
+| Nifty 50 | 21.1 | 18 | 3.18 | 11 | **48** | 71 | 11.1% / 8.2% | Fair to slightly cheap (33) |
+| Nifty MidSmallcap 400 | 29.7 | 28 | 3.81 | 68 | — | 44 | 14.7% / 13.8% | Leaning rich on book |
+| Nifty Midcap 150 | 28.3 | 30 | 4.00 | 69 | — | 52 | 16.2% / 14.2% | Leaning rich on book |
+| Nifty Midcap 50 | 30.6 | 38 | 3.92 | 75 | — | 38 | 14.8% / 15.8% | Leaning rich |
+| Nifty Midcap 100 | 28.0 | 33 | 3.97 | 75 | **73** | 34 | 16.0% / 14.9% | Leaning rich. Tested: cheap Midcap paid +10 pp/yr; we are far from it |
+| Nifty Smallcap 250 | 32.7 | 53 | 3.49 | 67 | — | 31 | 11.7% / 13.0% | Leaning rich |
+| Nifty Smallcap 100 | 35.4 | 65 | 3.87 | 79 | **79** | 9 | 9.5% / 12.0% | **Trim zone**: price has outrun earnings |
+| Nifty Smallcap 50 | 33.7 | 67 | 4.02 | 94 | — | 16 | 13.2% / 13.4% | **Trim zone** |
+
+\* Raw P/B for broad large-cap indices is flattered by the Sep 2023 switch (Nifty 50: 11th raw → 48th spliced). Read them on P/E, which has its own smaller flattering from the Apr 2021 consolidated switch. Under 10 years of history, so not rated: LargeMidcap 250, Midcap Select, Microcap 250, Total Market, Nifty 50 Equal Weight.
+
+**The size picture is clear:** large caps (especially the Next 50) are cheap to fair, midcaps lean rich, and small caps are in the trim zone. That matches the board's size model (underweight mid and small) and the council's "lean out of small caps".
+
+### Sector indices with 10 years of history
+
+| Index | P/E | P/E pct | P/B | P/B pct (raw) | P/B spliced | Yield pct | 5-yr EPS / price | Back-test | Reading |
+|---|---|---|---|---|---|---|---|---|---|
+| Nifty Financial Services | 17.0 | 17 | 2.67 | 7 | **8** | 73 | 17.5% / 9.7% | weak | **Value zone**, but the signal was weak here |
+| Nifty Bank | 14.3 | 11 | 1.94 | 11 | **12** | 86 | 22.8% / 11.7% | works | **Value zone** |
+| Nifty Private Bank | 18.3 | 35 | 2.29 | 21 | — | 55 | 19.1% / 11.0% | too short | Value zone on book |
+| Nifty Commodities | 13.4 | 20 | 1.90 | 27 | — | 30 | 3.3% / 10.3% | untested | Value zone on book, but cyclical: earnings barely grew while price rose |
+| Nifty Media | 38.0 | 29 | 1.78 | 20 | — | 70 | 44.1% / 3.3% | trap | **Avoid:** cheap Media lost 13.5 pp/yr |
+| Nifty IT | 20.9 | **32** | 5.97 | 44 | 45 | **96** | 10.5% / −1.0% | works | **Leaning cheap / entry zone** on P/E and yield |
+| Nifty India Consumption | 40.2 | 30 | 7.46 | 54 | — | 72 | 16.1% / 11.8% | untested | Leaning cheap |
+| Nifty MNC | 34.9 | 43 | 7.19 | 42 | — | 28 | 19.4% / 10.0% | untested | Leaning cheap |
+| Nifty Energy | 13.2 | 34 | 2.01 | 49 | — | 49 | 5.7% / 9.4% | untested | Fair (cyclical: book) |
+| Nifty PSE | 9.9 | 41 | 1.68 | 52 | — | 33 | 8.3% / 19.4% | untested | Fair |
+| Nifty CPSE | 11.0 | 53 | 1.80 | 53 | — | 24 | 11.0% / 22.2% | untested | Fair; price has run ahead of earnings |
+| Nifty Infrastructure | 21.7 | 36 | 2.78 | 53 | — | 34 | 9.0% / 13.0% | untested | Fair |
+| Nifty Services Sector | 22.6 | 49 | 3.96 | 61 | — | 98 | 10.8% / 6.6% | untested | Fair |
+| Nifty Auto | 31.3 | 51 | 4.48 | 34 | **60** | 44 | 38.4% / 21.0% | works (exit) | Fair, near the trim zone |
+| Nifty PSU Bank | 8.4 | 46 | 1.36 | 90 | **76** | 73 | 35.6% / 28.6% | works (cheap end) | **Trim zone** on book |
+| Nifty Metal | 13.8 | 37 | 2.48 | 74 | **78** | 6 | 0.4% / 15.5% | works (entry) | **Trim zone**: price up 15.5%/yr on flat earnings |
+| Nifty Pharma | 48.6 | 92 | 5.69 | 95 | **92** | 14 | 7.8% / 17.6% | works (exit) | **Trim zone** |
+| Nifty FMCG | 34.5 | 8 | 8.16 | 3 | 3 | 94 | 8.7% / 5.2% | not predictive | Cheapest on record; defensive hold, no re-rating bet |
+| Nifty Realty | 39.8 | 24 | 4.13 | 76 | 79 | 66 | 24.7% / 12.8% | inverted | Valuation not useful here |
+
+### Newer sector and thematic indices (under 10 years of valuation history)
+
+Too little history for a percentile that means anything; indexpe.in's own label is shown for reference only. Oil & Gas (P/E 9.8, P/B 1.39, data from 2020) is the cheapest on book against its own 6 years, and the Healthcare index (P/E 49.7) is as stretched as Pharma. The rest (Capital Goods, Capital Markets, Cement, Chemicals, Consumer Durables, Consumer Services, Core Housing, Defence, Digital, EV, Fin Services ex-Bank, Hospitals, Housing, Housing Finance, Insurance, Internet, Manufacturing, Mobility, NBFC, Non-Cyclical Consumer, Power, Railways PSU, Retail, Rural, Telecom, Tourism, Transportation & Logistics) are best judged through their constituents in the stocks model. Defence (P/E 59.7 against a 48 median since 2022) and Capital Markets lean rich; Power, NBFC, Housing Finance and Telecom sit below their short medians.
+
+### What the full sweep adds
+
+- **Value zone today:** Nifty Next 50, Bank, Financial Services, Private Bank, and IT (on P/E and yield). FMCG is cheapest of all but valuation hasn't paid there.
+- **Trim zone today:** Pharma (and Healthcare), Metal, PSU Bank, Smallcap 100 and Smallcap 50; Auto is close.
+- **Avoid on valuation alone:** Media and Realty (cheap was a trap), Commodities (cheap book on flat earnings).
 
 ## What this means for the board
 
@@ -128,5 +195,6 @@ Triaged in the [board backlog](board-backlog.md) as #68:
 ## Sources
 
 - Our test: `scripts/research/contra_entry_exit_test.py` on `models/nse-history/nse_sector_data.csv` (NSE month-end P/E, P/B, dividend yield, TRI, 2005–Nov 2026).
-- Index closes: Yahoo Finance (23 Nov and 11 Dec 2026). Stock readings: `data/signals.json`.
+- Index closes: Yahoo Finance (23 Nov and 11 Dec 2026; monthly price history for PSU Bank, Fin Services, Private Bank and Media). Stock readings: `data/signals.json`.
+- All-index percentiles: [indexpe.in](https://indexpe.in) index pages, 11 Dec 2026 (65 indices).
 - Notes linked in section 1.

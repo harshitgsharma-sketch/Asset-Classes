@@ -8,9 +8,12 @@ models/nse-history/nse_sector_data.csv:
   * buckets: <=20th pct (deep value), 20-40, 40-60, 60-80, >=80 (rich).
   * price-confirmation variant: deep-value months where TRI is above its own
     10-month average (PTJ's "don't buy below the trend") vs below it.
+Indices with valuation history but no TRI in the NSE file (PSU Bank, Financial
+Services, Private Bank, Media) use Yahoo Finance monthly *price* closes against
+the Nifty 50 price index instead ("yf:" entries), so dividends are left out.
 Usage: python3 scripts/research/contra_entry_exit_test.py
 """
-import csv, collections, statistics, sys, json
+import csv, collections, statistics, sys, json, urllib.request, urllib.parse, datetime
 
 SRC = "models/nse-history/nse_sector_data.csv"
 SECTORS = {  # key: (pe series, tri series, metric)
@@ -23,6 +26,11 @@ SECTORS = {  # key: (pe series, tri series, metric)
     "Auto": ("pe_auto", "tri_auto", "pb"),
     "Midcap": ("pe_mid100", "tri_mid", "pb"),
     "Smallcap": ("pe_small100", "tri_small", "pb"),
+    # price-only (Yahoo) for indices with no TRI in the NSE file
+    "PSU Bank": ("pe_psubank", "yf:^CNXPSUBANK", "pb"),
+    "Fin Services": ("pe_finsvc", "yf:NIFTY_FIN_SERVICE.NS", "pb"),
+    "Private Bank": ("pe_pvtbank", "yf:NIFTY_PVT_BANK.NS", "pb"),
+    "Media": ("pe_media", "yf:^CNXMEDIA", "pb"),
     # robustness variants: other yardsticks for the same index
     "IT (P/B)": ("pe_it", "tri_it", "pb"),
     "IT (div yield)": ("pe_it", "tri_it", "dy"),
@@ -41,6 +49,19 @@ def load():
         s[r["series"]][m] = r
     return s
 
+_YF = {}
+def yahoo_monthly(sym):
+    """Month-end closes keyed YYYY-MM (Yahoo chart API, standard library only)."""
+    if sym not in _YF:
+        u = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+             + urllib.parse.quote(sym) + "?range=max&interval=1mo")
+        r = json.load(urllib.request.urlopen(urllib.request.Request(
+            u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30))["chart"]["result"][0]
+        c = r["indicators"]["quote"][0]["close"]
+        _YF[sym] = {datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m"): v
+                    for t, v in zip(r["timestamp"], c) if v}
+    return _YF[sym]
+
 def f(x):
     try:
         return float(x)
@@ -49,17 +70,22 @@ def f(x):
 
 def main():
     s = load()
-    nifty = {m: f(r["v1"]) for m, r in s["tri_large"].items()}
-    months = sorted(nifty)
+    nifty_tri = {m: f(r["v1"]) for m, r in s["tri_large"].items()}
     out = {}
     for name, (pes, tris, metric) in SECTORS.items():
+        if tris.startswith("yf:"):
+            nifty = yahoo_monthly("^NSEI")
+            tri = yahoo_monthly(tris[3:])
+        else:
+            nifty = nifty_tri
+            tri = {m: f(r["v1"]) for m, r in s[tris].items() if f(r["v1"])}
+        months = sorted(nifty)
         val = {}
         for m, r in s[pes].items():
             v = f({"pb": r["v2"], "pe": r["v1"], "dy": r["v3"]}[metric])
             if v is None or (metric == "pe" and (v <= 0 or v > 80)):
                 continue
             val[m] = v
-        tri = {m: f(r["v1"]) for m, r in s[tris].items() if f(r["v1"])}
         ms = [m for m in months if m in val and m in tri]
         rows = []
         for i, m in enumerate(ms):

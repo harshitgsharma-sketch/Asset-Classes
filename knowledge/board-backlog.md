@@ -37,7 +37,7 @@ No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select
 
 | # | Idea | Decision | Where it would go | Why / blocker |
 |---|---|---|---|---|
-| 68 | **Choose each sector's valuation yardstick by back-test, not by family:** FMCG and Realty valuation did not predict 3-year relative returns (Realty inverted); Pharma P/B and Auto P/B at the 80th percentile were followed by −17 pp/yr vs the Nifty; Bank works on P/B, not P/E | **Checked against data: candidate** | Sectors model C1/C3 weights per index (lower for FMCG and Realty; a rich-side exit emphasis for Pharma and Auto) | NSE 2010–26 sector TRIs, own 10-yr percentiles (`scripts/research/contra_entry_exit_test.py`). One or two cycles per sector and two series breaks, so any weight change is shown before it goes live. |
+| 68 | **Choose each sector's valuation yardstick by back-test, not by family:** FMCG and Realty valuation did not predict 3-year relative returns (Realty inverted); Pharma P/B and Auto P/B at the 80th percentile were followed by −17 pp/yr vs the Nifty; Bank works on P/B, not P/E. Extended 2026-12-12: cheap Media was a trap (−13.5 pp/yr); PSU Bank worked only in its cheapest fifth and only with price confirmation; the Sep-2023 P/B switch moves Auto from the 32nd to the 60th percentile, so sector P/B inputs should be spliced | **Checked against data: candidate** | Sectors model C1/C3 weights per index (lower for FMCG and Realty; a rich-side exit emphasis for Pharma and Auto) | NSE 2010–26 sector TRIs, own 10-yr percentiles (`scripts/research/contra_entry_exit_test.py`). One or two cycles per sector and two series breaks, so any weight change is shown before it goes live. |
 
 ## Week of 2026-12-06: [ET Money channel study](et-money-channel.md)
 
