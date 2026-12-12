@@ -280,6 +280,22 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "contra-value-entry-exit-2026-12",
+      "title": "Contra and value investing: entry and exit points by sector, December 2026",
+      "file": "contra-value-entry-exit-2026-12.md",
+      "source": "Synthesis + our back-test",
+      "source_url": "",
+      "added": "2026-12-12",
+      "tags": [
+        "contrarian",
+        "value",
+        "entry",
+        "exit",
+        "back-test"
+      ],
+      "pinned": false
     }
   ]
 }

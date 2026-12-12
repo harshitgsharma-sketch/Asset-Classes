@@ -14,6 +14,7 @@ Notes from videos, articles and books that inform the Entry/Exit Board models. T
 | [Sector froth: fund launches, IPO waves and capex booms](sector-froth-signals.md) | Desk research (papers, AMFI, Morningstar) | 2026-11-22 | froth, thematic funds, IPO waves, capital cycle |
 | [Valuing cyclical sectors](valuing-cyclical-sectors.md) | Desk research (Lynch, Marathon, McKinsey) | 2026-11-22 | valuation, cyclicals, capital cycle, ROIC |
 | [India sector facts, 2016–2026](india-sector-facts-2016-2026.md) | Our data + NSE, RBI, S&P | 2026-11-22 | dispersion, persistence, drawdowns, concentration |
+| [Contra and value investing: entry and exit points by sector](contra-value-entry-exit-2026-12.md) | Synthesis + our back-test on NSE sector valuations | 2026-12-12 | contrarian, value, entry, exit, back-test |
 
 ### Video notes
 

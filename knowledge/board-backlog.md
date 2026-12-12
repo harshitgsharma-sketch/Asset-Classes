@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 12 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
+**Open candidates:** 13 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -22,6 +22,12 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-12: [Contra and value entry and exit points](contra-value-entry-exit-2026-12.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 68 | **Choose each sector's valuation yardstick by back-test, not by family:** FMCG and Realty valuation did not predict 3-year relative returns (Realty inverted); Pharma P/B and Auto P/B at the 80th percentile were followed by −17 pp/yr vs the Nifty; Bank works on P/B, not P/E | **Checked against data: candidate** | Sectors model C1/C3 weights per index (lower for FMCG and Realty; a rich-side exit emphasis for Pharma and Auto) | NSE 2010–26 sector TRIs, own 10-yr percentiles (`scripts/research/contra_entry_exit_test.py`). One or two cycles per sector and two series breaks, so any weight change is shown before it goes live. |
 
 ## Week of 2026-12-06: [ET Money channel study](et-money-channel.md)
 
