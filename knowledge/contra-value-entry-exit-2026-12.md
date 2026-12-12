@@ -60,6 +60,20 @@ Tracked as five mutually exclusive slices: Nifty 50, Next 50, Midcap 150, Smallc
 
 Large-cap P/B percentiles are flattered by NSE's Sep 2023 switch (Nifty 50: 11th raw, 48th adjusted), so large caps are ranked on P/E; mid and small-cap P/B was barely affected. The board's size model agrees: underweight mid and small caps.
 
+### Exit targets for the five sector entries
+
+Each target is the index level at which valuation would reach the 70th, 80th and 90th percentile of its own history. Sell a third at each. Levels use earnings and book value as of 11 Dec 2026 (indexpe.in daily data); as earnings grow, the levels rise, so recompute monthly.
+
+| Index | Now | Yardstick | Trim ⅓ (70th) | Trim ⅓ (80th) | Trim ⅓ (90th) | Exit early if |
+|---|---|---|---|---|---|---|
+| Nifty Bank | 64,553 | P/B, 10 yrs, spliced | 92,400 (+43%) | 95,200 (+47%) | 98,800 (+53%) | Bad loans rise again, or board score > 65 |
+| Nifty IT | 34,192 | P/E, 10 yrs | 45,600 (+33%) | 49,200 (+44%) | 54,900 (+61%) | Index falls back below its 10-month average (the entry needed it above) |
+| Nifty Financial Services | 28,920 | P/B, 10 yrs, spliced | 35,800 (+24%) | 37,200 (+29%) | 38,500 (+33%) | Same as Bank |
+| Nifty Private Bank | 31,933 | P/B, 10 yrs, spliced (39th percentile spliced; 21st raw) | 38,000 (+19%) | 39,700 (+24%) | 41,400 (+30%) | Same as Bank |
+| Nifty India Consumption | 12,435 | P/E, **5 yrs only** (longer history not public) | 13,200 (+6%) | 14,050 (+13%) | 14,900 (+20%) | First trim is close; 10-yr median P/E 44.1 ≈ 13,650 |
+
+Bank and IT targets match section 4. Financial Services, Private Bank and Consumption were computed the same way on 12 Dec 2026. Checked by reproducing Bank from the NSE file, which gave 91,300 / 95,100 / 97,600, within 1–2% of section 4. Private Bank's 10-year P/E range is stretched by loss-hit years (its P/E-based levels came out at 49,600–66,400), so P/B is used. After the 2023 splice it is only fair value, not cheap, so the upside is small.
+
 ## 1. What the sources say
 
 | Source | Contrarian or value point | Weight |
