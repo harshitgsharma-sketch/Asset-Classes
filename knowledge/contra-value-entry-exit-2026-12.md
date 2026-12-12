@@ -78,6 +78,21 @@ Bank and IT targets match section 4. Financial Services, Private Bank and Consum
 
 **Market-cap slices:** only two slices are entries. Midcap 150 is "hold, don't add" and Smallcap 250 is "trim", so there is no third. The slices use P/E over 5 years so the whole window is on NSE's consolidated basis (from Apr 2021). The 10-year range mixes in standalone P/Es from the 2020–21 earnings dip, which would put Nifty 50 targets at 32,300 / 33,500 / 36,000, too high to trust. The Nifty 50's P/E has stayed in a narrow 20–23 band for 5 years, so its targets sit close. From here its returns have to come from earnings growth, not re-rating: hold it as the core rather than expecting a quick exit. Next 50 has the most room of any entry, because its P/E fell from about 26 to 18 while earnings grew.
 
+### Sell levels and buy-back levels for the three sector exits
+
+Same method run in reverse. **Sell** levels are the 70th, 80th and 90th percentile of the sector's own 10-year price-to-book (spliced for NSE's 2023 change). Any level already passed means that third is due now. **Buy-back** levels are the 30th, 20th and 10th percentile. Price-to-book is the yardstick the back-test supported for all three. Book values as of 11 Dec 2026; recompute monthly.
+
+| Index | Now (11 Dec) | P/B percentile | Sell ⅓ (70th) | Sell ⅓ (80th) | Sell ⅓ (90th) | What to do now | Buy back ⅓ at (30th / 20th / 10th) |
+|---|---|---|---|---|---|---|---|
+| Nifty Pharma | 30,225 | 98th | 25,000 ✓ passed | 26,700 ✓ passed | 28,200 ✓ passed | **Exit fully.** Above every sell level | 18,800 (−38%) / 17,700 (−41%) / 15,900 (−47%) |
+| Nifty PSU Bank | 9,849 | 88th | 8,800 ✓ passed | 9,400 ✓ passed | 9,900 (+1%) | **Sell two-thirds now**, last third at 9,900 | 6,500 (−34%) / 5,700 (−42%) / 5,300 (−47%) |
+| Nifty Metal | 11,642 | 77th | 11,000 ✓ passed | 12,100 (+4%) | 13,000 (+12%) | **Sell a third now**, the rest at 12,100 and 13,000 | 6,400 (−45%) / 5,800 (−50%) / 4,800 (−59%) |
+
+- **Sell the remainder early** if Metal or PSU Bank closes a month below its 10-month average. For cyclicals, a turn in price is often the first sign earnings have peaked.
+- **Pharma on P/E** says much the same: 92nd percentile, sell levels 23,700 / 26,500 / 29,700, all passed. Its P/E buy-back zone (20,400 / 19,700 / 18,700) is a little higher than the P/B one; section 4's 20,400 is the P/E figure.
+- **Metal and PSU Bank look cheap on P/E** (38th and 45th percentile), because P/E flatters cyclicals near peak earnings. That's why P/B is used for them.
+- Buy-back levels sit 34–59% below today. Sectors fell that far at some point in 2016–26, but they may not get there again; re-enter in thirds only if they do.
+
 ## 1. What the sources say
 
 | Source | Contrarian or value point | Weight |
