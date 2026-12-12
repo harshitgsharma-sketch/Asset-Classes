@@ -7,6 +7,42 @@
 
 > Research, not investment advice. Thresholds come from one or two cycles per sector, the months overlap, and NSE changed its P/E basis in Apr 2021 and its P/B basis in Sep 2023. Treat every level below as a zone to recheck each month, not a target.
 
+## Summary: what to enter and exit (11 Dec 2026)
+
+Ranked on valuation against each index's own 10 years, giving more weight to sectors where the back-test (section 2) found that valuation predicted returns. Detail for every index is in section 7.
+
+### Sectors: top three to enter
+
+| Rank | Index | Why | How |
+|---|---|---|---|
+| 1 | **Nifty Bank** | P/B at the 12th percentile (adjusted for the 2023 switch), even at an all-time high, because book grew faster than price. Bought this cheap, it beat the Nifty by 6.6 pp/yr over 3 years in every month tested. | Accumulate now. Trim at 92,400 / 95,200 / 98,800. |
+| 2 | **Nifty IT** | P/E at the 32nd percentile, dividend yield at the 96th. Bought this cheap, it beat the Nifty by 7.9 pp/yr. | Thirds near 33,900 / 32,150 / 28,450, only while price is above its trend line (it is now). Trim from 45,600. |
+| 3 | **Nifty Financial Services** | P/B at the 8th percentile, the cheapest of the three; the back-test signal was weaker here. | Smaller position; overlaps heavily with Bank. |
+
+### Sectors: bottom three to exit
+
+| Rank | Index | Why |
+|---|---|---|
+| 1 | **Nifty Pharma** | P/E and P/B at the 92nd percentile. Bought this rich, it trailed the Nifty by 17 pp/yr over 3 years. |
+| 2 | **Nifty Metal** | P/B at the 78th percentile; price up 15.5% a year on flat earnings. |
+| 3 | **Nifty PSU Bank** | P/B at the 76th percentile; it only paid when bought in its cheapest fifth. |
+
+Next in line: Nifty Auto (60th percentile); trim above about 29,400.
+
+### Market-cap slices (non-overlapping), cheapest first
+
+Tracked as five mutually exclusive slices: Nifty 50, Next 50, Midcap 150, Smallcap 250 and Microcap 250.
+
+| Rank | Index | P/E | P/E pct | P/B | P/B pct | 5-yr EPS / price growth | Call |
+|---|---|---|---|---|---|---|---|
+| 1 | **Nifty Next 50** | 17.8 | **2** | 3.54 | 22 (raw, flattered) | 17.4% / 11.4% | **Enter.** Cheapest slice; earnings well ahead of price. |
+| 2 | **Nifty 50** | 21.1 | 18 | 3.18 | 48 (adjusted) | 11.1% / 8.2% | **Enter or hold.** Fair to slightly cheap. |
+| 3 | Nifty Midcap 150 | 28.3 | 30 | 4.00 | 69 | 16.2% / 14.2% | **Hold, don't add.** Rich on book; Midcap paid +10 pp/yr only when bought cheap. |
+| 4 | **Nifty Smallcap 250** | 32.7 | 53 | 3.49 | 67 | 11.7% / 13.0% | **Trim.** Price has outrun earnings. |
+| — | Nifty Microcap 250 | 24.6 | n/a | 2.99 | n/a | 28.6% / 19.1% | **Not rated:** valuation data starts 2021. P/E below its short median (29.0), P/B slightly above (2.8). Small only. |
+
+Large-cap P/B percentiles are flattered by NSE's Sep 2023 switch (Nifty 50: 11th raw, 48th adjusted), so large caps are ranked on P/E; mid and small-cap P/B was barely affected. The board's size model agrees: underweight mid and small caps.
+
 ## 1. What the sources say
 
 | Source | Contrarian or value point | Weight |
