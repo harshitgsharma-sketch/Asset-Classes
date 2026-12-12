@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 15 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
+**Open candidates:** 14 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -27,7 +27,7 @@ No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select
 
 | # | Idea | Decision | Where it would go | Why / blocker |
 |---|---|---|---|---|
-| 69 | **"Lake of returns" (Shankar Sharma):** trailing 5-yr return near 2× the long-run average (≥ 21–28%/yr) means lighten; near 0–7%/yr means buy | **Checked against data: candidate (sectors, exit-side flag)** | Sectors model, next to C16 (3-yr relative return, contrarian) | NSE TRIs 2005–26, pooled: after a 5-yr CAGR of 21–28% the next 3 years returned a median 9.5%/yr (66% positive) against 22.8% (91%) after 0–7%. Worst for Pharma, Healthcare, Metal and Smallcap. Overlapping months; check whether C16 already captures it before adding. Today: IT 0.1%/yr (buy band), Auto 23.0% (lighten band). |
+| 69 | **"Lake of returns" (Shankar Sharma):** trailing 5-yr return near 2× the long-run average (≥ 21–28%/yr) means lighten; near 0–7%/yr means buy | **Checked against data: already covered, not added** | — | Holds on its own (after a 5-yr CAGR of 21–28%/yr the next 3 years returned a median 9.5%/yr against 22.8% after 0–7%), but absolute 5-yr return = C16 (live: 5-yr return minus Nifty 50) + the Nifty's own 5-yr return; the two correlate 0.90. In a two-variable fit on NSE TRIs 2010–26 (`scripts/research/lake_vs_c16_test.py`), the Nifty leg adds nothing to forward 3-yr returns *vs the Nifty* (β +0.02; +0.02 and +0.04 in each half), so for over/underweighting sectors C16 already carries it. The Nifty leg does predict *absolute* returns (β −0.20), but that is market timing, which the Nifty 50 model holds as #29 (Nifty 3-yr CAGR). Side finding: C16 itself is weak and unstable (β +0.08 for 2010–15 starts, −0.33 for 2016–23), so its low weight (4.5) is right. |
 | 70 | **Market-cap extremes (S Naren):** a sector worth less than one large company, or one company worth more than a whole sector (DLF > pharma 2007, Sun + Lupin > metals 2015) | **Board: candidate (display only)** | Sector drawer, next to distance from high | Needs total market cap per sector index (NSE index factsheets). A 5-year signal only, by his own account; not for global tech. |
 | 71 | Valuation + cycle (how others behave: new funds, PMSes, IPOs) + sentiment (flows), ignore the trigger; composite of P/E, P/B, market cap/GDP and earnings yield; size share of top 100 vs 101–250 vs 251+; "don't fight liquidity" | **Already covered** | Every Valuation bucket; S4 thematic froth and IPO issuance; size rotation and #64; C4 macro import | No change. |
 | 72 | CONTRA checklist (context, overreaction, normalisation, triggers, risk, asymmetry); debt filters (D/E < 0.2; net debt/EBITDA ≤ 3.5, ROCE ≈ 15%); sell in tranches; avoid IPOs; promoter buying and buybacks; real-estate rule (home-loan rate − rental yield ≤ 4 pp) | **Knowledge only** | — | Stock-level process, useful when reading the stocks model's Buy list. The real-estate rule could inform the property model later; its inputs exist there. |

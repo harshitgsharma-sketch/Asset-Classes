@@ -124,7 +124,7 @@ The board's own IT reading (score 28, Buy, with an "AI disruption: lower P/E anc
 - **Holds on the sell side.** Above 21% a year for 5 years, forward returns roughly halved. It was worst for Pharma and Healthcare (−7% and −4% a year over 3 years after 21–28%), Metal (−19% after 28%+) and Smallcap (−5%).
 - **Holds on the buy side too,** with the best results after 0–7%, not after losses. Below 0%, Realty kept disappointing (9%).
 - **Today:** Nifty IT has a trailing 5-year return of 0.1% a year (the buy zone) and FMCG 7.0% (the edge of it). Auto, at 23.0%, is in the "lighten" band. Pharma (16.5%), Healthcare (15.4%) and Metal (19.3%) are approaching it.
-- **Already covered:** this is the same idea as the sectors model's C16 (3-year relative return, contrarian), on absolute returns over 5 years.
+- **Already covered:** the sectors model's C16 is the same idea measured against the Nifty (5-year return minus the Nifty's), and the Nifty 50 model's #29 (Nifty 3-year CAGR) covers the market's own run. See #69 below.
 
 **2. Kumar Saurabh's "small caps always fall 20% within 25 months": doesn't hold on month-end data.** 59 of 235 rolling 25-month windows of the Smallcap 250 TRI had no month-end fall of 20% or more. The run from Dec 2020 to Feb 2025 never closed a month 20% below its high; 2022's month-end fall was only 17.5%. Intra-month lows went deeper (2022 was about −25% intraday), so the claim may hold on daily lows, but it isn't a rule to time entries by.
 
@@ -132,7 +132,7 @@ The board's own IT reading (score 28, Buy, with an "AI disruption: lower P/E anc
 
 Triaged in the [board backlog](board-backlog.md) (week of 2026-12-12), #69–#73:
 
-- **Board candidate (#69):** a 5-year return band ("lake of returns") as an exit-side flag for sectors, next to C16. The test supports the sell side. Check first whether C16 (3-year relative return) already captures it, since absolute and relative returns overlap.
+- **Checked against data, already covered (#69):** the 5-year return rule. Absolute 5-year return is C16 plus the Nifty's own 5-year return (correlation 0.90). The Nifty part adds nothing to how a sector does *against the Nifty* (β +0.02 in a two-variable fit, `scripts/research/lake_vs_c16_test.py`); it only predicts the market as a whole, which the Nifty 50 model's #29 already scores. No new indicator. Side finding: C16 itself is weak and unstable between 2010–15 and 2016–23, so its low weight stays.
 - **Board candidate (#70):** Naren's market-cap extremes as a display-only check: a sector's total market cap against single large companies or against another sector. It needs sector market-cap totals, which NSE publishes per index.
 - **Already covered (#71):** Naren's size share (size rotation; #64), his composite of valuation measures (every Valuation bucket), "cycle = how others behave" (S4 thematic froth, IPO issuance), cyclicals' peak earnings (the peak-earnings guard), and don't-fight-liquidity (C4 imports the Nifty Timing bucket).
 - **Knowledge only (#72):** the CONTRA checklist, the debt filters, Thakkar's quality-contra rules, Baliga's target revisions, IPO avoidance and sell-in-tranches. All are stock-level process, useful for reading the stocks model's Buy list.
