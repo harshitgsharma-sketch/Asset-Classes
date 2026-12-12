@@ -19,18 +19,18 @@ This month: market mood **12/100 (fearful)**; **8** readings changed band; **16*
 | Brent crude | Commodities | Trim (78.3) | **Hold** (57.2) |
 | Silver | Commodities | Accumulate (48.5) | **Buy** (34.5) |
 | Bitcoin | Crypto | Accumulate (39.9) | **Buy** (27.1) |
-| Solana | Crypto | Buy (28.5) | **Strong buy** (19.4) |
+| Solana | Crypto | Buy (28.5) | **Strong buy** (19.8) |
 | Nifty 50 | Indian equities | Accumulate (45.0) | **Hold** (51.4) |
-| Ethereum | Crypto | Buy (25.7) | **Strong buy** (19.7) |
+| Ethereum | Crypto | Buy (25.7) | **Strong buy** (19.8) |
 | BNB | Crypto | Accumulate (38.5) | **Buy** (33.9) |
 | Iron ore | Commodities | Strong buy (19.6) | **Buy** (21.7) |
 
 ## Cheapest readings (score 35 or lower)
 
-- **Solana** (Crypto): 19.4, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Ethereum** (Crypto): 19.7, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 19.8, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 19.8, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Iron ore** (Commodities): 21.7, Buy
-- **XRP** (Crypto): 22.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 22.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 24.5, Buy · Park new money here
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
@@ -40,9 +40,9 @@ This month: market mood **12/100 (fearful)**; **8** readings changed band; **16*
 
 ## Buy in stages rather than at once
 
-- **Solana** (Crypto): 19.4, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Ethereum** (Crypto): 19.7, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **XRP** (Crypto): 22.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 19.8, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 19.8, Strong buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 22.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
 - **Hang Seng China Enterprises (offshore China)** (International): 28.8, Buy · Enter in 3 tranches over ~6 m

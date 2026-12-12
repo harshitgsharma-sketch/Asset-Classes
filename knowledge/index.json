@@ -269,19 +269,6 @@
       "pinned": false
     },
     {
-      "slug": "monthly-summary-2026-11",
-      "title": "Monthly summary: November 2026",
-      "file": "monthly-summary-2026-11.md",
-      "source": "Board, generated",
-      "source_url": "",
-      "added": "2026-11-19",
-      "tags": [
-        "monthly",
-        "summary"
-      ],
-      "pinned": false
-    },
-    {
       "slug": "contra-value-entry-exit-2026-12",
       "title": "Contra and value investing: entry and exit points by sector, December 2026",
       "file": "contra-value-entry-exit-2026-12.md",
@@ -311,6 +298,19 @@
         "cycles",
         "exits",
         "channel study"
+      ],
+      "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-11",
+      "title": "Monthly summary: November 2026",
+      "file": "monthly-summary-2026-11.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-11-19",
+      "tags": [
+        "monthly",
+        "summary"
       ],
       "pinned": false
     }
