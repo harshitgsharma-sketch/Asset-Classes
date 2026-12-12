@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 13 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
+**Open candidates:** 15 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -22,6 +22,16 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Week of 2026-12-12: [Contra investing: Lalit Kumar Rathi and related videos](upsurge-contra-investing.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 69 | **"Lake of returns" (Shankar Sharma):** trailing 5-yr return near 2× the long-run average (≥ 21–28%/yr) means lighten; near 0–7%/yr means buy | **Checked against data: candidate (sectors, exit-side flag)** | Sectors model, next to C16 (3-yr relative return, contrarian) | NSE TRIs 2005–26, pooled: after a 5-yr CAGR of 21–28% the next 3 years returned a median 9.5%/yr (66% positive) against 22.8% (91%) after 0–7%. Worst for Pharma, Healthcare, Metal and Smallcap. Overlapping months; check whether C16 already captures it before adding. Today: IT 0.1%/yr (buy band), Auto 23.0% (lighten band). |
+| 70 | **Market-cap extremes (S Naren):** a sector worth less than one large company, or one company worth more than a whole sector (DLF > pharma 2007, Sun + Lupin > metals 2015) | **Board: candidate (display only)** | Sector drawer, next to distance from high | Needs total market cap per sector index (NSE index factsheets). A 5-year signal only, by his own account; not for global tech. |
+| 71 | Valuation + cycle (how others behave: new funds, PMSes, IPOs) + sentiment (flows), ignore the trigger; composite of P/E, P/B, market cap/GDP and earnings yield; size share of top 100 vs 101–250 vs 251+; "don't fight liquidity" | **Already covered** | Every Valuation bucket; S4 thematic froth and IPO issuance; size rotation and #64; C4 macro import | No change. |
+| 72 | CONTRA checklist (context, overreaction, normalisation, triggers, risk, asymmetry); debt filters (D/E < 0.2; net debt/EBITDA ≤ 3.5, ROCE ≈ 15%); sell in tranches; avoid IPOs; promoter buying and buybacks; real-estate rule (home-loan rate − rental yield ≤ 4 pp) | **Knowledge only** | — | Stock-level process, useful when reading the stocks model's Buy list. The real-estate rule could inform the property model later; its inputs exist there. |
+| 73 | "The small-cap index never goes 24–25 months without a 20% fall" (Kumar Saurabh) | **Checked against data: not adopted** | — | Smallcap 250 TRI month-end: 59 of 235 rolling 25-month windows had no 20% fall; Dec 2020–Feb 2025 never closed 20% below its high (2022: −17.5% month-end). |
 
 ## Week of 2026-12-12: [Contra and value entry and exit points](contra-value-entry-exit-2026-12.md)
 
