@@ -1,40 +1,40 @@
 {
- "fetched_at": "2026-12-11T03:14:20+00:00",
+ "fetched_at": "2026-12-12T03:05:18+00:00",
  "values": {
   "gold_usd": {
-   "value": 3667.2,
+   "value": 3753.4,
    "source": "Yahoo Finance GC%3DF",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "silver_usd": {
-   "value": 42.56,
+   "value": 43.88,
    "source": "Yahoo Finance SI%3DF",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "brent_usd": {
-   "value": 88.42,
+   "value": 82.74,
    "source": "Yahoo Finance BZ%3DF",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "copper_usd_t": {
-   "value": 12041.63,
+   "value": 12101.16,
    "source": "Yahoo Finance HG%3DF",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "btc_usd": {
-   "value": 46590.0,
+   "value": 47433.0,
    "source": "CoinGecko",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "usdinr": {
-   "value": 92.78,
+   "value": 92.42,
    "source": "ECB reference rate (frankfurter.dev)",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   },
   "nifty": {
-   "value": 25719.45,
+   "value": 25921.8,
    "source": "Yahoo Finance %5ENSEI",
-   "at": "2026-12-11T03:14:20+00:00"
+   "at": "2026-12-12T03:05:18+00:00"
   }
  }
 }
