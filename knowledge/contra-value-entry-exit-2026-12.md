@@ -11,6 +11,23 @@
 
 Ranked on valuation against each index's own 10 years, giving more weight to sectors where the back-test (section 2) found that valuation predicted returns. Detail for every index is in section 7.
 
+### At a glance: enter and exit in one table
+
+The market-cap rows use slices that don't overlap: Nifty 50 (the 1st–50th largest companies), Next 50 (51st–100th), Midcap 150 (101st–250th), Smallcap 250 (251st–500th), Microcap 250 (501st–750th). Only four are rated, so the table shows two to enter and two to exit, and Microcap is left out. The sector rows do overlap: Financial Services and Nifty 50 both hold the big banks.
+
+| Action | Rank | Index | Type | Valuation now (own 10-yr percentile) | Levels (index, 11 Dec 2026) | Call |
+|---|---|---|---|---|---|---|
+| **Enter** | 1 | Nifty Bank | Sector | P/B 12th | 64,553 now; trim 92,400 / 95,200 / 98,800 | Accumulate |
+| **Enter** | 2 | Nifty IT | Sector | P/E 32nd, dividend yield 96th | 34,192 now; add near 33,900 / 32,150 / 28,450 while above trend; trim from 45,600 | Buy in thirds |
+| **Enter** | 3 | Nifty Financial Services | Sector | P/B 8th | — | Small; overlaps Bank |
+| **Enter** | 1 | Nifty Next 50 | Market cap (51–100) | P/E 2nd | — | Cheapest slice; earnings ahead of price |
+| **Enter** | 2 | Nifty 50 | Market cap (1–50) | P/E 18th | — | Enter or hold |
+| **Exit** | 1 | Nifty Pharma | Sector | P/E and P/B 92nd | 30,224 now; re-enter near 20,400 | Trim |
+| **Exit** | 2 | Nifty Metal | Sector | P/B 78th | 11,642 now; re-enter near 6,800 | Trim / wait |
+| **Exit** | 3 | Nifty PSU Bank | Sector | P/B 76th | — | Trim |
+| **Exit** | 1 | Nifty Smallcap 250 | Market cap (251–500) | P/E 53rd, P/B 67th; price ahead of earnings | — | Trim |
+| **Exit** | 2 | Nifty Midcap 150 | Market cap (101–250) | P/E 30th, P/B 69th | — | Hold, don't add |
+
 ### Sectors: top three to enter
 
 | Rank | Index | Why | How |
