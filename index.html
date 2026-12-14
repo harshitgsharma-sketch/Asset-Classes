@@ -312,6 +312,19 @@ body{transition:padding-right .2s ease}
 .pio{display:inline-flex;gap:6px}
 .plan .pmh{flex-wrap:wrap}.plan .pmh .tag{white-space:normal;flex:1 1 220px}.pmh>b{min-width:0}
 #padd{min-width:0}
+/* board lab */
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-bottom:14px}
+.lab-grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.lab-idea{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px}.lab-idea:hover{border-color:var(--line-2)}
+.lab-idea .cardhead h2{font-size:16px}.lab-h{white-space:normal}.lab-p{margin:2px 0;font-size:14px;line-height:1.45}.lab-b{white-space:normal;margin-top:auto}
+.lab-ol{margin:0;padding-left:20px;line-height:1.55;font-size:14px}.lab-ol li{margin-bottom:6px}
+.lab-h3{font-size:14px;margin:16px 0 8px}
+.tm-ctl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:10px}.tm-sl{display:flex;align-items:center;gap:8px;flex:1 1 260px}.tm-sl input{flex:1}
+.tm-m{min-width:140px}.btn.on .tag{color:inherit;opacity:.75}.tm-mo{display:flex;flex-wrap:wrap;gap:6px}.btn.on{background:var(--ink);color:var(--surface)}
+.tm-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.tm-t{cursor:default}.tm-r{display:flex;justify-content:space-between;gap:6px;font-size:11px;margin-top:4px;color:var(--ink-2)}
+.lab-grid2 .kv{grid-template-columns:minmax(120px,1fr) auto}
+.txg,.txm{padding:4px 6px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);color:var(--ink);text-align:right}
 </style>
 </head>
 <body>
@@ -334,6 +347,7 @@ body{transition:padding-right .2s ease}
   <a href="#fixed">Fixed income</a>
   <a href="#realestate">Real estate</a>
   <a href="#portfolio">My portfolio</a>
+  <a href="#lab">Lab</a>
   <span class="navx"><a href="#knowledge">Knowledge</a><a href="#notes">Design notes</a></span>
 </nav>
 <main id="view" tabindex="-1"></main>
@@ -344,7 +358,8 @@ body{transition:padding-right .2s ease}
 (function(){
   const v=document.getElementById('view');v.innerHTML='<div class="loading">Loading the latest readings…</div>';
   fetch('data/signals.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(d=>{window.__DATA__=d;const s=document.createElement('script');s.src='app.js?t='+Date.now();document.body.appendChild(s)})
+  .then(d=>{window.__DATA__=d;const s=document.createElement('script');s.src='app.js?t='+Date.now();
+    s.onload=()=>{const l=document.createElement('script');l.src='lab.js?t='+Date.now();document.body.appendChild(l)};document.body.appendChild(s)})
   .catch(e=>{v.innerHTML='<div class="loading">Could not load data/signals.json ('+e.message+'). If you opened the file directly, serve the folder instead (for example: python3 -m http.server).</div>'});
   /* installable and readable offline: the service worker keeps the last copy of the page and data */
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

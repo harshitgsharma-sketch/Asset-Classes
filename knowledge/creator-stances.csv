@@ -1,0 +1,11 @@
+date,channel,video,item,stance,confidence,evidence
+2025-05-15,ET Money,How to Stay Ahead in the Market By Identifying Winning Sectors,SEC_PHARMA,-1,stated,Pharma P/B premium to the Nifty 500 of 36.6% against an 18.8% median: expensive
+2025-05-15,ET Money,How to Stay Ahead in the Market By Identifying Winning Sectors,SEC_IT,1,stated,IT P/B premium of 93.2% against a 104.3% median: cheap
+2026-01-15,ET Money,Segment valuation premiums (Jan 2026),SEC_MIDCAP150,-1,stated,Midcaps the richest segment: P/B premium to median 26-78%
+2026-01-15,ET Money,Segment valuation premiums (Jan 2026),SEC_SMALLCAP250,-1,stated,Small-cap froth markers: P/E 177% premium to large caps against a usual 6%
+2026-01-15,ET Money,Segment valuation premiums (Jan 2026),NIFTY50,0,stated,Large caps the least expensive segment (premium up to 38%)
+2026-11-15,WeekendInvesting,Copper is Flashing a Bearish Signal,CMD_COPPER,-1,stated,Copper weakening since Aug 2026 with a bearish divergence; a red flag to watch
+2026-11-15,WeekendInvesting,Copper is Flashing a Bearish Signal,GLB_SP500,-1,inferred,Copper read as a warning for the AI trade and global risk
+2026-11-27,Investing With Upsurge,"Best ""Buy Low Sell High"" Strategy (Lalit Kumar Rathi)",SEC_IT,2,stated,IT named as today's sector-wide temporary hit: a contra buy in tranches
+2026-12-01,Bravos Research,The Bubble's credit warnings,GLB_SP500,-1,stated,Widening high-yield spreads and record hyperscaler CDS warn before US equities fall
+2026-12-01,Bravos Research,An Opportunity Like This Won't Come Again,US_TREASURY,1,inferred,Long Treasuries rally when PMI rolls over and central banks ease

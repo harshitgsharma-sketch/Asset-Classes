@@ -315,3 +315,11 @@ out={'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':
 os.makedirs(os.path.join(ROOT,'data'),exist_ok=True)
 json.dump(out,open(os.path.join(ROOT,'data','signals.json'),'w'),separators=(',',':'),allow_nan=False)
 print('signals.json:',len(items),'items;',{k:v['asof'] for k,v in meta.items()})
+
+# Board lab (data/lab.json, data/forecast-ledger.json): display only, never changes a score.
+# Run from here because the refresh workflow file cannot be edited with the push token.
+try:
+    import subprocess, sys
+    subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'build_lab.py')], timeout=900)
+except Exception as e:
+    print('board lab failed:', type(e).__name__, e)

@@ -1,0 +1,269 @@
+{
+ "beat_nifty_3y": {
+  "n": 874,
+  "months": 100,
+  "base_rate": 0.596,
+  "clim": {
+   "brier": 0.2707,
+   "skill_vs_clim": 0.0
+  },
+  "band_p": {
+   "brier": 0.2762,
+   "skill_vs_clim": -0.02
+  },
+  "logit": {
+   "brier": 0.2751,
+   "skill_vs_clim": -0.016
+  },
+  "logit_mom": {
+   "brier": 0.28,
+   "skill_vs_clim": -0.034
+  },
+  "reliability_band_model": [
+   {
+    "bin": "(0.3, 0.4]",
+    "n": 5,
+    "stated": 0.393,
+    "observed": 0.8
+   },
+   {
+    "bin": "(0.4, 0.5]",
+    "n": 188,
+    "stated": 0.445,
+    "observed": 0.787
+   },
+   {
+    "bin": "(0.5, 0.6]",
+    "n": 138,
+    "stated": 0.547,
+    "observed": 0.681
+   },
+   {
+    "bin": "(0.6, 0.7]",
+    "n": 324,
+    "stated": 0.637,
+    "observed": 0.475
+   },
+   {
+    "bin": "(0.7, 0.8]",
+    "n": 170,
+    "stated": 0.738,
+    "observed": 0.588
+   },
+   {
+    "bin": "(0.8, 1.0]",
+    "n": 49,
+    "stated": 0.827,
+    "observed": 0.429
+   }
+  ],
+  "by_band": {
+   "Accumulate": {
+    "n": 91,
+    "stated": 0.601,
+    "observed": 0.692
+   },
+   "Buy": {
+    "n": 76,
+    "stated": 0.682,
+    "observed": 0.526
+   },
+   "Exit": {
+    "n": 365,
+    "stated": 0.542,
+    "observed": 0.567
+   },
+   "Hold": {
+    "n": 104,
+    "stated": 0.725,
+    "observed": 0.587
+   },
+   "Strong buy": {
+    "n": 96,
+    "stated": 0.725,
+    "observed": 0.833
+   },
+   "Trim": {
+    "n": 142,
+    "stated": 0.593,
+    "observed": 0.493
+   }
+  },
+  "first_half": {
+   "band_p": 0.021,
+   "logit": 0.037,
+   "logit_mom": 0.015
+  },
+  "second_half": {
+   "band_p": -0.08,
+   "logit": -0.093,
+   "logit_mom": -0.104
+  }
+ },
+ "beat_7pct_3y": {
+  "n": 1016,
+  "months": 106,
+  "base_rate": 0.812,
+  "clim": {
+   "brier": 0.1688,
+   "skill_vs_clim": 0.0
+  },
+  "band_p": {
+   "brier": 0.1753,
+   "skill_vs_clim": -0.038
+  },
+  "logit": {
+   "brier": 0.1807,
+   "skill_vs_clim": -0.07
+  },
+  "logit_mom": {
+   "brier": 0.1895,
+   "skill_vs_clim": -0.122
+  },
+  "reliability_band_model": [
+   {
+    "bin": "(0.5, 0.6]",
+    "n": 24,
+    "stated": 0.538,
+    "observed": 1.0
+   },
+   {
+    "bin": "(0.6, 0.7]",
+    "n": 337,
+    "stated": 0.664,
+    "observed": 0.893
+   },
+   {
+    "bin": "(0.7, 0.8]",
+    "n": 273,
+    "stated": 0.732,
+    "observed": 0.714
+   },
+   {
+    "bin": "(0.8, 1.0]",
+    "n": 382,
+    "stated": 0.848,
+    "observed": 0.798
+   }
+  ],
+  "by_band": {
+   "Accumulate": {
+    "n": 104,
+    "stated": 0.678,
+    "observed": 0.827
+   },
+   "Buy": {
+    "n": 83,
+    "stated": 0.826,
+    "observed": 0.892
+   },
+   "Exit": {
+    "n": 412,
+    "stated": 0.772,
+    "observed": 0.806
+   },
+   "Hold": {
+    "n": 135,
+    "stated": 0.718,
+    "observed": 0.807
+   },
+   "Strong buy": {
+    "n": 99,
+    "stated": 0.85,
+    "observed": 1.0
+   },
+   "Trim": {
+    "n": 183,
+    "stated": 0.668,
+    "observed": 0.683
+   }
+  },
+  "first_half": {
+   "band_p": -0.029,
+   "logit": -0.019,
+   "logit_mom": 0.003
+  },
+  "second_half": {
+   "band_p": -0.059,
+   "logit": -0.187,
+   "logit_mom": -0.405
+  }
+ },
+ "fall10_12m": {
+  "n": 1424,
+  "months": 154,
+  "base_rate": 0.142,
+  "clim": {
+   "brier": 0.1253,
+   "skill_vs_clim": 0.0
+  },
+  "band_p": {
+   "brier": 0.1271,
+   "skill_vs_clim": -0.014
+  },
+  "logit": {
+   "brier": 0.1253,
+   "skill_vs_clim": -0.0
+  },
+  "logit_mom": {
+   "brier": 0.1271,
+   "skill_vs_clim": -0.014
+  },
+  "reliability_band_model": [
+   {
+    "bin": "(0.0, 0.2]",
+    "n": 1138,
+    "stated": 0.137,
+    "observed": 0.155
+   },
+   {
+    "bin": "(0.2, 0.3]",
+    "n": 286,
+    "stated": 0.227,
+    "observed": 0.091
+   }
+  ],
+  "by_band": {
+   "Accumulate": {
+    "n": 155,
+    "stated": 0.137,
+    "observed": 0.129
+   },
+   "Buy": {
+    "n": 119,
+    "stated": 0.123,
+    "observed": 0.109
+   },
+   "Exit": {
+    "n": 588,
+    "stated": 0.175,
+    "observed": 0.182
+   },
+   "Hold": {
+    "n": 183,
+    "stated": 0.131,
+    "observed": 0.109
+   },
+   "Strong buy": {
+    "n": 148,
+    "stated": 0.098,
+    "observed": 0.068
+   },
+   "Trim": {
+    "n": 231,
+    "stated": 0.19,
+    "observed": 0.139
+   }
+  },
+  "first_half": {
+   "band_p": -0.0,
+   "logit": 0.02,
+   "logit_mom": 0.002
+  },
+  "second_half": {
+   "band_p": -0.044,
+   "logit": -0.042,
+   "logit_mom": -0.049
+  }
+ }
+}

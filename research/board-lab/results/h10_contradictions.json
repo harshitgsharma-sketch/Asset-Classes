@@ -1,0 +1,68 @@
+{
+ "nifty_vs_gold": {
+  "n": 167,
+  "corr_valuation_gap": -0.367,
+  "corr_ratio_pct": -0.678,
+  "disagree_months": 65,
+  "valuation_gap_right": 0.523,
+  "ratio_pct_right": 0.477,
+  "disagree_periods": [
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023"
+  ],
+  "gap_half_life_months": 14.2
+ },
+ "mid_vs_large": {
+  "n": 162,
+  "corr_valuation_gap": 0.142,
+  "corr_price_ratio_pct": -0.398,
+  "disagree_months": 60,
+  "valuation_gap_right": 0.617,
+  "price_ratio_pct_right": 0.383,
+  "disagree_periods": [
+   "2010",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2019",
+   "2020",
+   "2021"
+  ],
+  "gap_half_life_months": 12.0
+ },
+ "small_vs_large": {
+  "n": 94,
+  "corr_valuation_gap": 0.486,
+  "corr_price_ratio_pct": -0.75,
+  "disagree_months": 29,
+  "valuation_gap_right": 0.0,
+  "price_ratio_pct_right": 1.0,
+  "disagree_periods": [
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2023"
+  ],
+  "gap_half_life_months": 19.2
+ },
+ "today": {
+  "nifty_val": 30.0,
+  "gold_price_pct": 88.0,
+  "nifty_gold_ratio_pct": 24.0,
+  "mid_val": 73.0,
+  "mid_large_ratio_pct": 93.0,
+  "small_val": 79.0,
+  "small_large_ratio_pct": 83.0
+ }
+}

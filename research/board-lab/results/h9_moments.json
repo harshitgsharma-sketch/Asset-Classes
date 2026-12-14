@@ -1,0 +1,428 @@
+{
+ "2018-01": {
+  "label": "Small-cap peak",
+  "proxy": {
+   "NIFTY50": {
+    "val": 93.0,
+    "band": "Exit",
+    "fwd12": -0.004,
+    "fwd36": 0.284
+   },
+   "MIDCAP": {
+    "val": 95.0,
+    "band": "Exit",
+    "fwd12": -0.142,
+    "fwd36": 0.14
+   },
+   "SMALLCAP": {
+    "val": 92.0,
+    "band": "Exit",
+    "fwd12": -0.278,
+    "fwd36": -0.098
+   },
+   "BANK": {
+    "val": 98.0,
+    "band": "Exit",
+    "fwd12": 0.001,
+    "fwd36": 0.126
+   },
+   "IT": {
+    "val": 44.0,
+    "band": "Accumulate",
+    "fwd12": 0.217,
+    "fwd36": 1.019
+   },
+   "FMCG": {
+    "val": 94.0,
+    "band": "Exit",
+    "fwd12": 0.114,
+    "fwd36": 0.27
+   },
+   "PHARMA": {
+    "val": 80.0,
+    "band": "Exit",
+    "fwd12": -0.054,
+    "fwd36": 0.323
+   },
+   "METAL": {
+    "val": 97.0,
+    "band": "Exit",
+    "fwd12": -0.255,
+    "fwd36": -0.187
+   },
+   "REALTY": {
+    "val": 70.0,
+    "band": "Trim",
+    "fwd12": -0.334,
+    "fwd36": -0.099
+   },
+   "AUTO": {
+    "val": 65.0,
+    "band": "Trim",
+    "fwd12": -0.285,
+    "fwd36": -0.122
+   }
+  }
+ },
+ "2020-03": {
+  "label": "Covid crash",
+  "proxy": {
+   "NIFTY50": {
+    "val": 15.0,
+    "band": "Strong buy",
+    "fwd12": 0.725,
+    "fwd36": 1.087
+   },
+   "MIDCAP": {
+    "val": 13.0,
+    "band": "Strong buy",
+    "fwd12": 1.016,
+    "fwd36": 1.59
+   },
+   "SMALLCAP": {
+    "val": 28.0,
+    "band": "Buy",
+    "fwd12": 1.187,
+    "fwd36": 1.816
+   },
+   "BANK": {
+    "val": 3.0,
+    "band": "Strong buy",
+    "fwd12": 0.74,
+    "fwd36": 1.146
+   },
+   "IT": {
+    "val": 8.0,
+    "band": "Strong buy",
+    "fwd12": 1.058,
+    "fwd36": 1.376
+   },
+   "FMCG": {
+    "val": 20.0,
+    "band": "Strong buy",
+    "fwd12": 0.301,
+    "fwd36": 0.783
+   },
+   "PHARMA": {
+    "val": 1.0,
+    "band": "Strong buy",
+    "fwd12": 0.719,
+    "fwd36": 0.708
+   },
+   "METAL": {
+    "val": 5.0,
+    "band": "Strong buy",
+    "fwd12": 1.543,
+    "fwd36": 2.679
+   },
+   "REALTY": {
+    "val": 78.0,
+    "band": "Trim",
+    "fwd12": 0.909,
+    "fwd36": 1.226
+   },
+   "AUTO": {
+    "val": 1.0,
+    "band": "Strong buy",
+    "fwd12": 1.098,
+    "fwd36": 1.66
+   }
+  }
+ },
+ "2021-10": {
+  "label": "Post-Covid peak",
+  "proxy": {
+   "NIFTY50": {
+    "val": 82.0,
+    "band": "Exit",
+    "fwd12": 0.033,
+    "fwd36": 0.419
+   },
+   "MIDCAP": {
+    "val": 100.0,
+    "band": "Exit",
+    "fwd12": 0.053,
+    "fwd36": 0.873
+   },
+   "SMALLCAP": {
+    "val": 97.0,
+    "band": "Exit",
+    "fwd12": 0.01,
+    "fwd36": 0.938
+   },
+   "BANK": {
+    "val": 74.0,
+    "band": "Trim",
+    "fwd12": 0.065,
+    "fwd36": 0.35
+   },
+   "IT": {
+    "val": 98.0,
+    "band": "Exit",
+    "fwd12": -0.148,
+    "fwd36": 0.246
+   },
+   "FMCG": {
+    "val": 66.0,
+    "band": "Trim",
+    "fwd12": 0.183,
+    "fwd36": 0.631
+   },
+   "PHARMA": {
+    "val": 8.0,
+    "band": "Strong buy",
+    "fwd12": -0.04,
+    "fwd36": 0.677
+   },
+   "METAL": {
+    "val": 96.0,
+    "band": "Exit",
+    "fwd12": 0.097,
+    "fwd36": 0.751
+   },
+   "REALTY": {
+    "val": 99.0,
+    "band": "Exit",
+    "fwd12": -0.117,
+    "fwd36": 1.024
+   },
+   "AUTO": {
+    "val": 53.0,
+    "band": "Hold",
+    "fwd12": 0.198,
+    "fwd36": 1.137
+   }
+  }
+ },
+ "2022-06": {
+  "label": "2022 low",
+  "proxy": {
+   "NIFTY50": {
+    "val": 53.0,
+    "band": "Hold",
+    "fwd12": 0.229,
+    "fwd36": 0.674
+   },
+   "MIDCAP": {
+    "val": 85.0,
+    "band": "Exit",
+    "fwd12": 0.344,
+    "fwd36": 1.231
+   },
+   "SMALLCAP": {
+    "val": 86.0,
+    "band": "Exit",
+    "fwd12": 0.315,
+    "fwd36": 1.247
+   },
+   "BANK": {
+    "val": 37.0,
+    "band": "Accumulate",
+    "fwd12": 0.35,
+    "fwd36": 0.757
+   },
+   "IT": {
+    "val": 82.0,
+    "band": "Exit",
+    "fwd12": 0.084,
+    "fwd36": 0.489
+   },
+   "FMCG": {
+    "val": 49.0,
+    "band": "Accumulate",
+    "fwd12": 0.404,
+    "fwd36": 0.532
+   },
+   "PHARMA": {
+    "val": 38.0,
+    "band": "Accumulate",
+    "fwd12": 0.141,
+    "fwd36": 0.855
+   },
+   "METAL": {
+    "val": 85.0,
+    "band": "Exit",
+    "fwd12": 0.344,
+    "fwd36": 1.092
+   },
+   "REALTY": {
+    "val": 92.0,
+    "band": "Exit",
+    "fwd12": 0.355,
+    "fwd36": 1.586
+   },
+   "AUTO": {
+    "val": 56.0,
+    "band": "Hold",
+    "fwd12": 0.303,
+    "fwd36": 1.088
+   }
+  },
+  "GOLD": {
+   "score": 45.4,
+   "signal": "ACCUMULATE SLOWLY"
+  },
+  "NIFTY_board": {
+   "score": 53.2,
+   "signal": "HOLD"
+  },
+  "BTC": {
+   "score": 21.6,
+   "signal": "BUY"
+  }
+ },
+ "2024-09": {
+  "label": "2024 peak",
+  "proxy": {
+   "NIFTY50": {
+    "val": 76.0,
+    "band": "Trim",
+    "fwd12": -0.035,
+    "fwd36": null
+   },
+   "MIDCAP": {
+    "val": 100.0,
+    "band": "Exit",
+    "fwd12": -0.052,
+    "fwd36": null
+   },
+   "SMALLCAP": {
+    "val": 94.0,
+    "band": "Exit",
+    "fwd12": -0.088,
+    "fwd36": null
+   },
+   "BANK": {
+    "val": 24.0,
+    "band": "Buy",
+    "fwd12": 0.039,
+    "fwd36": null
+   },
+   "IT": {
+    "val": 94.0,
+    "band": "Exit",
+    "fwd12": -0.18,
+    "fwd36": null
+   },
+   "FMCG": {
+    "val": 100.0,
+    "band": "Exit",
+    "fwd12": -0.148,
+    "fwd36": null
+   },
+   "PHARMA": {
+    "val": 61.0,
+    "band": "Hold",
+    "fwd12": -0.072,
+    "fwd36": null
+   },
+   "METAL": {
+    "val": 99.0,
+    "band": "Exit",
+    "fwd12": -0.007,
+    "fwd36": null
+   },
+   "REALTY": {
+    "val": 96.0,
+    "band": "Exit",
+    "fwd12": -0.208,
+    "fwd36": null
+   },
+   "AUTO": {
+    "val": 94.0,
+    "band": "Exit",
+    "fwd12": -0.009,
+    "fwd36": null
+   }
+  },
+  "GOLD": {
+   "score": 50.3,
+   "signal": "HOLD"
+  },
+  "NIFTY_board": {
+   "score": 66.0,
+   "signal": "TRIM"
+  },
+  "BTC": {
+   "score": 51.4,
+   "signal": "HOLD"
+  }
+ },
+ "2025-03": {
+  "label": "2025 correction low",
+  "proxy": {
+   "NIFTY50": {
+    "val": 50.0,
+    "band": "Hold",
+    "fwd12": -0.04,
+    "fwd36": null
+   },
+   "MIDCAP": {
+    "val": 92.0,
+    "band": "Exit",
+    "fwd12": 0.023,
+    "fwd36": null
+   },
+   "SMALLCAP": {
+    "val": 88.0,
+    "band": "Exit",
+    "fwd12": -0.049,
+    "fwd36": null
+   },
+   "BANK": {
+    "val": 12.0,
+    "band": "Strong buy",
+    "fwd12": -0.017,
+    "fwd36": null
+   },
+   "IT": {
+    "val": 72.0,
+    "band": "Trim",
+    "fwd12": -0.193,
+    "fwd36": null
+   },
+   "FMCG": {
+    "val": 66.0,
+    "band": "Trim",
+    "fwd12": -0.138,
+    "fwd36": null
+   },
+   "PHARMA": {
+    "val": 21.0,
+    "band": "Buy",
+    "fwd12": 0.059,
+    "fwd36": null
+   },
+   "METAL": {
+    "val": 94.0,
+    "band": "Exit",
+    "fwd12": 0.236,
+    "fwd36": null
+   },
+   "REALTY": {
+    "val": 88.0,
+    "band": "Exit",
+    "fwd12": -0.233,
+    "fwd36": null
+   },
+   "AUTO": {
+    "val": 60.0,
+    "band": "Hold",
+    "fwd12": 0.128,
+    "fwd36": null
+   }
+  },
+  "GOLD": {
+   "score": 53.3,
+   "signal": "HOLD"
+  },
+  "NIFTY_board": {
+   "score": 48.5,
+   "signal": "ACCUMULATE"
+  },
+  "BTC": {
+   "score": 56.1,
+   "signal": "HOLD"
+  }
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "n": 1016,
+ "months": 106,
+ "uncond": {
+  "cover80": 0.719,
+  "cover50": 0.478,
+  "stated_loss": 0.127,
+  "observed_loss": 0.116,
+  "pinball": 0.1479,
+  "brier_loss": 0.1129
+ },
+ "band": {
+  "cover80": 0.662,
+  "cover50": 0.385,
+  "stated_loss": 0.141,
+  "observed_loss": 0.116,
+  "pinball": 0.1556,
+  "brier_loss": 0.1223
+ },
+ "boot": {
+  "cover80": 0.918,
+  "cover50": 0.639,
+  "stated_loss": 0.233,
+  "observed_loss": 0.116,
+  "pinball": 0.1709,
+  "brier_loss": 0.1445
+ },
+ "band_cover80_by_band": {
+  "Accumulate": 0.66,
+  "Buy": 0.64,
+  "Exit": 0.62,
+  "Hold": 0.74,
+  "Strong buy": 0.81,
+  "Trim": 0.63
+ },
+ "loss_by_band_walkforward": {
+  "Accumulate": {
+   "stated": 0.134,
+   "observed": 0.058,
+   "n": 104
+  },
+  "Buy": {
+   "stated": 0.048,
+   "observed": 0.048,
+   "n": 83
+  },
+  "Exit": {
+   "stated": 0.154,
+   "observed": 0.124,
+   "n": 412
+  },
+  "Hold": {
+   "stated": 0.089,
+   "observed": 0.141,
+   "n": 135
+  },
+  "Strong buy": {
+   "stated": 0.114,
+   "observed": 0.0,
+   "n": 99
+  },
+  "Trim": {
+   "stated": 0.208,
+   "observed": 0.208,
+   "n": 183
+  }
+ },
+ "full_sample_by_band": {
+  "36m": {
+   "Accumulate": {
+    "n": 174,
+    "q": [
+     0.026,
+     0.205,
+     0.505,
+     0.842,
+     1.208
+    ],
+    "p_loss": 0.086,
+    "p_beat_debt": 0.736,
+    "worst": -0.181,
+    "indices": 10
+   },
+   "Buy": {
+    "n": 148,
+    "q": [
+     0.186,
+     0.374,
+     0.533,
+     0.797,
+     1.127
+    ],
+    "p_loss": 0.041,
+    "p_beat_debt": 0.878,
+    "worst": -0.465,
+    "indices": 10
+   },
+   "Exit": {
+    "n": 491,
+    "q": [
+     -0.022,
+     0.305,
+     0.512,
+     0.847,
+     1.119
+    ],
+    "p_loss": 0.11,
+    "p_beat_debt": 0.825,
+    "worst": -0.445,
+    "indices": 10
+   },
+   "Hold": {
+    "n": 195,
+    "q": [
+     -0.034,
+     0.295,
+     0.495,
+     0.837,
+     1.081
+    ],
+    "p_loss": 0.108,
+    "p_beat_debt": 0.79,
+    "worst": -0.294,
+    "indices": 10
+   },
+   "Strong buy": {
+    "n": 176,
+    "q": [
+     0.283,
+     0.564,
+     0.79,
+     1.035,
+     1.31
+    ],
+    "p_loss": 0.062,
+    "p_beat_debt": 0.926,
+    "worst": -0.479,
+    "indices": 10
+   },
+   "Trim": {
+    "n": 223,
+    "q": [
+     -0.137,
+     0.091,
+     0.436,
+     0.776,
+     1.035
+    ],
+    "p_loss": 0.206,
+    "p_beat_debt": 0.673,
+    "worst": -0.501,
+    "indices": 10
+   }
+  },
+  "60m": {
+   "Accumulate": {
+    "n": 153,
+    "q": [
+     0.442,
+     0.726,
+     1.066,
+     1.475,
+     1.995
+    ],
+    "p_loss": 0.0,
+    "p_beat_debt": 0.908,
+    "worst": 0.112,
+    "indices": 10
+   },
+   "Buy": {
+    "n": 143,
+    "q": [
+     0.582,
+     0.85,
+     1.019,
+     1.685,
+     2.493
+    ],
+    "p_loss": 0.021,
+    "p_beat_debt": 0.937,
+    "worst": -0.161,
+    "indices": 10
+   },
+   "Exit": {
+    "n": 384,
+    "q": [
+     0.266,
+     0.609,
+     0.835,
+     1.191,
+     1.852
+    ],
+    "p_loss": 0.034,
+    "p_beat_debt": 0.859,
+    "worst": -0.423,
+    "indices": 10
+   },
+   "Hold": {
+    "n": 143,
+    "q": [
+     0.354,
+     0.552,
+     0.833,
+     1.261,
+     1.791
+    ],
+    "p_loss": 0.014,
+    "p_beat_debt": 0.874,
+    "worst": -0.285,
+    "indices": 10
+   },
+   "Strong buy": {
+    "n": 162,
+    "q": [
+     0.46,
+     0.952,
+     1.638,
+     2.044,
+     2.797
+    ],
+    "p_loss": 0.0,
+    "p_beat_debt": 0.914,
+    "worst": 0.156,
+    "indices": 10
+   },
+   "Trim": {
+    "n": 182,
+    "q": [
+     0.22,
+     0.449,
+     0.941,
+     1.231,
+     1.946
+    ],
+    "p_loss": 0.027,
+    "p_beat_debt": 0.78,
+    "worst": -0.284,
+    "indices": 10
+   }
+  }
+ }
+}

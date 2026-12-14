@@ -2,7 +2,7 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 14 · **Built:** 6 (1 flag, 3 scored, 2 display) · **Checked against data:** 4
+**Open candidates:** 15 · **Built:** 6 (1 flag, 3 scored, 2 display), plus 5 lab tools (display only, #74–#77, #79) · **Checked against data:** 4, plus 10 lab tests
 
 **Next to build, in order:**
 1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
@@ -22,6 +22,17 @@ Everything else is blocked on data.
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Research batch, 2026-12-13: [Board lab: ten ideas tested before they were built](board-lab-research-2026-12.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 74 | **Forecast ledger:** freeze each month's headline readings with a stated chance and grade them when the horizon passes | **Built (Lab, display only), 2026-12-13** | `scripts/build_lab.py` → `data/forecast-ledger.json` (append-only) and the Lab tab | Walk-forward on NSE indices: band odds did not beat the base rate (Brier skill −1% to −4%), but the ranking held at the extremes (Strong buy beat the Nifty 83% of the time, Trim 49%). So the stated chances stay close to the base rate and the grade is about ranking. 12-month grades start Dec 2027. |
+| 75 | **Historical twins:** the five most similar past index-months and what followed | **Built (Lab, display only, labelled "not a forecast")** | Lab tab and the panel of the 10 NSE indices | No forecasting skill once a look-ahead bug was fixed (information coefficient ≈ 0). When the twins agree, the error is smaller (8.8% vs 12.8% over 3 yrs), so the spread is shown as uncertainty. |
+| 76 | **Price ladder:** the price at which each band line is crossed, all other inputs fixed; plus the provisional-score fix | **Built (display), 2026-12-13** | `scripts/build_lab.py` (re-uses `provisional_scores.py`); panel of gold, Nifty 50, Bitcoin, silver, Brent, copper | All six scores rise steadily with price. Fix: the provisional scorer now scales the Nifty's hand-entered forward P/E, P/B and earnings yield (`i06`, `i23`, `i34`) with price, as `cmd_sens` already did (provisional Nifty 52.9 → 53.4). |
+| 77 | **3-year outcome range** per reading | **Built (display)** | Panel of items with a return history | Pooled band history covered only 66–72% of outcomes in its "80%" range; a block bootstrap 92%. The average of the two covered 85% / 55% with no tuning, so that is what is shown. |
+| 78 | **Size rotation: lean on the relative price ratio, not the relative valuation gap** | **Checked against data: candidate** | `scripts/size_rotation.py` pillar weights | 2010–26: small-vs-large price-ratio percentile correlated −0.75 with the next 3 yrs; the valuation gap +0.49 (wrong sign). Mid-vs-large −0.40 vs +0.14. Few independent episodes (gap half-life 12–19 months), so show before changing weights. |
+| 79 | **Path-risk flag on cheap readings:** earnings down 10%+ in 12 months, or 40%+ below the high | **Built (display only)** | Panel of the NSE indices; stocks use their own EPS history and distance from high | Among cheap months these flags lifted the chance of a 3-yr loss to 19–22% (vs about 5%) and the interim fall to −16% to −21%; price weakness alone (below trend, down 20%, de-rating) did *not* mark traps. Advice is "stage it", not "avoid". |
 
 ## Week of 2026-12-12: [Contra investing: Lalit Kumar Rathi and related videos](upsurge-contra-investing.md)
 

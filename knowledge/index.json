@@ -313,6 +313,23 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "board-lab-research-2026-12",
+      "title": "Board lab: ten ideas tested before they were built",
+      "file": "board-lab-research-2026-12.md",
+      "source": "Our tests on NSE data + finfluencer research",
+      "source_url": "",
+      "added": "2026-12-13",
+      "tags": [
+        "calibration",
+        "back-test",
+        "analogs",
+        "value traps",
+        "tax",
+        "claims"
+      ],
+      "pinned": false
     }
   ]
 }

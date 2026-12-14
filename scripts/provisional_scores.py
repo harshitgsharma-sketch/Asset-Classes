@@ -23,6 +23,11 @@ def live_prices():
     return p.get('fetched_at'), {k: v['value'] for k, v in p.get('values', {}).items() if v.get('value') is not None}
 
 
+# Ratios typed in by hand that move one-for-one with the price (earnings and book value fixed between runs).
+# Same rule as nifty_oscillator.cmd_sens: forward P/E and P/B scale with the price, earnings yield inversely.
+PRICE_RATIOS = {'nifty_oscillator': ('nifty', {'i06': 1, 'i23': 1, 'i34': -1})}
+
+
 def rescore_filled(mod, price_map, live):
     """Engines whose price-driven indicators are filled by fill_derived() only where blank.
     For each indicator: new = hand value (or derived value) + (derived at live price - derived at
@@ -48,6 +53,12 @@ def rescore_filled(mod, price_map, live):
             row[c] = float(base) + float(b) - float(a); changed.append(c)
     for col, (_, v) in used.items():
         row[col] = v
+    pr = PRICE_RATIOS.get(mod.__name__)
+    if pr and pr[0] in used:
+        f = used[pr[0]][1] / used[pr[0]][0]
+        for c, sign in pr[1].items():
+            if pd.notna(row.get(c)):
+                row[c] = float(row[c]) * (f if sign > 0 else 1 / f); changed.append(c)
     official = mod.score_row(orig.to_dict())
     prov = mod.score_row(row)
     return raw.loc[last, 'month'], official, prov, used, changed
