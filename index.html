@@ -324,6 +324,8 @@ body{transition:padding-right .2s ease}
 .tm-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
 .tm-t{cursor:default}.tm-r{display:flex;justify-content:space-between;gap:6px;font-size:11px;margin-top:4px;color:var(--ink-2)}
 .lab-grid2 .kv{grid-template-columns:minmax(120px,1fr) auto}
+.pbs{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin:1px 0;border:1px solid var(--line-2);white-space:nowrap}.pbs.due{border-color:#fab219;background:#fab21922}.pbs.wait{border-color:#d03b3b;background:#d03b3b14}.pbs.info{border-color:#0ca30c;background:#0ca30c14}.pbs.next{color:var(--ink-2)}
+.pbrail{display:block;margin-bottom:2px}.pbt td{vertical-align:top}.pbdue{display:flex;flex-wrap:wrap;gap:6px 18px}.pbsnap{margin-bottom:14px}.pbsh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.pbul{list-style:none;padding:0;margin:0}.pbul li{padding:3px 0}
 .txg,.txm{padding:4px 6px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);color:var(--ink);text-align:right}
 </style>
 </head>
@@ -346,6 +348,7 @@ body{transition:padding-right .2s ease}
   <a href="#crypto">Crypto</a>
   <a href="#fixed">Fixed income</a>
   <a href="#realestate">Real estate</a>
+  <a href="#playbook">Playbook</a>
   <a href="#portfolio">My portfolio</a>
   <a href="#lab">Lab</a>
   <span class="navx"><a href="#knowledge">Knowledge</a><a href="#notes">Design notes</a></span>
@@ -359,7 +362,7 @@ body{transition:padding-right .2s ease}
   const v=document.getElementById('view');v.innerHTML='<div class="loading">Loading the latest readings…</div>';
   fetch('data/signals.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   .then(d=>{window.__DATA__=d;const s=document.createElement('script');s.src='app.js?t='+Date.now();
-    s.onload=()=>{const l=document.createElement('script');l.src='lab.js?t='+Date.now();document.body.appendChild(l)};document.body.appendChild(s)})
+    s.onload=()=>{const l=document.createElement('script');l.src='lab.js?t='+Date.now();l.onload=()=>{const q=document.createElement('script');q.src='playbook.js?t='+Date.now();document.body.appendChild(q)};document.body.appendChild(l)};document.body.appendChild(s)})
   .catch(e=>{v.innerHTML='<div class="loading">Could not load data/signals.json ('+e.message+'). If you opened the file directly, serve the folder instead (for example: python3 -m http.server).</div>'});
   /* installable and readable offline: the service worker keeps the last copy of the page and data */
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

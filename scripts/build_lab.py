@@ -355,6 +355,82 @@ def evidence():
                      for k, v in h2.items() if k.split('|')[2] == 'pooled' and k.split('|')[1] in ('full', 'price_only')})
 
 
+# ------------------------------------------------------------------ sector playbook (knowledge/contra-value-entry-exit-2026-12.md)
+def playbook(sig, para):
+    """Live status for the hand-kept enter/exit levels in knowledge/sector-playbook.json."""
+    pb = json.load(open(os.path.join(ROOT, 'knowledge', 'sector-playbook.json')))
+    px = price_now(sig, para)
+    items = {i['id']: i for i in sig['items']}
+    pit = para.get('items') or {}
+    asof = datetime.date.fromisoformat(pb['asof'])
+    age = (TODAY - asof).days
+
+    def trend(iid):
+        g = (pit.get(iid) or {}).get('gap')
+        return None if g is None else float(g)
+
+    rows = []
+    for r in pb['rows']:
+        iid = r['id']
+        p, pat = px.get(iid, (None, None))
+        it = items.get(iid) or {}
+        o = dict(r, name=it.get('name', iid), score=it.get('score'), price=R(p, 2) if p else None, price_at=pat, trend_gap=trend(iid))
+        o['since_ref'] = R(p / r['ref'] - 1, 4) if p and r.get('ref') else None
+        st = []   # (kind, text) kind: due / next / wait / info
+        if p:
+            if r['side'] in ('enter', 'watch'):
+                trims = r.get('trim') or []
+                hit = [t for t in trims if p >= t]
+                nxt = next((t for t in trims if p < t), None)
+                adds = r.get('add') or []
+                got = [a for a in adds if p <= a]
+                nadd = next((a for a in adds if p > a), None)
+                if hit:
+                    st.append(('due', f'Trim {len(hit)}/3 due: above {hit[-1]:,}'))
+                if got:
+                    st.append(('due', f'Buy {len(got)}/3: at or below {got[-1]:,}'))
+                elif r['side'] == 'enter' and not adds and not hit and r.get('pctl') is not None and r['pctl'] <= 30:
+                    st.append(('due', 'In the entry zone'))
+                if r.get('confirm') == 'enter':
+                    g = o['trend_gap']
+                    if g is not None:
+                        st.append(('info' if g > 0 else 'wait', f'Trend confirmed: {g * 100:+.1f}% vs 150-day EMA' if g > 0 else f'Below trend ({g * 100:+.1f}% vs 150-day EMA): wait to add'))
+                if nadd and not got:
+                    st.append(('next', f'Next buy {nadd:,} ({nadd / p - 1:+.1%})'))
+                if nxt:
+                    st.append(('next', f'Next trim {nxt:,} ({nxt / p - 1:+.1%})'))
+            else:
+                sells = r.get('sell') or []
+                hit = [t for t in sells if p >= t]
+                nxt = next((t for t in sells if p < t), None)
+                if sells:
+                    st.append(('due', f'Sell {len(hit)}/3 now' if hit else 'Below the first sell level'))
+                    if nxt:
+                        st.append(('next', f'Next sell {nxt:,} ({nxt / p - 1:+.1%})'))
+                bb = r.get('buyback') or []
+                if bb:
+                    st.append(('next', f'Buy back ⅓ at {bb[0]:,} ({bb[0] / p - 1:+.1%})'))
+                if r.get('confirm') == 'exit' and o['trend_gap'] is not None and o['trend_gap'] < 0:
+                    st.append(('due', f'Below its 150-day EMA ({o["trend_gap"] * 100:+.1f}%): early-exit warning for the rest'))
+        sc = it.get('score')
+        if sc is not None and r['side'] in ('enter', 'watch') and sc > 65:
+            st.append(('due', f'Board score {sc:.0f} is past 65: a trim signal'))
+        o['status'] = st
+        rows.append(o)
+
+    stocks = []
+    for s in pb.get('stocks', []):
+        it = items.get(s['id'])
+        if not it:
+            continue
+        g = trend(s['id'])
+        stocks.append(dict(s, name=it['name'], score=it.get('score'), band=it.get('band'), trend_gap=g,
+                           ok=(not s.get('confirm')) or (g is not None and g > 0)))
+    due = sum(1 for o in rows for k, _ in o['status'] if k == 'due')
+    return {'asof': pb['asof'], 'age_days': age, 'stale': age > pb.get('recompute_after_days', 35), 'note': pb['note'],
+            'rows': rows, 'stocks': stocks, 'evidence': pb['evidence'], 'rules': pb['rules'], 'actions_due': due}
+
+
 def main():
     sig = signals()
     para = json.load(open(os.path.join(D, 'parabolic.json'))) if os.path.exists(os.path.join(D, 'parabolic.json')) else {}
@@ -363,7 +439,7 @@ def main():
     P = lab.panel()
     parts = [('indices', lambda: nse_parts(P)), ('ranges', other_ranges), ('ladder', ladder), ('pairs', lambda: contradictions(P)),
              ('timeline', lambda: timeline(P)), ('claims', claims), ('consensus', lambda: consensus(items_by_id)),
-             ('ledger', lambda: ledger(sig, para)), ('evidence', evidence)]
+             ('ledger', lambda: ledger(sig, para)), ('evidence', evidence), ('playbook', lambda: playbook(sig, para))]
     for name, fn in parts:
         try:
             out[name] = fn()

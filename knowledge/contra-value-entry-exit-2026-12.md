@@ -274,6 +274,9 @@ Too little history for a percentile that means anything; indexpe.in's own label 
 
 ## What this means for the board
 
+The enter/exit levels, stock readings and rules from this note are on the board's **Playbook** page, checked daily against index closes. They live in [`sector-playbook.json`](sector-playbook.json): when the levels are recomputed each month, update that file too.
+
+
 Triaged in the [board backlog](board-backlog.md) as #68:
 - **Board candidate:** choose each sector's valuation yardstick by back-test, not by family: FMCG and Realty valuation was not predictive; Pharma and Auto at the 80th percentile were strong exit signals; Bank on P/B, not P/E. Needs the sectors model's C1 weights reviewed and shown before anything changes.
 - **Knowledge only:** the staging and price-confirmation rules (IT needs confirmation; banks and cyclicals don't), which match the board's existing staging advice.

@@ -1,7 +1,7 @@
 /* Entry/Exit Board service worker: network first, so the board is always current when online;
    the last good copy of the page, script and data is served when offline. Same-origin GETs only. */
-const CACHE='eeb-v2';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','index.html','app.js','lab.js','data/signals.json','data/lab.json','icon.svg','manifest.webmanifest']).catch(()=>{})))});
+const CACHE='eeb-v3';
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','index.html','app.js','lab.js','playbook.js','data/signals.json','data/lab.json','icon.svg','manifest.webmanifest']).catch(()=>{})))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
   const r=e.request,u=new URL(r.url);
