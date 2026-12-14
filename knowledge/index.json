@@ -302,19 +302,6 @@
       "pinned": false
     },
     {
-      "slug": "monthly-summary-2026-11",
-      "title": "Monthly summary: November 2026",
-      "file": "monthly-summary-2026-11.md",
-      "source": "Board, generated",
-      "source_url": "",
-      "added": "2026-11-19",
-      "tags": [
-        "monthly",
-        "summary"
-      ],
-      "pinned": false
-    },
-    {
       "slug": "board-lab-research-2026-12",
       "title": "Board lab: ten ideas tested before they were built",
       "file": "board-lab-research-2026-12.md",
@@ -328,6 +315,19 @@
         "value traps",
         "tax",
         "claims"
+      ],
+      "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-11",
+      "title": "Monthly summary: November 2026",
+      "file": "monthly-summary-2026-11.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-11-19",
+      "tags": [
+        "monthly",
+        "summary"
       ],
       "pinned": false
     }
