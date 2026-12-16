@@ -68,6 +68,13 @@ def stock_symbols():
     return out
 
 
+class ShortHistory(ValueError):
+    """Too few daily closes for the trend check; carries what there is, so the latest price is still usable."""
+    def __init__(self, rows):
+        super().__init__(f'only {len(rows)} daily closes')
+        self.rows = rows
+
+
 def fetch(symbol):
     url = ('https://query1.finance.yahoo.com/v8/finance/chart/' + urllib.parse.quote(symbol, safe='')
            + '?range=10y&interval=1d')
@@ -79,7 +86,7 @@ def fetch(symbol):
             ts, cl = res['timestamp'], res['indicators']['quote'][0]['close']
             rows = [(datetime.datetime.utcfromtimestamp(t).date().isoformat(), c) for t, c in zip(ts, cl) if c]
             if len(rows) < SPAN + 20:
-                raise ValueError(f'only {len(rows)} daily closes')
+                raise ShortHistory(rows)
             return rows
         except Exception as e:
             last = e
@@ -261,6 +268,8 @@ def main():
                 hist[iid] = rows
             return iid, dict(analyse(rows), symbol=sym)
         except Exception as e:
+            if isinstance(e, ShortHistory) and e.rows and 'gap' not in old.get(iid, {}):   # price only, no trend reading
+                return iid, {'symbol': sym, 'asof': e.rows[-1][0], 'close': round(e.rows[-1][1], 4), 'error': str(e)}
             if iid in old:
                 return iid, dict(old[iid], note=f'fetch failed ({type(e).__name__}); kept previous reading')
             return iid, {'symbol': sym, 'error': f'{type(e).__name__}: {e}'[:120]}
