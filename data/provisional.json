@@ -1,31 +1,31 @@
 {
- "prices_at": "2026-12-22T02:22:39+00:00",
+ "prices_at": "2026-12-23T07:43:27+00:00",
  "items": {
   "GOLD": {
    "month": "2026-11",
    "official_recomputed": 51.8,
-   "score": 49.7,
+   "score": 49.6,
    "buckets": {
-    "Valuation": 53.7,
+    "Valuation": 53.5,
     "Timing": 53.9,
-    "Filter": 33.4
+    "Filter": 33.2
    },
    "prices": {
     "gold_usd": [
      3875.0,
-     3630.2
+     3615.6
     ],
     "silver_usd": [
      47.1,
-     42.34
+     41.43
     ],
     "brent_usd": [
      93.1,
-     88.37
+     89.78
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ]
    },
    "indicators_moved": 7
@@ -33,28 +33,28 @@
   "NIFTY50": {
    "month": "2026-11",
    "official_recomputed": 51.4,
-   "score": 52.5,
+   "score": 52.2,
    "buckets": {
-    "Valuation": 49.0,
-    "Timing": 63.2,
-    "Filter": 37.8
+    "Valuation": 48.5,
+    "Timing": 63.1,
+    "Filter": 37.5
    },
    "prices": {
     "nifty": [
      25200.0,
-     25562.55
+     25455.75
     ],
     "gold_usd": [
      3875.0,
-     3630.2
+     3615.6
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ],
     "brent_usd": [
      93.1,
-     88.37
+     89.78
     ]
    },
    "indicators_moved": 12
@@ -62,20 +62,20 @@
   "BTC": {
    "month": "2026-11",
    "official_recomputed": 27.1,
-   "score": 22.6,
+   "score": 22.8,
    "buckets": {
-    "Valuation": 4.2,
-    "Timing": 13.8,
+    "Valuation": 4.7,
+    "Timing": 14.0,
     "Filter": 79.1
    },
    "prices": {
     "btc_usd": [
      58027.0,
-     45070.0
+     47222.0
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ]
    },
    "indicators_moved": 5
@@ -83,24 +83,24 @@
   "CMD_SILVER": {
    "month": "2026-11",
    "official_recomputed": 34.5,
-   "score": 36.9,
+   "score": 35.8,
    "buckets": {
-    "Valuation": 34.6,
-    "Timing": 42.9,
-    "Filter": 27.2
+    "Valuation": 32.3,
+    "Timing": 42.8,
+    "Filter": 26.1
    },
    "prices": {
     "silver_usd": [
      42.0,
-     42.34
+     41.43
     ],
     "gold_usd": [
      3875.0,
-     3630.2
+     3615.6
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ]
    },
    "indicators_moved": null
@@ -108,24 +108,24 @@
   "CMD_BRENT": {
    "month": "2026-11",
    "official_recomputed": 57.2,
-   "score": 52.3,
+   "score": 53.8,
    "buckets": {
-    "Valuation": 50.7,
-    "Timing": 53.5,
-    "Filter": 52.4
+    "Valuation": 52.8,
+    "Timing": 54.4,
+    "Filter": 54.5
    },
    "prices": {
     "gold_usd": [
      3875.0,
-     3630.2
+     3615.6
     ],
     "brent_usd": [
      93.1,
-     88.37
+     89.78
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ]
    },
    "indicators_moved": null
@@ -133,24 +133,24 @@
   "CMD_COPPER": {
    "month": "2026-11",
    "official_recomputed": 61.0,
-   "score": 56.4,
+   "score": 55.9,
    "buckets": {
-    "Valuation": 57.8,
-    "Timing": 55.1,
+    "Valuation": 56.6,
+    "Timing": 55.0,
     "Filter": 56.7
    },
    "prices": {
     "gold_usd": [
      3875.0,
-     3630.2
+     3615.6
     ],
     "copper_usd_t": [
      13210.0,
-     12133.13
+     12019.59
     ],
     "usdinr": [
      93.55,
-     92.38
+     92.8
     ]
    },
    "indicators_moved": null
