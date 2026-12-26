@@ -127,7 +127,7 @@ def save(path, rows):
     rows = {(r['period'], r['index']): r for r in rows}
     out = sorted(rows.values(), key=lambda r: (r['period'], ORDER.index(r['index'])))
     with open(path + '.tmp', 'w', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, lineterminator='\n')
         w.writeheader()
         w.writerows(out)
     os.replace(path + '.tmp', path)

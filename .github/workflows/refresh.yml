@@ -41,6 +41,8 @@ jobs:
         run: python3 -I scripts/fetch_funds.py || echo "fund lookup failed; keeping previous file"
       - name: NSE month-end + week-end closes, 5 size indices (models/nse-history/size_*.csv)
         run: python3 -I scripts/fetch_nse_index_archive.py || echo "NSE archive fetch failed; keeping previous file"
+      - name: Nifty 50 (niftyindices) + Sensex (BSE) month-end + week-end history
+        run: python3 -I scripts/fetch_index_history.py || echo "index history fetch failed; keeping previous files"
       - name: Market-cap rotation (NSE history in models/nse-history)
         run: python3 -I scripts/size_rotation.py || echo "size rotation failed; keeping previous file"
       - name: Rebuild data/signals.json
