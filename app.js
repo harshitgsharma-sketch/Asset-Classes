@@ -347,7 +347,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
    ASSET-CLASS TABS: seven self-contained tabs, each with its own tools
    ===================================================================== */
 const TABS={
-  snapshot:{t:'Snapshot',sub:'Indian equities first: what the playbook says to do now, the cheapest and richest corners, and what moved.',scope:()=>true,
+  snapshot:{t:'Snapshot',sub:'Indian equities at a glance: the Nifty 50, market mood, the cheapest and richest indices, and what moved.',scope:()=>true,
     notes:['market-legends-council-2026-11-23','market-legends','sector-investing-playbook','sector-rotation-research-evidence','board-backlog']},
   india:{t:'Indian equities',sub:'Three cuts: by market cap (Nifty 50, large, mid and small caps), by sector, and by individual stock (Nifty 50 and your watchlist).',scope:i=>i.id==='NIFTY50'||['sectors','factors','stocks'].includes(i.model),
     notes:['market-legends-council-2026-11-23','watchlist-analysis-2026-11','sector-investing-playbook','india-sector-facts-2016-2026','sector-froth-signals','valuing-cyclical-sectors','sector-rotation-7-indian-bull-runs','flat-markets-are-not-dead-markets','identifying-winning-sectors']},
@@ -426,29 +426,24 @@ function ovSnapshot(){OV_DRAW=[];
   const IN=FULL_ITEMS.filter(i=>!i.wide&&TABS.india.scope(i)&&i.score!=null);
   const idx=IN.filter(i=>i.model==='sectors').sort((a,b)=>a.score-b.score);
   const cheap=idx.filter(i=>i.score<=50).slice(0,6),rich=idx.filter(i=>i.score>65).sort((a,b)=>b.score-a.score).slice(0,6);
-  const stk=IN.filter(i=>i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 50'&&investable(i)).sort((a,b)=>a.score-b.score).slice(0,10);
   const n=byId.NIFTY50,M=DATA.mood&&DATA.mood.now,nd=n&&n.prev&&n.prev.score!=null?n.score-n.prev.score:null;
   const buyN=idx.filter(i=>i.score<=35).length,accN=idx.filter(i=>i.score>35&&i.score<=50).length;
   const kpi=(l,v,sub,col,attrs='')=>`<div class="kpi" style="border-top-color:${col}"${attrs}><div class="kl">${l}</div><div class="kv2">${v}</div><div class="ks">${sub}</div></div>`;
   const list=(t,h,l,empty)=>`<section class="card"><h2>${t}</h2><p class="hint">${h}</p>${l.length?`<ul class="hlist">${l.map(hlRow).join('')}</ul>`:`<div class="empty">${empty}</div>`}</section>`;
-  return `<div class="kpis">
+  return `<div class="kpis k3">
     ${n?kpi('Nifty 50',n.score.toFixed(0),`${chip(n.score)}${nd!=null?` <span class="tag">${nd>0?'+':''}${nd.toFixed(1)} vs last run</span>`:''}`,bcol(n.score),` role="button" tabindex="0" data-id="NIFTY50"`):''}
     ${M?kpi('Market mood',M.score.toFixed(0),`${moodWord(M.score)} <span class="tag">0 fearful · 100 greedy</span>`,M.score<35?'var(--b2)':M.score<65?'var(--b4)':'var(--b6)'):''}
     ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate <span class="tag">sectors and market-cap slices</span>`,'var(--b2)')}
-    ${kpi('Playbook due now','<span id="pbkpi">…</span>','<span id="pbkpis">sell and buy calls at today\'s prices</span>','var(--ink-3)')}
   </div>
-  <div id="pbslot"><div class="loading">Loading the playbook…</div></div>
   <h2 class="sech">Indian equity highlights</h2>
-  <div class="grid g3 hlgrid">
+  <div class="grid g2 hlgrid">
     ${list('Cheapest indices','Sectors and market-cap slices in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
-    ${list('Top 10 Nifty 50 stocks','Best-scored, in the blue bands and not vetoed. Click a name for its drivers.',stk,'No Nifty 50 stock in a blue band.')}
   </div>
-  <div id="pbslot2"></div>
-  ${changesCard(i=>TABS.india.scope(i))}
+  ${changesCard(i=>TABS.india.scope(i)&&i.model!=='stocks')}
   <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
   <details class="more"><summary>Does the scale work? Back-test, live track record and price-only check</summary>${backtestCard()}${trackCard()}${proxyCard()}</details>
-  <p class="tag" style="white-space:normal;margin-top:14px">International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
+  <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
 }
 /* ---------- Snapshot: what changed, where the models disagree, does the band scale work ---------- */
 const BIDX=b=>BANDS.findIndex(x=>x[0]===b);
@@ -908,7 +903,7 @@ openDrawer=function(id){_openDrawer(id);const i=byId[id];if(!i)return;const t=ta
   const h=dr.querySelector('.dtabs')||dr.querySelector('#drh');h.insertAdjacentElement('beforebegin',bar)};
 
 /* ---------- router ---------- */
-const LEGACY={portfolio:'snapshot',playbook:'snapshot',month:'snapshot',signals:'snapshot',map:'snapshot',classes:'snapshot',trends:'snapshot/trends',alerts:'snapshot'};
+const LEGACY={portfolio:'snapshot',playbook:'india',month:'snapshot',signals:'snapshot',map:'snapshot',classes:'snapshot',trends:'snapshot/trends',alerts:'snapshot'};
 const TOOLVIEW={trends:[viewTrends,bindTrends]};
 let CUR={tab:'snapshot',tool:''};
 function rerender(){route()}
