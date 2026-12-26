@@ -45,7 +45,8 @@ const bcol=s=>{const b=bandOf(s);return b?`var(${b[3]})`:'var(--line-2)'};
 /* Stock universe on the board: the Nifty 50 plus the watchlist. The pipeline still scores the
    whole Nifty 500; set STOCK_UNIVERSE to 'nifty500' to show those stocks again. */
 const STOCK_UNIVERSE='nifty50';
-const FULL_ITEMS=DATA.items.filter(i=>i.score!=null&&!(STOCK_UNIVERSE==='nifty50'&&i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 500'&&!i.watch));
+/* Factor indices (Nifty value, quality, momentum…) are still scored by the pipeline but kept off the board. */
+const FULL_ITEMS=DATA.items.filter(i=>i.score!=null&&i.model!=='factors'&&!(STOCK_UNIVERSE==='nifty50'&&i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 500'&&!i.watch));
 /* Nifty 500 stocks outside the Nifty 50 are on the map, list, search and sector chart, but kept out of the headline counts and signal lanes so 450 stocks do not swamp the other models. */
 FULL_ITEMS.forEach(i=>{i.wide=i.model==='stocks'&&(i.meta||{}).Universe!=='Nifty 50'});
 /* Blue bands only by default: Hold, Trim and Exit readings (score 50 and up) are hidden across the
@@ -85,7 +86,7 @@ FULL_ITEMS.forEach(i=>{
 });
 const convWord=c=>c>=55?'Strong':c>=35?'Moderate':'Weak';
 function renderChrome(){
-  document.getElementById('nsig').textContent=SHOW_ALL?`${FULL_ITEMS.length} readings from 11 models`:`${ALL_ITEMS.length} of ${FULL_ITEMS.length} readings shown (blue bands) from 11 models`;
+  document.getElementById('nsig').textContent=SHOW_ALL?`${FULL_ITEMS.length} readings from ${new Set(FULL_ITEMS.map(i=>i.model)).size} models`:`${ALL_ITEMS.length} of ${FULL_ITEMS.length} readings shown (blue bands) from ${new Set(FULL_ITEMS.map(i=>i.model)).size} models`;
   const sc=document.getElementById('scale');sc.style.gridTemplateColumns=`repeat(${VBANDS().length},auto)`;
   sc.innerHTML=VBANDS().map(b=>`<div title="${b[0]}: ${b[1]===0?'1–20':b[2]===100?'81–100':(b[1]+1)+'–'+b[2]}"><span style="background:var(${b[3]})"></span><b class="lbl">${b[0]}</b><em class="rng">${b[1]===0?'1–20':b[2]===100?'81–100':(b[1]+1)+'–'+b[2]}</em></div>`).join('');
   let t=document.getElementById('showall');
@@ -418,14 +419,14 @@ function acTable(ac){
     <p class="tag" style="margin-top:6px;white-space:normal">Yield: the income the asset-class model credits (earnings yield for equities, rent for housing, none for metals). Full model: the dedicated model's score with timing and macro. Worst fall: the deepest drop from a high in the dedicated model's daily prices over the last ten years.</p>`}
 /* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
 const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
-const kindOf=i=>i.model==='factors'?'factor':i.model==='stocks'?'stock':SNAP_SIZE.has(i.id)?"market cap":'sector';
+const kindOf=i=>i.model==='stocks'?'stock':SNAP_SIZE.has(i.id)?"market cap":'sector';
 function hlRow(i){const d=i.prev&&i.prev.score!=null?i.score-i.prev.score:null;
   return `<li class="row" data-id="${i.id}" tabindex="0"><span><b>${esc(shortName(i.name))}</b> <span class="tag">${kindOf(i)}</span></span><span class="nw">${chip(i.score)} <b>${i.score.toFixed(0)}</b>${d!=null&&Math.abs(d)>=1?` <span class="tag">${d>0?'+':''}${d.toFixed(0)}</span>`:''}</span></li>`}
 function ovSnapshot(){OV_DRAW=[];
   const IN=FULL_ITEMS.filter(i=>!i.wide&&TABS.india.scope(i)&&i.score!=null);
-  const idx=IN.filter(i=>i.model==='sectors'||i.model==='factors').sort((a,b)=>a.score-b.score);
+  const idx=IN.filter(i=>i.model==='sectors').sort((a,b)=>a.score-b.score);
   const cheap=idx.filter(i=>i.score<=50).slice(0,6),rich=idx.filter(i=>i.score>65).sort((a,b)=>b.score-a.score).slice(0,6);
-  const stk=IN.filter(i=>i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 50'&&investable(i)).sort((a,b)=>a.score-b.score).slice(0,6);
+  const stk=IN.filter(i=>i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 50'&&investable(i)).sort((a,b)=>a.score-b.score).slice(0,10);
   const n=byId.NIFTY50,M=DATA.mood&&DATA.mood.now,nd=n&&n.prev&&n.prev.score!=null?n.score-n.prev.score:null;
   const buyN=idx.filter(i=>i.score<=35).length,accN=idx.filter(i=>i.score>35&&i.score<=50).length;
   const kpi=(l,v,sub,col,attrs='')=>`<div class="kpi" style="border-top-color:${col}"${attrs}><div class="kl">${l}</div><div class="kv2">${v}</div><div class="ks">${sub}</div></div>`;
@@ -433,15 +434,15 @@ function ovSnapshot(){OV_DRAW=[];
   return `<div class="kpis">
     ${n?kpi('Nifty 50',n.score.toFixed(0),`${chip(n.score)}${nd!=null?` <span class="tag">${nd>0?'+':''}${nd.toFixed(1)} vs last run</span>`:''}`,bcol(n.score),` role="button" tabindex="0" data-id="NIFTY50"`):''}
     ${M?kpi('Market mood',M.score.toFixed(0),`${moodWord(M.score)} <span class="tag">0 fearful · 100 greedy</span>`,M.score<35?'var(--b2)':M.score<65?'var(--b4)':'var(--b6)'):''}
-    ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate <span class="tag">sectors, sizes, factors</span>`,'var(--b2)')}
+    ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate <span class="tag">sectors and market-cap slices</span>`,'var(--b2)')}
     ${kpi('Playbook due now','<span id="pbkpi">…</span>','<span id="pbkpis">sell and buy calls at today\'s prices</span>','var(--ink-3)')}
   </div>
   <div id="pbslot"><div class="loading">Loading the playbook…</div></div>
   <h2 class="sech">Indian equity highlights</h2>
   <div class="grid g3 hlgrid">
-    ${list('Cheapest indices','Sectors, market-cap slices and factors in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
+    ${list('Cheapest indices','Sectors and market-cap slices in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
-    ${list('Cheapest Nifty 50 stocks','In the blue bands and not vetoed. Click a name for its drivers.',stk,'No Nifty 50 stock in a blue band.')}
+    ${list('Top 10 Nifty 50 stocks','Best-scored, in the blue bands and not vetoed. Click a name for its drivers.',stk,'No Nifty 50 stock in a blue band.')}
   </div>
   <div id="pbslot2"></div>
   ${changesCard(i=>TABS.india.scope(i))}
@@ -533,7 +534,7 @@ function verdictLine(t){let lin,lout,hold;
   if(!SHOW_ALL)return `<div class="verdict"><span><b>Lean in:</b> ${lin.length?nm(lin):'nothing cheap enough'}</span><span class="tag">Lean in = score 35 or lower. Hold, Trim and Exit readings are hidden.</span></div>`;
   return `<div class="verdict"><span><b>Lean in:</b> ${lin.length?nm(lin):'nothing cheap enough'}</span><span><b>Hold:</b> ${hold}</span><span><b>Lean out:</b> ${lout.length?nm(lout):'nothing rich enough'}</span><span class="tag">${t==='snapshot'?'From the asset-class model\'s tilts.':'Lean in = score 35 or lower; lean out = above 65.'}</span></div>`}
 let indState={heat:'score',sec:'all',stockView:'grid',uni:'n50',view:'cap',valMax:50,cell:null,dvAll:false};
-try{const v=localStorage.getItem('eeb-india-view');indState.view={top:'cap',bottom:'stock'}[v]||(['cap','sector','factor','stock'].includes(v)?v:'cap')}catch(e){}
+try{const v=localStorage.getItem('eeb-india-view');indState.view={top:'cap',bottom:'stock'}[v]||(['cap','sector','stock'].includes(v)?v:'cap')}catch(e){}
 const SIZE_IDS=['SEC_NIFTY500','SEC_NEXT50','SEC_MIDSELECT','SEC_MIDCAP150','SEC_SMALLCAP250'];
 /* value setups (scripts/fetch_parabolic.py price_setup): how a stock's price got where it is */
 const SETUPS=[['short','Short-term drawdown','Fell 15% or more from its 3-month high'],['long','Long-term drawdown','30% or more below its 5-year high, and that high is over a year old'],
@@ -546,10 +547,10 @@ function setupNote(i,k){const s=i.setup;if(!s)return '';
     k==='consol'?`${s.consol_months} months in a ${Math.round(s.consol_range*100)}% band`:`flat ${s.flat_years} yrs · 5-yr price ${pc(s.cagr&&s.cagr['5'],1)}/yr`}
 function ovIndia(){
   const v=indState.view;
-  const views=[['cap','Market cap','Nifty 50 → large, mid and small caps'],['sector','Sectors','Heat map, table, stock-by-stock check'],['factor','Factors','Value, quality, momentum and low-volatility indices'],['stock','Stocks','Heat map with your watchlist · best value pick per sector']];
+  const views=[['cap','Market cap','Nifty 50 → large, mid and small caps'],['sector','Sectors','Heat map, table, stock-by-stock check'],['stock','Stocks','Heat map with your watchlist · best value pick per sector']];
   const cur=views.find(x=>x[0]===v)||views[0];
   const sw=`<div class="vbar"><div class="vsw seg" role="tablist" aria-label="Indian equities view">${views.map(([k,t,s])=>`<button role="tab" aria-selected="${v===k}" class="${v===k?'on':''}" data-v="${k}" title="${esc(s)}">${t}</button>`).join('')}</div><span class="tag">${esc(cur[2])}</span></div>`;
-  return sw+(v==='cap'?ovIndiaCap():v==='sector'?ovIndiaSector():v==='factor'?ovIndiaFactor():ovStockFocus());
+  return sw+(cur[0]==='cap'?ovIndiaCap():cur[0]==='sector'?ovIndiaSector():ovStockFocus());
 }
 const relB=i=>(i.buckets||{})['Relative vs Nifty'];
 /* Factors: which investing style is cheap. Grouped by style so the cheapest style reads at a glance. */
@@ -659,7 +660,7 @@ function ovIndiaCap(){
       <button class="btn" data-id="NIFTY50" style="margin-top:10px">Open Nifty 50 details</button></section>`}
 </div>
   ${erpCard()}
-  ${nShow||size.length?heatBlock('Size indices: heat-map','Large to small caps, cheapest first. Colour by score, by score relative to the Nifty 50 (low = cheaper than the market), or by distance from the high.',[...(nShow?[n]:[]),...size],['score','rel','dd']):`<div class="empty" style="margin-bottom:14px">No size index is in a blue band today. ${HIDDEN_NOTE}</div>`}
+  ${nShow||size.length?heatBlock('Size indices: heat-map','Large to small caps, cheapest first. Colour by score or by distance from the high.',[...(nShow?[n]:[]),...size],['score','dd']):`<div class="empty" style="margin-bottom:14px">No size index is in a blue band today. ${HIDDEN_NOTE}</div>`}
   ${rot}`;
 }
 /* Heat-map block shared by the Market cap, Sectors and Stocks views. modes: which "colour by" options to offer. */
@@ -679,14 +680,14 @@ function ovIndiaSector(){
   const sectors=ALL_ITEMS.filter(i=>i.model==='sectors'&&!SIZE_IDS.includes(i.id));
   OV_DRAW=[];
   return `${GT.sec==='table'?tableCard('Sectors','Click a column to sort; click a row for the full panel. ⚑ = peak-earnings guard on; ⓘ = model note.',gtSwitch('sec'),
-      sortTable('sec',[C.name,C.score,{k:'rel',l:'Relative',num:1,get:relB,cell:i=>hc(relB(i))},C.b('Valuation'),C.b('Sector cycle','Cycle'),C.b('Timing'),C.b('Filter','Macro'),C.dd,C.flags],sectors,{k:'score',dir:1,keep:['name','score','rel']}))
-    :heatBlock('Sectors','Cheapest to richest. Colour shows the band of what you colour by. Switch to Table for the valuation, cycle, timing and macro scores.',sectors,['score','rel','dd'],{sw:gtSwitch('sec')})}
+      sortTable('sec',[C.name,C.score,C.b('Valuation'),C.b('Sector cycle','Cycle'),C.b('Timing'),C.b('Filter','Macro'),C.dd,C.flags],sectors,{k:'score',dir:1,keep:['name','score','rel']}))
+    :heatBlock('Sectors','Cheapest to richest. Colour shows the band of what you colour by. Switch to Table for the valuation, cycle, timing and macro scores.',sectors,['score','dd'],{sw:gtSwitch('sec')})}
   <h3 class="step">Hand-off to stocks</h3>
   <section class="card"><h2>Does the sector call hold stock by stock?</h2><p class="hint">Big dot: the sector index's score. Small dots: its Nifty 50 and watchlist stocks. Diamond: their median. Right-hand column: <b>gap</b> = stock median minus the index score (negative: the stocks are cheaper than the index suggests; ⚑ when 10 or more points apart) · <b>spread</b> = richest stock minus cheapest (wide: pick stocks, don't buy the whole sector). Sectors with the biggest gap come first. Open the Stocks view for the names.</p><div id="sxsvg"></div></section>`;
 }
 /* Value picks: Nifty 50 only, score 50 or lower, at least one price setup, no falling-knife veto.
    Best one per NSE sector; a second only when it scores PICK_SECOND or lower. Capped at PICK_MAX. */
-const PICK_MAX=20,PICK_SECOND=25;
+const PICK_MAX=10,PICK_SECOND=25;
 function valuePicks(all){
   const IN=i=>i.meta.Industry||i.meta.Sector;
   const ok=all.filter(i=>i.meta.Universe==='Nifty 50'&&i.score<=50&&i.setup&&(i.setup.types||[]).length&&!/^BUY VETOED/.test(i.signal||'')).sort((a,b)=>a.score-b.score);
@@ -705,12 +706,13 @@ function ovStockFocus(){
   const eps={k:'eps',l:'EPS growth',num:1,get:i=>(i.growth||{}).eps_cagr,fmt:i=>{const g=i.growth||{};return g.eps_cagr==null?'—':(g.eps_cagr>0?'+':'')+g.eps_cagr+'%/yr'}};
   const why={k:'why',l:'Why it is cheap now',get:i=>i.setup?i.setup.types.length:0,fmt:i=>i.setup&&i.setup.types.length?i.setup.types.map(t=>`<span class="pill sp" title="${esc(setupNote(i,t))}">${SETUP_NAME[t]}</span>`).join(' '):'—'};
   const asof=all.find(i=>i.setup&&i.setup.asof);
+  const top=all.filter(i=>!/^(BUY VETOED|NOT RATED)/.test(i.signal||'')).sort((a,b)=>a.score-b.score).slice(0,10);
   const short=all.filter(i=>hasSetup(i,'short')&&!/^BUY VETOED/.test(i.signal||'')).sort((a,b)=>a.score-b.score).slice(0,10);
   // the watchlist table's details now ride on each heat-map tile (hover, or the screen-reader label)
   const tip=i=>{const g=i.growth||{},m=i.meta||{};return [IN(i),`score ${i.score.toFixed(1)}`,`P/E ${m.PE??'—'} vs sector ${m['Sector PE']??'—'}`,
     `EPS growth ${g.eps_cagr==null?'—':(g.eps_cagr>0?'+':'')+g.eps_cagr+'%/yr'}`,`ROE 5-yr ${g.roe5!=null?g.roe5+'%':'—'}`,
     `from 3-mo high ${i.setup?pc(i.setup.dd_3m):'—'}`,i.setup&&i.setup.types.length?'cheap now: '+i.setup.types.map(t=>SETUP_NAME[t]).join(', '):''].filter(Boolean).join(' · ')};
-  return `${heatBlock('Nifty 50 and watchlist: heat-map',`Every stock on the board, cheapest first. ★ = on your watchlist (${watch.length} shown). Hover a tile for sector, P/E vs sector, EPS growth, 5-year ROE, distance from the 3-month high and why it is cheap; click it for the full panel.${watchMissing.length?` Watchlist names not scored yet: ${watchMissing.map(w=>esc(w.name)).join(', ')}.`:''}`,all,['score','val','dd'],{cls:'sm',star:1,tip})}
+  return `${heatBlock('Top 10 stocks','The 10 best-scored stocks on the board (Nifty 50 and your watchlist), cheapest first; vetoed falling knives and unrated names are left out. ★ = on your watchlist. Hover a tile for sector, P/E vs sector, EPS growth, 5-year ROE, distance from the 3-month high and why it is cheap; click it for the full panel.',top,['score','val','dd'],{cls:'sm',star:1,tip})}
   <h3 class="step">Value opportunities: the best in each sector</h3>
   <section class="card"><p class="hint">From the Nifty 50: stocks scoring 50 or lower that show a value setup now, best one per sector (a second only if it scores ${PICK_SECOND} or lower), cheapest first. Falling knives the model vetoes are left out. Hover a setup for the detail.${asof?` Prices to ${esc(String(asof.setup.asof).slice(0,10))}.`:''}</p>
     ${picks.length?sortTable('vp',[{k:'name',l:'Name',get:i=>i.name,fmt:nm},{k:'ind',l:'Sector',get:IN},C.score,pe,eps,why],picks,{k:'score',dir:1,keep:['name','score','why']})
