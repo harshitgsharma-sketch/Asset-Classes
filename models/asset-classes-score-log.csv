@@ -14,3 +14,18 @@ month,asset,rank,name,family,valuation_score,valuation_read,tilt,income_yield_pc
 2026-11,SMALLCAP,13,Indian small caps (Nifty Smallcap 250),Indian equity,67.8,Expensive,Underweight (trim),3.13,65.6,TRIM,3/3,1.0,E1 60.0 score->60; E3 1.55x->81; E2 -4.15 pp->70,Smallcap 250 index fund
 2026-11,US_EQ,14,"US equities (S&P 500, in INR)",Foreign equity,71.1,Expensive,Underweight (trim),5.46,57.3,HOLD,3/3,1.0,E1 62.6 score->63; E4 0.4 pp->77; X1 92.8 index->83,NSE-listed US ETF / FoF (overseas limit can pause)
 2026-11,REIT,15,Listed REITs (office/retail),Real estate,88.0,Very expensive,Underweight (trim),6.0,,,2/2,1.0,R1 6.0%->80; R2 -1.28 pp->93,NSE-listed REIT units
+2026-12,SHORT_DEBT,1,Short-term debt (1-yr AAA / CDs),Indian bonds,15.1,Very cheap,Overweight (add),8.03,,,2/2,1.0,B7 1.83 pp->1; B5 2.23 pp->26,Money-market / ultra-short / short-duration fund
+2026-12,US_TREASURY,2,US Treasuries / TIPS (in INR),Foreign bonds,18.9,Very cheap,Overweight (add),5.03,,,3/3,1.0,F1 2.86%->1; F2 1.45 pp->2; X1 93.14 index->81,US bond FoF / LRS (TCS and tax apply)
+2026-12,SILVER,3,Silver (INR),Precious metals,29.1,Cheap,Overweight (add),0.0,,,3/3,1.0,M3 85.97x->23; M2 -1.29%->19; M1 54.0 score->54,Silver ETF / FoF
+2026-12,RESI_RE,4,Residential property (top cities),Real estate,44.9,"Fair, cheap side","Neutral, lean add",4.3,,,3/3,1.0,R3 -3.7 pp->43; R4 4.3%->32; R5 1.8 pp->60,"Direct purchase (illiquid, high costs)"
+2026-12,CREDIT_AA,5,AA credit (~3-yr),Indian bonds,47.1,"Fair, cheap side","Neutral, lean add",8.83,,,2/2,1.0,B5 3.03 pp->50; B6 183.0 bp->45,Credit-risk fund (liquidity and default risk)
+2026-12,GSEC_LONG,6,Long G-secs (10-yr gilt / constant-maturity fund),Indian bonds,47.4,"Fair, cheap side","Neutral, lean add",7.21,,,4/4,1.0,B1 1.41 pp->54; B2 1.21 pp->40; B3 7.21%->32; B4 2.18 pp->78,"Gilt / 10-yr constant-maturity fund, RBI Retail Direct"
+2026-12,CASH,7,Cash (liquid fund / T-bill / bank FD),Cash,50.1,"Fair, rich side","Neutral, lean trim",6.0,,,2/2,1.0,C1 0.2 pp->52; C2 0.45 pp->46,"Liquid fund, T-bills, 1-yr bank FD"
+2026-12,CORP_AAA,8,AAA corporate bonds (~5-yr),Indian bonds,50.4,"Fair, rich side","Neutral, lean trim",7.85,,,2/2,1.0,B5 2.05 pp->49; B6 73.0 bp->53,Corporate bond fund / Banking & PSU fund / target-maturity fund
+2026-12,MIDCAP,9,Indian mid caps (Nifty Midcap 150),Indian equity,51.8,"Fair, rich side","Neutral, lean trim",3.61,49.0,ACCUMULATE,3/3,1.0,E1 38.7 score->39; E3 1.34x->64; E2 -3.6 pp->65,Midcap 150 index fund
+2026-12,GOLD,10,Gold (INR),Precious metals,52.3,"Fair, rich side","Neutral, lean trim",0.0,51.1,HOLD,2/2,1.0,M1 54.0 score->54; M2 12.82%->46,Gold ETF / SGB (secondary) / gold FoF
+2026-12,NIFTY50,11,Indian large caps (Nifty 50),Indian equity,54.8,"Fair, rich side","Neutral, lean trim",4.86,52.8,HOLD,2/2,1.0,E1 48.5 score->48; E2 -2.35 pp->64,Nifty 50 index fund / ETF
+2026-12,GLOBAL_EQ,12,"Global equities (MSCI ACWI, in INR)",Foreign equity,63.9,"Fair, rich side","Neutral, lean trim",6.39,56.4,HOLD,2/2,1.0,E1 57.1 score->57; X1 93.14 index->81,International FoF / NSE-listed ETF (overseas limit can pause)
+2026-12,US_EQ,13,"US equities (S&P 500, in INR)",Foreign equity,67.9,Expensive,Underweight (trim),5.92,59.0,HOLD,3/3,1.0,E1 62.0 score->62; E4 0.89 pp->69; X1 93.14 index->81,NSE-listed US ETF / FoF (overseas limit can pause)
+2026-12,SMALLCAP,14,Indian small caps (Nifty Smallcap 250),Indian equity,69.5,Expensive,Underweight (trim),3.1,65.0,HOLD,3/3,1.0,E1 62.7 score->63; E3 1.57x->84; E2 -4.11 pp->69,Smallcap 250 index fund
+2026-12,REIT,15,Listed REITs (office/retail),Real estate,86.6,Very expensive,Underweight (trim),6.0,,,2/2,1.0,R1 6.0%->80; R2 -1.21 pp->90,NSE-listed REIT units
