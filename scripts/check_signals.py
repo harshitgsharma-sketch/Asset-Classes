@@ -5,6 +5,7 @@ Action stops before its commit step, when the new build looks broken:
   - fewer than 90% of the previous items, or a model that had readings now has none
   - a headline reading (Gold, Nifty 50, Bitcoin) is missing or unscored
   - any score outside 1-100
+  - the same reading id appears twice (a score log read across months)
   - a model's inputs date went backwards
 Standard library only.
 """
@@ -30,6 +31,9 @@ def main():
     errs = []
     items = new.get('items', [])
     ids = {i['id']: i for i in items}
+    if len(ids) < len(items):
+        dup = sorted({i['id'] for i in items if sum(1 for j in items if j['id'] == i['id']) > 1})
+        errs.append(f'{len(items) - len(ids)} duplicate reading ids, e.g. {dup[:5]}')
     for h in HEADLINE:
         if h not in ids or ids[h].get('score') is None:
             errs.append(f'headline reading {h} is missing or unscored')
@@ -38,7 +42,7 @@ def main():
         if s is not None and not (0 < s <= 100):
             errs.append(f"{i['id']} score {s} is outside 1-100")
     if old:
-        n_old, n_new = len(old.get('items', [])), len(items)
+        n_old, n_new = len({i['id'] for i in old.get('items', [])}), len(ids)
         if n_old and n_new < 0.9 * n_old:
             errs.append(f'items fell from {n_old} to {n_new}')
         had = {i['model'] for i in old.get('items', []) if i.get('score') is not None}

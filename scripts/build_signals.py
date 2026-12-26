@@ -15,6 +15,9 @@ def cov(x):
         a,b=x.split('/'); return round(int(a)/int(b),2)
     return num(x)
 items=[]
+def latest(df):
+    """Only the newest month of a score log that keeps one row per (month, item)."""
+    return df[df.month.astype(str)==df.month.astype(str).max()] if 'month' in df else df
 def add(**k):
     k['band']=band(k['score']); items.append(k)
 def hist(df,col='oscillator'):
@@ -34,11 +37,11 @@ for key,f,nm,pc in [('GOLD','gold-score-log.csv','Gold','gold_usd'),('NIFTY50','
     d=pd.read_csv(C+f); r=d.iloc[-1]; h=hist(d)
     add(px_hist=pxh(d,pc),live_months=livem(d),id=key,name=nm,model='core',score=num(r.oscillator),signal=r.signal,buckets={'Valuation':num(r.valuation),'Timing':num(r.timing),'Filter':num(r['filter'])},history=h,coverage=num(r.coverage),tier='A',action=None,meta={'Source':r.source},flags='History before Nov-2026 reconstructed (±3 pts)')
 # sectors
-d=pd.read_csv(C+'nifty-sectors-score-log.csv')
+d=latest(pd.read_csv(C+'nifty-sectors-score-log.csv'))
 for _,r in d.iterrows():
     add(id='SEC_'+r['index'],name=r['name'],model='sectors',score=num(r.absolute),signal=r.signal,buckets={'Valuation':num(r.valuation),'Sector cycle':num(r.sector_cycle),'Timing':num(r.timing),'Filter':num(r['filter']),'Relative vs Nifty':num(r.relative)},history=[],coverage=num(r.coverage),tier='B' if r.coverage>=0.8 else 'C',action=r.quadrant,meta={'PE':num(r.pe),'Core indicators':r.core_of_17+' (v1)'},flags=r['flags'] if isinstance(r['flags'],str) else '')
 # factors
-d=pd.read_csv(P+'nifty-factors-score-log.csv')
+d=latest(pd.read_csv(P+'nifty-factors-score-log.csv'))
 for _,r in d.iterrows():
     add(id='FAC_'+r['index'],name=r['name'],model='factors',score=num(r.absolute),signal=r.signal,buckets={'Valuation':num(r.valuation),'Factor cycle':num(r.factor_cycle),'Timing':num(r.timing),'Filter':num(r['filter']),'Relative vs Nifty':num(r.relative)},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.quadrant,meta={'PE':num(r.pe),'Indicators':r.indicators},flags=r['flags'] if isinstance(r['flags'],str) else '')
 # stocks
@@ -68,7 +71,7 @@ for _,r in d.iterrows():
     c=cov(r.coverage)
     add(id='STK_'+r.ticker,name=r['name'],model='stocks',score=num(r.score) if 'NOT RATED' not in r.signal else None,signal=r.signal,buckets={'Valuation':num(r.valuation),'Quality':num(r.quality),'Momentum':num(r.momentum)},history=[],coverage=c,tier=tier(1,c),action=None,meta={'Ticker':r.ticker,'Universe':'Nifty 50' if r.ticker in N50 else ('Watchlist' if r.ticker in WATCH and C500 and r.ticker not in C500 else 'Nifty 500'),'Sector':r.sector,'Industry':IND.get(r.ticker,r.sector),'PE':num(r.pe),'Sector PE':num(r.sector_pe)},sidx=r.sector_index,flags=r['flags'] if isinstance(r['flags'],str) else '',growth=growth(r.ticker),watch=r.ticker in WATCH)
 # global
-d=pd.read_csv(C+'global-indices-score-log.csv')
+d=latest(pd.read_csv(C+'global-indices-score-log.csv'))
 for _,r in d.iterrows():
     nm=r['name'] if r['index']!='NIFTY50' else 'Nifty 50 (global 5-yr lens)'
     add(id='GLB_'+r['index'],name=f"{nm}" ,model='global',score=num(r.five_yr),signal=r.signal,buckets={'Valuation':num(r.valuation),'Macro':num(r.macro),'Currency':num(r.currency),'Timing':num(r.timing),'Filter':num(r['filter'])},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.entry_plan,meta={'Economy':r.economy,'Exp. INR return % p.a. (net)':num(r.exp_inr_net),'Range':r.exp_inr_range if isinstance(r.exp_inr_range,str) else None,'Access':r.access},flags=r['flags'] if isinstance(r['flags'],str) else '')
@@ -92,15 +95,15 @@ if os.path.exists(P+'altcoin-score-log.csv'):
         r=s_.iloc[-1]
         add(px_hist=pxh(s_,'price_usd'),id='CRY_'+c,name=r['name'],model='crypto',score=num(r.oscillator),signal=r.signal,buckets={'Valuation':num(r.valuation),'Timing':num(r.timing),'Filter':num(r['filter'])},history=hist(s_),coverage=num(r.coverage),tier='C',action='Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off',meta={'Price (USD)':num(r.price_usd),'Indicators live':r.live},flags='Price-and-cycle model (no on-chain data); macro filter imported from the Bitcoin model')
 # fixed income
-d=pd.read_csv(P+'fixed-income-score-log.csv')
+d=latest(pd.read_csv(P+'fixed-income-score-log.csv'))
 for _,r in d.iterrows():
     add(id='FI_'+r.instrument,name=r['name'],model='bonds',score=num(r.oscillator),signal=r.signal,buckets={'Valuation':num(r.valuation),'Timing':num(r.timing),'Filter':num(r['filter'])},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.action,meta={'Yield %':num(r.yield_pct),'Access':r.access},flags='')
 # carry
-d=pd.read_csv(P+'carry-score-log.csv')
+d=latest(pd.read_csv(P+'carry-score-log.csv'))
 for _,r in d.iterrows():
     add(id='CRY_'+r.strategy,name=r['name'],model='carry',score=num(r.oscillator),signal=r.signal,buckets={},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.action,meta={'Post-tax yield %':num(r.post_tax_yield_pct),'Edge vs liquid (pp)':num(r.edge_vs_liquid_post_tax_pp),'Tax scenario':r.tax_scenario},flags='Realised vol and dividend yield estimated')
 # reits
-d=pd.read_csv(P+'real-assets-score-log.csv')
+d=latest(pd.read_csv(P+'real-assets-score-log.csv'))
 for _,r in d.iterrows():
     c=cov(r.indicators_live)
     add(id='RE_'+r.key,name=r['name'],model='reits',score=num(r.oscillator),signal=r.signal,buckets={'Valuation':num(r.valuation),'Filter':num(r['filter']),'Timing':num(r.timing)},history=[],coverage=c,tier=tier(1,c),action=None,meta={'Type':r.family,'Distribution yield %':num(r.dist_yield_pct),'Spread vs G-sec (pp)':num(r.spread_vs_gsec_pp),'Price/NAV':num(r.price_to_nav),'Post-tax yield %':num(r.post_tax_yield_pct)},flags=r['flags'] if isinstance(r['flags'],str) else '')
@@ -109,7 +112,7 @@ d=pd.read_csv(P+'real-assets-city-log.csv')
 for _,r in d.iterrows():
     add(id='CITY_'+r.city,name=r.city+' housing',model='property',score=num(r.valuation_score),signal=r.valuation_read,buckets={},history=[],coverage=None,tier='C',action='Valuation only: check the rent-vs-buy calculator on your own numbers',meta={'Rent yield %':num(r.rent_yield_pct),'Price CAGR 2019-26 %':num(r.price_cagr_2019_26_pct),'Source':r.source},flags='Valuation only, no timing; city indices lag')
 # asset classes
-d=pd.read_csv(C+'asset-classes-score-log.csv')
+d=latest(pd.read_csv(C+'asset-classes-score-log.csv'))
 ac=[dict(id=r.asset,name=r['name'],family=r.family,score=num(r.valuation_score),read=r.valuation_read,tilt=r.tilt,own=num(r.own_model_oscillator),yield_=num(r.income_yield_pct),drivers=r.drivers,access=r.access) for _,r in d.iterrows()]
 for a in ac: a['band']=band(a['score'])
 

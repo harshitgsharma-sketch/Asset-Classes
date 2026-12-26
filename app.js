@@ -287,7 +287,7 @@ function openDrawer(id){
   const sum=[
     i.action?dsec('',`<div class="dact"><span>Model's action</span>${esc(i.action)}</div>`,'plain'):'',
     i.provisional?dsec('Between monthly runs',provLine(i)):'',
-    (typeof planButton==='function')?planButton(i):'',
+    '',   // staged-entry plans lived on the My portfolio tab, now removed
     i.score!=null?dsec('Signal',`<div class="dsig"><b>${i.conv}</b><span class="cbar" style="width:140px;height:8px"><i style="width:${i.conv}%;background:${i.side==='buy'?'var(--b2)':'var(--b6)'}"></i></span><span>${convWord(i.conv)} ${i.side} signal</span></div>
       <div class="mstats">${stat('Drivers agreeing',i.bkN?`${i.agreeN} of ${i.bkN}`:'—',i.bkN?'point the same way':'single score')}${stat('Momentum',i.d1!=null?`${i.d1>0?'+':''}${i.d1} / ${i.d3>0?'+':''}${i.d3}`:'—',i.d1!=null?'1 month / 3 months':'one month of history')}${stat('From high',DD?(DD.now>-0.0005?'At high':pct(DD.now)):'—',DD?(DD.now<=-0.0005?ddWord(DD):'10-year window'):'no price history')}${stat('Confidence',TIERNAME[i.tier],`weight ×${CW[i.tier]}`)}</div>`):'',
     i.flags?dsec('Model notes',`<div class="tag" style="white-space:normal">${esc(i.flags)}</div>`,'warnbox'):''
@@ -326,8 +326,7 @@ function openDrawer(id){
   dr.innerHTML=`<div class="dhead"><button class="x" onclick="closeDrawer()" aria-label="Close">✕</button>
     <div class="tag">${esc(MODELS[i.model])}</div>
     <h2 id="drh">${esc(i.name)}</h2>
-    <div class="dscore"><div class="big">${i.score??'–'}</div><div>${i.score!=null?chip(i.score):''}<div class="tag">Model signal: ${esc(i.signal)}</div>${i.score!=null?`<div class="tag">${nextBand(i.score)}</div>`:''}</div>
-      <button class="btn dhold ${HELD.has(i.id)?'on':''}" aria-pressed="${HELD.has(i.id)}" onclick="toggleHeld('${i.id}')">${HELD.has(i.id)?'✓ You hold this':'I hold this'}</button></div>
+    <div class="dscore"><div class="big">${i.score??'–'}</div><div>${i.score!=null?chip(i.score):''}<div class="tag">Model signal: ${esc(i.signal)}</div>${i.score!=null?`<div class="tag">${nextBand(i.score)}</div>`:''}</div></div>
     ${gauge}
     <div class="dtabs" role="tablist" aria-label="Details">${DTABS.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${k===drTab}" class="${k===drTab?'on':''}">${l}</button>`).join('')}</div></div>
   <div class="dbody">${DTABS.map(([k])=>`<div class="dpane" data-t="${k}" role="tabpanel" ${k===drTab?'':'hidden'}>${panes[k]||'<div class="tag">Nothing more for this reading.</div>'}</div>`).join('')}</div>`;
@@ -347,7 +346,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
    ASSET-CLASS TABS: seven self-contained tabs, each with its own tools
    ===================================================================== */
 const TABS={
-  snapshot:{t:'Snapshot',sub:'Every asset class on one 1–100 scale: the cheapest readings across the board today.',scope:()=>true,
+  snapshot:{t:'Snapshot',sub:'Indian equities first: what the playbook says to do now, the cheapest and richest corners, and what moved.',scope:()=>true,
     notes:['market-legends-council-2026-11-23','market-legends','sector-investing-playbook','sector-rotation-research-evidence','board-backlog']},
   india:{t:'Indian equities',sub:'Three cuts: by market cap (Nifty 50, large, mid and small caps), by sector, and by individual stock (Nifty 50 and your watchlist).',scope:i=>i.id==='NIFTY50'||['sectors','factors','stocks'].includes(i.model),
     notes:['market-legends-council-2026-11-23','watchlist-analysis-2026-11','sector-investing-playbook','india-sector-facts-2016-2026','sector-froth-signals','valuing-cyclical-sectors','sector-rotation-7-indian-bull-runs','flat-markets-are-not-dead-markets','identifying-winning-sectors']},
@@ -417,29 +416,50 @@ function acTable(ac){
       <td style="text-align:right" title="${w?'Deepest fall from a high since '+esc(w.window_from||'')+', reached '+esc(w.worst_date||''):'No daily price history (bonds and cash are priced off yields)'}">${w?pct(w.worst):'—'}</td>
       <td>${esc(a.tilt||'')}</td><td style="color:var(--ink-2)">${esc(a.access||'')}</td></tr>`}).join('')}</tbody></table></div>
     <p class="tag" style="margin-top:6px;white-space:normal">Yield: the income the asset-class model credits (earnings yield for equities, rent for housing, none for metals). Full model: the dedicated model's score with timing and macro. Worst fall: the deepest drop from a high in the dedicated model's daily prices over the last ten years.</p>`}
-function ovSnapshot(){
-  // Blue bands only unless the header switch shows Hold, Trim and Exit too.
-  const ac=(DATA.assetClasses||[]).filter(a=>a.score!=null&&inBlue(a.score)).sort((a,b)=>a.score-b.score);
-  // each tile: the tab's cheapest investable headline (stocks only if nothing broader qualifies)
-  const tile=t=>{const l=inTab(t).filter(investable).sort((a,b)=>a.score-b.score),i=l.find(x=>x.model!=='stocks')||l[0];
-    return areaTile(t,i,i?i.name:'None investable today',i&&i.model==='bonds'&&i.meta&&i.meta['Yield %']?`yield ${i.meta['Yield %']}%`:'',investable)};
-  OV_DRAW=[];
-  return `${moodCard()}<section class="card" style="margin-bottom:14px"><div class="cardhead"><div><h2>${SHOW_ALL?'Asset classes':'Investable asset classes'}</h2><p class="hint">${SHOW_ALL?'All asset classes':`Only asset classes in the blue bands (score under ${INVEST_MAX})`}, cheapest first, on the asset-class model (valuation, five-year view). ${GT.ac==='table'?'The table puts them side by side: yield, the full model, worst past fall and how to buy.':'Each tile shows the suggested tilt; "full model" is the dedicated model\'s score with timing and macro added. Switch to Table to compare yield, worst past fall and how to buy.'} Click one to open its tab.</p></div>${gtSwitch('ac')}</div>
-    ${!ac.length?'<div class="empty">No asset class is in a blue band today.</div>':GT.ac==='table'?acTable(ac):`<div class="heat ac">${ac.map(acTile).join('')}</div>`}</section>
-  <div class="tiles7">${['india','global','commod','crypto','fixed','realestate'].map(tile).join('')}</div>
-  <div style="margin-top:14px">${heldAlert()}${changesCard()}${disagreeCard()}${backtestCard()}${trackCard()}${proxyCard()}</div>`;
+/* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
+const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
+const kindOf=i=>i.model==='factors'?'factor':i.model==='stocks'?'stock':SNAP_SIZE.has(i.id)?"market cap":'sector';
+function hlRow(i){const d=i.prev&&i.prev.score!=null?i.score-i.prev.score:null;
+  return `<li class="row" data-id="${i.id}" tabindex="0"><span><b>${esc(shortName(i.name))}</b> <span class="tag">${kindOf(i)}</span></span><span class="nw">${chip(i.score)} <b>${i.score.toFixed(0)}</b>${d!=null&&Math.abs(d)>=1?` <span class="tag">${d>0?'+':''}${d.toFixed(0)}</span>`:''}</span></li>`}
+function ovSnapshot(){OV_DRAW=[];
+  const IN=FULL_ITEMS.filter(i=>!i.wide&&TABS.india.scope(i)&&i.score!=null);
+  const idx=IN.filter(i=>i.model==='sectors'||i.model==='factors').sort((a,b)=>a.score-b.score);
+  const cheap=idx.filter(i=>i.score<=50).slice(0,6),rich=idx.filter(i=>i.score>65).sort((a,b)=>b.score-a.score).slice(0,6);
+  const stk=IN.filter(i=>i.model==='stocks'&&i.meta&&i.meta.Universe==='Nifty 50'&&investable(i)).sort((a,b)=>a.score-b.score).slice(0,6);
+  const n=byId.NIFTY50,M=DATA.mood&&DATA.mood.now,nd=n&&n.prev&&n.prev.score!=null?n.score-n.prev.score:null;
+  const buyN=idx.filter(i=>i.score<=35).length,accN=idx.filter(i=>i.score>35&&i.score<=50).length;
+  const kpi=(l,v,sub,col,attrs='')=>`<div class="kpi" style="border-top-color:${col}"${attrs}><div class="kl">${l}</div><div class="kv2">${v}</div><div class="ks">${sub}</div></div>`;
+  const list=(t,h,l,empty)=>`<section class="card"><h2>${t}</h2><p class="hint">${h}</p>${l.length?`<ul class="hlist">${l.map(hlRow).join('')}</ul>`:`<div class="empty">${empty}</div>`}</section>`;
+  return `<div class="kpis">
+    ${n?kpi('Nifty 50',n.score.toFixed(0),`${chip(n.score)}${nd!=null?` <span class="tag">${nd>0?'+':''}${nd.toFixed(1)} vs last run</span>`:''}`,bcol(n.score),` role="button" tabindex="0" data-id="NIFTY50"`):''}
+    ${M?kpi('Market mood',M.score.toFixed(0),`${moodWord(M.score)} <span class="tag">0 fearful · 100 greedy</span>`,M.score<35?'var(--b2)':M.score<65?'var(--b4)':'var(--b6)'):''}
+    ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate <span class="tag">sectors, sizes, factors</span>`,'var(--b2)')}
+    ${kpi('Playbook due now','<span id="pbkpi">…</span>','<span id="pbkpis">sell and buy calls at today\'s prices</span>','var(--ink-3)')}
+  </div>
+  <div id="pbslot"><div class="loading">Loading the playbook…</div></div>
+  <h2 class="sech">Indian equity highlights</h2>
+  <div class="grid g3 hlgrid">
+    ${list('Cheapest indices','Sectors, market-cap slices and factors in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
+    ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
+    ${list('Cheapest Nifty 50 stocks','In the blue bands and not vetoed. Click a name for its drivers.',stk,'No Nifty 50 stock in a blue band.')}
+  </div>
+  <div id="pbslot2"></div>
+  ${changesCard(i=>TABS.india.scope(i))}
+  <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
+  <details class="more"><summary>Does the scale work? Back-test, live track record and price-only check</summary>${backtestCard()}${trackCard()}${proxyCard()}</details>
+  <p class="tag" style="white-space:normal;margin-top:14px">International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
 }
 /* ---------- Snapshot: what changed, where the models disagree, does the band scale work ---------- */
 const BIDX=b=>BANDS.findIndex(x=>x[0]===b);
-function changesCard(){
-  const l=FULL_ITEMS.filter(i=>!i.wide&&i.prev&&i.prev.score!=null);
+function changesCard(only){
+  const l=FULL_ITEMS.filter(i=>!i.wide&&i.prev&&i.prev.score!=null&&(!only||only(i)));
   const moved=l.filter(i=>i.prev.band!==i.band).sort((a,b)=>Math.abs(b.score-b.prev.score)-Math.abs(a.score-a.prev.score));
   const big=l.filter(i=>i.prev.band===i.band&&Math.abs(i.score-i.prev.score)>=5).sort((a,b)=>Math.abs(b.score-b.prev.score)-Math.abs(a.score-a.prev.score)).slice(0,8);
   const row=i=>{const d=i.score-i.prev.score,dir=BIDX(i.band)<BIDX(i.prev.band)?'cheaper':'richer';
-    return `<tr class="row" data-id="${i.id}" tabindex="0" style="display:table-row"><td><b>${esc(shortName(i.name))}</b> <span class="tag">${esc(TABS[tabOf(i)].t)}</span></td><td><span class="nw">${chip(i.prev.score)} <span class="tag">${i.prev.score}</span></span> → <span class="nw">${chip(i.score)} <span class="tag">${i.score}</span></span></td><td class="nw" style="text-align:right"><b>${d>0?'+':''}${d.toFixed(1)}</b></td><td class="tag mh">${i.prev.band!==i.band?(dir==='cheaper'?'moved toward buy':'moved toward sell'):''} · vs ${esc(i.prev.asof)}</td></tr>`};
+    return `<tr class="row" data-id="${i.id}" tabindex="0" style="display:table-row"><td><b>${esc(shortName(i.name))}</b> <span class="tag">${only?kindOf(i):esc(TABS[tabOf(i)].t)}</span></td><td><span class="nw">${chip(i.prev.score)} <span class="tag">${i.prev.score}</span></span> → <span class="nw">${chip(i.score)} <span class="tag">${i.score}</span></span></td><td class="nw" style="text-align:right"><b>${d>0?'+':''}${d.toFixed(1)}</b></td><td class="tag mh">${i.prev.band!==i.band?(dir==='cheaper'?'moved toward buy':'moved toward sell'):''} · vs ${esc(i.prev.asof)}</td></tr>`};
   const n=l.length;
   return `<section class="card" style="margin-bottom:14px"><h2>What changed since the last run</h2>
-    <p class="hint">Readings that changed band, then the largest moves within a band (5 points or more). Shown whatever the Hold/Trim/Exit switch says, because a move out of a blue band matters too. ${n} readings have a previous score to compare with: gold, the Nifty 50, commodities and crypto against last month's score history (reconstructed before Nov 2026); the other models from their second stored run onward.</p>
+    <p class="hint">Readings that changed band since the last run, then the largest moves within a band (5 points or more).${only?'':` ${n} readings have a previous score to compare with.`}</p>
     ${moved.length?`<div class="tscroll"><table class="st"><thead><tr><th>Reading</th><th>Was → now</th><th style="text-align:right">Change</th><th class="mh"></th></tr></thead><tbody>${moved.map(row).join('')}</tbody></table></div>`:'<div class="empty">No reading changed band since the last run.</div>'}
     ${big.length?`<h3>Big moves within a band</h3><div class="tscroll"><table class="st"><tbody>${big.map(row).join('')}</tbody></table></div>`:''}</section>`}
 const AC_REIT=()=>{const r=FULL_ITEMS.filter(i=>i.model==='reits').map(i=>i.score).sort((a,b)=>a-b);return r.length?r[Math.floor(r.length/2)]:null};
@@ -800,7 +820,7 @@ const todayISO=()=>new Date().toISOString().slice(0,10);
 function planTranches(p){return Array.from({length:p.n},(_,k)=>({k,due:addMonths(p.start,k*p.every),amt:p.amount/p.n,done:!!(p.done||[])[k]}))}
 function plansDue(){return PLANS.flatMap(p=>planTranches(p).filter(t=>!t.done&&t.due<=todayISO()).map(t=>({p,t})))}
 function planButton(i){if(i.score==null)return '';const has=PLANS.filter(p=>p.item===i.id);
-  return dsec('Staged entry',`${has.length?`<div class="tag" style="white-space:normal;margin-bottom:6px">${has.length} plan${has.length>1?'s':''} running for this reading. <a href="#portfolio">See My portfolio</a></div>`:''}
+  return dsec('Staged entry',`${has.length?`<div class="tag" style="white-space:normal;margin-bottom:6px">${has.length} plan${has.length>1?'s':''} running for this reading.</div>`:''}
     <details class="planf"><summary class="btn">Plan a staged entry</summary><div class="pform">
       <label>Total amount, ₹<input type="number" min="0" step="1000" class="pf-amt" inputmode="numeric" placeholder="e.g. 300000"></label>
       <label>Tranches<input type="number" min="2" max="12" value="3" class="pf-n" inputmode="numeric"></label>
@@ -886,7 +906,7 @@ openDrawer=function(id){_openDrawer(id);const i=byId[id];if(!i)return;const t=ta
   const h=dr.querySelector('.dtabs')||dr.querySelector('#drh');h.insertAdjacentElement('beforebegin',bar)};
 
 /* ---------- router ---------- */
-const LEGACY={month:'snapshot',signals:'snapshot',map:'snapshot',classes:'snapshot',trends:'snapshot/trends',alerts:'snapshot'};
+const LEGACY={portfolio:'snapshot',playbook:'snapshot',month:'snapshot',signals:'snapshot',map:'snapshot',classes:'snapshot',trends:'snapshot/trends',alerts:'snapshot'};
 const TOOLVIEW={trends:[viewTrends,bindTrends]};
 let CUR={tab:'snapshot',tool:''};
 function rerender(){route()}

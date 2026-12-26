@@ -327,6 +327,24 @@ body{transition:padding-right .2s ease}
 .pbs{display:inline-block;font-size:12px;font-weight:600;border-radius:10px;padding:1px 8px;margin:1px 0;border:1px solid var(--line-2);white-space:nowrap}.pbs.due{border-color:#fab219;background:#fab21922}.pbs.wait{border-color:#d03b3b;background:#d03b3b14}.pbs.info{border-color:#0ca30c;background:#0ca30c14}.pbs.next{color:var(--ink-2)}
 .pbrail{display:block;margin-bottom:2px}.pbt td{vertical-align:top}.pbdue{display:flex;flex-wrap:wrap;gap:6px 18px}.pbsnap{margin-bottom:14px}.pbsh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.pbul{list-style:none;padding:0;margin:0}.pbul li{padding:3px 0}
 .txg,.txm{padding:4px 6px;border:1px solid var(--line-2);border-radius:6px;background:var(--surface);color:var(--ink);text-align:right}
+/* ---- Snapshot: headline tiles, highlight lists, folded sections ---- */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--ink-3);border-radius:8px;padding:10px 14px 12px}
+.kpi[data-id]{cursor:pointer}.kpi[data-id]:hover{border-color:var(--line-2)}
+.kpi .kl{font-size:12px;font-weight:500;color:var(--ink-2)}
+.kpi .kv2{font-size:30px;font-weight:600;line-height:1.15;margin:2px 0 4px;font-variant-numeric:tabular-nums}.kpi .kof{font-size:15px;font-weight:500;color:var(--ink-2)}
+.kpi .ks{font-size:13px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.sech{font-size:18px;margin:22px 0 10px}
+.hlgrid{margin-bottom:14px}.hlgrid .card{margin:0}
+.hlist{list-style:none;margin:4px 0 0;padding:0}
+.hlist li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);cursor:pointer;font-size:14px}
+.hlist li:first-child{border-top:0}.hlist li>span:last-child{flex-shrink:0;white-space:nowrap}.hlist li:hover b{text-decoration:underline}
+details.more{margin:0 0 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+details.more>summary{cursor:pointer;padding:12px 14px;font-weight:500;color:var(--ink-2)}
+details.more>summary:hover{color:var(--ink)}
+details.more[open]{padding:0 12px 12px}details.more[open]>summary{margin:0 -12px 10px;border-bottom:1px solid var(--line)}
+details.more .card{box-shadow:none}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -348,9 +366,6 @@ body{transition:padding-right .2s ease}
   <a href="#crypto">Crypto</a>
   <a href="#fixed">Fixed income</a>
   <a href="#realestate">Real estate</a>
-  <a href="#playbook">Playbook</a>
-  <a href="#portfolio">My portfolio</a>
-  <a href="#lab">Lab</a>
   <span class="navx"><a href="#knowledge">Knowledge</a><a href="#notes">Design notes</a></span>
 </nav>
 <main id="view" tabindex="-1"></main>

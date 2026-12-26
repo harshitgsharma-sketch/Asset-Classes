@@ -47,54 +47,46 @@ function stocks(S,rows){const sec=Object.fromEntries(rows.map(r=>[r.id,r]));
     <td class="mh tag" style="white-space:normal">${esc(s.reading)}</td></tr>`}).join('')}</tbody></table></div>
   <p class="tag" style="white-space:normal;margin-top:6px">"Ready" needs the board score under 65, the sector not in its sell zone and, where the study asks for confirmation, price above the 150-day EMA. Scores and trend are live; the readings are from 12 Dec 2026.</p>`}
 
-function viewPlaybook(){const P=PB();
-  const head=`<div class="tabhead"><div><h1 class="tabt">Sector playbook</h1><p class="tabs">What to enter and exit among Indian sector and market-cap indices, from the contra/value study (Dec 2026). Each level is the index price at which valuation reaches a percentile of its own history: buy in thirds at the 30th, 20th and 10th, trim at the 70th, 80th and 90th. Live prices from the daily close. Research, not advice: nothing here changes a score. <a href="${PNOTE}">Read the study</a></p></div></div>`;
-  if(!P)return head+`<div class="loading">${LAB===null?'Loading…':'Playbook data not available.'}</div>`;
+/* the playbook as the main body of the Snapshot (it no longer has a tab of its own) */
+function dueOf(P){return P.rows.map(r=>({r,t:r.status.filter(([k])=>k==='due').map(([,t])=>t)})).filter(d=>d.t.length)}
+function pbSnapshot(){const P=PB();if(!P)return [`<div class="loading">${LAB===null?'Loading the playbook…':'Playbook data not available.'}</div>`,''];
   const R=P.rows,g=(sd,gr)=>R.filter(r=>r.side===sd&&(!gr||r.group===gr)).sort((a,b)=>(a.group===b.group?0:a.group==='sector'?-1:1)||a.rank-b.rank);
-  const due=R.map(r=>({r,t:r.status.filter(([k])=>k==='due').map(([,t])=>t)})).filter(d=>d.t.length);
-  return head+`<div class="tabbody">
-  ${P.stale?`<div class="card warnbox" style="margin-bottom:14px"><b>Levels are ${P.age_days} days old.</b> They were set from earnings and book value on ${fmtD(P.asof)}; earnings grow, so the levels drift up. Recompute them (study section 4) and update knowledge/sector-playbook.json.</div>`:''}
-  <section class="card"><h2>Due now</h2><p class="hint">Levels set ${fmtD(P.asof)} (recompute monthly) · prices ${esc(((R.find(r=>r.price_at)||{}).price_at)||'')}</p>
-    <div class="pbdue">${due.length?due.map(({r,t})=>`<div><a class="vlink" href="#" data-id="${esc(r.id)}">${esc(shortName(r.name))}</a> ${t.map(x=>`<span class="pbs due">${esc(x)}</span>`).join(' ')}</div>`).join(''):'<span class="tag">Nothing due.</span>'}</div></section>
-  <section class="card" style="margin-top:14px"><h2>Enter: sectors</h2><p class="hint">Cheapest against their own history, weighted to sectors where valuation predicted returns.</p>${table(g('enter','sector'),'enter')}</section>
-  <section class="card" style="margin-top:14px"><h2>Enter: market-cap slices</h2><p class="hint">Non-overlapping slices: Nifty 50 (1st–50th), Next 50 (51st–100th), Midcap 150, Smallcap 250. Ranked on 5-year P/E so the whole window is on NSE's consolidated basis.</p>${table(g('enter','size'),'enter')}</section>
-  <section class="card" style="margin-top:14px"><h2>Exit</h2><p class="hint">Richest against their own history, on the yardstick that predicted weak returns. Buy-back levels are the 30th, 20th and 10th percentile: 34–59% below today, so they may not come.</p>${table(g('exit'),'exit')}</section>
-  <section class="card" style="margin-top:14px"><h2>Watch</h2>${table(g('watch'),'watch')}</section>
-  <section class="card" style="margin-top:14px"><h2>Stocks inside these sectors</h2>${stocks(P.stocks,R)}</section>
-  <div class="lab-grid2" style="margin-top:14px">
-    <section class="card"><h2>The rules</h2><h3 class="lab-h3">Enter</h3><ol class="lab-ol">${P.rules.enter.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><h3 class="lab-h3">Exit</h3><ol class="lab-ol">${P.rules.exit.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="tag" style="white-space:normal"><b>Avoid:</b> ${esc(P.rules.avoid)}</p></section>
-    <section class="card"><h2>Why these yardsticks</h2><p class="hint">${esc(P.evidence.title)}</p>${evid(P.evidence)}</section>
-  </div></div>`}
-
-/* compact card for the Snapshot */
-function snapCard(){const P=PB();if(!P)return '';
-  const due=P.rows.map(r=>({r,t:r.status.filter(([k])=>k==='due').map(([,t])=>t).join(' · ')})).filter(d=>d.t);if(!due.length)return '';
-  const ex=due.filter(d=>d.r.side==='exit'),en=due.filter(d=>d.r.side!=='exit');
-  const li=a=>a.map(({r,t})=>`<li><a class="vlink" href="#" data-id="${esc(r.id)}">${esc(shortName(r.name))}</a> <span class="tag">${esc(t)}</span></li>`).join('');
-  return `<section class="card pbsnap"><div class="pbsh"><h2>Sector playbook</h2><a href="#playbook">Open the playbook →</a></div>
-    <p class="hint">Enter and exit levels from the contra/value study, checked against today's prices. Levels set ${fmtD(P.asof)}.${P.stale?' <b>Due a recompute.</b>':''}</p>
-    <div class="grid g2"><div><h3 class="lab-h3">Exit side</h3><ul class="pbul">${li(ex)||'<li class="tag">Nothing due</li>'}</ul></div><div><h3 class="lab-h3">Entry side</h3><ul class="pbul">${li(en)||'<li class="tag">Nothing due</li>'}</ul></div></div></section>`}
+  const due=dueOf(P),ex=due.filter(d=>d.r.side==='exit'),en=due.filter(d=>d.r.side!=='exit');
+  const li=a=>a.map(({r,t})=>`<li><a class="vlink" href="#" data-id="${esc(r.id)}">${esc(shortName(r.name))}</a> ${t.map(x=>`<span class="pbs due">${esc(x)}</span>`).join(' ')}</li>`).join('');
+  const px=((R.find(r=>r.price_at)||{}).price_at)||'';
+  return [`${P.stale?`<div class="card warnbox" style="margin-bottom:14px"><b>Playbook levels are ${P.age_days} days old.</b> They were set from earnings and book value on ${fmtD(P.asof)}; earnings grow, so the levels drift up. Recompute them (study section 4) and update knowledge/sector-playbook.json.</div>`:''}
+  <section class="card pbsnap" style="margin-bottom:14px"><div class="pbsh"><h2>Playbook: due now</h2><a href="${PNOTE}">Read the study →</a></div>
+    <p class="hint">Enter and exit levels for Indian sector and market-cap indices. Each level is the index price where valuation reaches a percentile of its own history: buy in thirds at the 30th, 20th and 10th, trim at the 70th, 80th and 90th. Levels set ${fmtD(P.asof)} · prices ${esc(px)}. Research, not advice: nothing here changes a score.</p>
+    <div class="grid g2"><div><h3 class="lab-h3">Sell or trim</h3><ul class="pbul">${li(ex)||'<li class="tag">Nothing due</li>'}</ul></div><div><h3 class="lab-h3">Buy</h3><ul class="pbul">${li(en)||'<li class="tag">Nothing due</li>'}</ul></div></div></section>`,
+  `<h2 class="sech">Playbook levels</h2><section class="card" style="margin-bottom:14px"><h2>Enter</h2><p class="hint">Cheapest against their own history, weighted to sectors where valuation predicted returns. Blue ticks are buy levels, red are trim levels, the dot is today.</p>${table(g('enter','sector'),'enter')}
+    <h3 class="lab-h3" style="margin-top:14px">Market-cap slices</h3><p class="hint">Nifty 50, Next 50, Midcap 150 and Smallcap 250, ranked on 5-year P/E.</p>${table(g('enter','size'),'enter')}</section>
+  <section class="card" style="margin-bottom:14px"><h2>Exit</h2><p class="hint">Richest against their own history. Buy-back levels are the 30th, 20th and 10th percentile, so they may be far below today.</p>${table(g('exit'),'exit')}</section>
+  <details class="more"><summary>Watch list, stocks inside these sectors, the rules and the evidence</summary>
+    <section class="card" style="margin-bottom:14px"><h2>Watch</h2>${table(g('watch'),'watch')}</section>
+    <section class="card" style="margin-bottom:14px"><h2>Stocks inside these sectors</h2>${stocks(P.stocks,R)}</section>
+    <div class="lab-grid2"><section class="card"><h2>The rules</h2><h3 class="lab-h3">Enter</h3><ol class="lab-ol">${P.rules.enter.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><h3 class="lab-h3">Exit</h3><ol class="lab-ol">${P.rules.exit.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="tag" style="white-space:normal"><b>Avoid:</b> ${esc(P.rules.avoid)}</p></section>
+    <section class="card"><h2>Why these yardsticks</h2><p class="hint">${esc(P.evidence.title)}</p>${evid(P.evidence)}</section></div></details>`]}
+function fillSnap(){const slot=document.getElementById('pbslot'),slot2=document.getElementById('pbslot2');if(!slot)return;
+  const [top,rest]=pbSnapshot();slot.innerHTML=top;if(slot2)slot2.innerHTML=rest;
+  [slot,slot2].forEach(el=>el&&el.querySelectorAll('.vlink').forEach(x=>x.onclick=e=>{e.preventDefault();openDrawer(x.dataset.id)}));
+  const P=PB(),k=document.getElementById('pbkpi'),ks=document.getElementById('pbkpis');
+  if(P&&k){const d=dueOf(P),ex=d.filter(x=>x.r.side==='exit').length;k.textContent=d.length;if(ks)ks.innerHTML=`${ex} sell or trim · ${d.length-ex} buy <span class="tag">levels set ${fmtD(P.asof)}</span>`}}
 
 /* item panel: levels for indices, reading for stocks */
 const _pbOpen=openDrawer;
 openDrawer=function(id){_pbOpen(id);const P=PB();if(!P)return;
   const add=(t,html)=>{const p=dr.querySelector(`.dpane[data-t="${t}"]`);if(p&&html)p.insertAdjacentHTML('beforeend',html)};
   const r=P.rows.find(x=>x.id===id);
-  if(r)add('sum',dsec('Sector playbook',`<div style="margin-bottom:6px"><b>${esc(SIDE[r.side])}</b> · ${esc(r.call)}</div><div>${rail(r,300)}</div>${levelsTxt(r)}<div style="margin-top:6px">${pills(r.status)}</div><div class="tag dnote" style="white-space:normal">${esc(r.why)}${r.break?' Exit early if: '+esc(r.break)+'.':''} Levels set ${fmtD(P.asof)} on ${esc(r.yardstick)}. <a href="#playbook">Playbook</a></div>`));
+  if(r)add('sum',dsec('Sector playbook',`<div style="margin-bottom:6px"><b>${esc(SIDE[r.side])}</b> · ${esc(r.call)}</div><div>${rail(r,300)}</div>${levelsTxt(r)}<div style="margin-top:6px">${pills(r.status)}</div><div class="tag dnote" style="white-space:normal">${esc(r.why)}${r.break?' Exit early if: '+esc(r.break)+'.':''} Levels set ${fmtD(P.asof)} on ${esc(r.yardstick)}. <a href="#snapshot">Playbook</a></div>`));
   const s=P.stocks.find(x=>x.id===id);
-  if(s)add('sum',dsec('Sector playbook',`<div class="tag" style="white-space:normal">${esc(s.reading)}${s.confirm?` Needs price above its 150-day EMA: ${s.trend_gap==null?'no reading':sp(s.trend_gap)+(s.trend_gap>0?' (yes)':' (not yet)')}.`:''} <a href="#playbook">Playbook</a></div>`));
+  if(s)add('sum',dsec('Sector playbook',`<div class="tag" style="white-space:normal">${esc(s.reading)}${s.confirm?` Needs price above its 150-day EMA: ${s.trend_gap==null?'no reading':sp(s.trend_gap)+(s.trend_gap>0?' (yes)':' (not yet)')}.`:''} <a href="#snapshot">Playbook</a></div>`));
 };
 
-/* router: #playbook, plus the Snapshot card */
+/* router: #playbook now lands on the Snapshot, which carries the playbook */
 const _pbRoute=route;
 route=function(){const h=(location.hash||'').slice(1),[a,b]=h.split('/');
-  if(a!=='playbook'){_pbRoute();
-    if((a===''||a==='snapshot')&&!b){const tb=document.querySelector('#view .tabbody'),c=snapCard();if(tb&&c&&!tb.querySelector('.pbsnap')){tb.insertAdjacentHTML('afterbegin',c);tb.querySelectorAll('.pbsnap .vlink').forEach(x=>x.onclick=e=>{e.preventDefault();openDrawer(x.dataset.id)})}}
-    return}
-  const m=document.getElementById('view');hideTT();CUR={tab:'playbook',tool:''};
-  document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#playbook'));
-  m.innerHTML=viewPlaybook();bindRows(m);
-  m.querySelectorAll('.vlink').forEach(x=>x.onclick=e=>{e.preventDefault();openDrawer(x.dataset.id)})};
-loadLab().then(()=>{const h=(location.hash||'').slice(1);if(h.startsWith('playbook')||h===''||h==='snapshot')route()});
+  if(a==='playbook'){history.replaceState(null,'','#snapshot');return route()}
+  _pbRoute();if((a===''||a==='snapshot')&&!b)fillSnap()};
+loadLab().then(()=>{const h=(location.hash||'').slice(1);if(h===''||h==='snapshot')fillSnap()});
 route();
 })();
