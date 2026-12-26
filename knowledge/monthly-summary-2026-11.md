@@ -24,10 +24,10 @@ This month: market mood **18/100 (fearful)**; **5** readings changed band; **15*
 
 ## Cheapest readings (score 35 or lower)
 
-- **Solana** (Crypto): 20.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 20.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Iron ore** (Commodities): 21.7, Buy
 - **Ethereum** (Crypto): 22.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **XRP** (Crypto): 23.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 23.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 24.5, Buy · Park new money here
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
@@ -37,9 +37,9 @@ This month: market mood **18/100 (fearful)**; **5** readings changed band; **15*
 
 ## Buy in stages rather than at once
 
-- **Solana** (Crypto): 20.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 20.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Ethereum** (Crypto): 22.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **XRP** (Crypto): 23.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 23.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.1, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.9, Buy · Strongest buy: add + overweight
 - **Hang Seng China Enterprises (offshore China)** (International): 28.8, Buy · Enter in 3 tranches over ~6 m
