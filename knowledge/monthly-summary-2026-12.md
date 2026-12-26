@@ -55,8 +55,8 @@ This month: market mood **34/100 (fearful)**; **24** readings changed band; **19
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
 - **Hang Seng China Enterprises (offshore China)** (International): 29.5, Buy · Enter in 3 tranches over ~6 m
 - **Solana** (Crypto): 29.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Ethereum** (Crypto): 30.9, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
+- **Ethereum** (Crypto): 31.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **XRP** (Crypto): 31.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty Alpha Low-Volatility 30** (Indian equities): 33.5, Buy · Neutral
 
