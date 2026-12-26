@@ -346,6 +346,19 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-12",
+      "title": "Monthly summary: December 2026",
+      "file": "monthly-summary-2026-12.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-12-26",
+      "tags": [
+        "monthly",
+        "summary"
+      ],
+      "pinned": false
     }
   ]
 }
