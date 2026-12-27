@@ -4,7 +4,7 @@ Written by the board from the 2026-12-26 model run. Not investment advice: the a
 
 ## In one line
 
-This month: market mood **34/100 (fearful)**; **24** readings changed band; **13** in Buy or Strong buy, **6** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
+This month: market mood **34/100 (fearful)**; **23** readings changed band; **13** in Buy or Strong buy, **6** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
 
 ## Asset classes
 
@@ -17,11 +17,10 @@ This month: market mood **34/100 (fearful)**; **24** readings changed band; **13
 | Reading | Area | Was | Now |
 |---|---|---|---|
 | WIG20 | International | Trim (68.1) | **Hold** (52.3) |
-| Natural gas | Commodities | Accumulate (38.1) | **Hold** (53.3) |
 | JSW Steel | Indian equities | Hold (50.2) | **Accumulate** (35.1) |
+| Aluminium | Commodities | Hold (54.2) | **Accumulate** (39.9) |
 | HDFC Bank | Indian equities | Accumulate (42.8) | **Hold** (56.9) |
 | Nifty 50 (global 5-yr lens) | International | Accumulate (47.1) | **Hold** (58.4) |
-| Aluminium | Commodities | Hold (54.2) | **Accumulate** (44.1) |
 | Long G-sec (10-yr gilt / constant-maturity fund) | Fixed income | Accumulate (48.1) | **Hold** (57.9) |
 | S&P/BMV IPC | International | Buy (33.6) | **Accumulate** (42.6) |
 | Medium G-sec (5-yr gilt / target-maturity fund) | Fixed income | Accumulate (44.6) | **Hold** (53.6) |
@@ -31,8 +30,9 @@ This month: market mood **34/100 (fearful)**; **24** readings changed band; **13
 | BIST 100 | International | Trim (70.2) | **Hold** (64.0) |
 | Nifty Private Bank | Indian equities | Accumulate (48.4) | **Hold** (53.8) |
 | Nifty Alpha 50 | Indian equities | Hold (50.7) | **Accumulate** (46.4) |
+| Nifty India Consumption | Indian equities | Accumulate (47.4) | **Hold** (51.3) |
 
-…and 9 more on the Snapshot tab.
+…and 8 more on the Snapshot tab.
 
 ## Cheapest readings (score 35 or lower)
 
@@ -45,7 +45,7 @@ This month: market mood **34/100 (fearful)**; **24** readings changed band; **13
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 30.2, Buy · Park new money here
 - **Mumbai housing** (Real estate): 31.4, Buy · Valuation only: check the rent-vs-buy calculator on your own numbers
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
-- **Ethereum** (Crypto): 31.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 32.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 
 ## Buy in stages rather than at once
 
@@ -53,8 +53,8 @@ This month: market mood **34/100 (fearful)**; **24** readings changed band; **13
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
 - **Solana** (Crypto): 29.6, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
-- **Ethereum** (Crypto): 31.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **XRP** (Crypto): 31.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 32.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 32.1, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty Alpha Low-Volatility 30** (Indian equities): 33.5, Buy · Neutral
 
 Cheap, but timing or the macro filter argues against a lump sum.
