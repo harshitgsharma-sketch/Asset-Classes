@@ -419,44 +419,43 @@ function acTable(ac){
     <p class="tag" style="margin-top:6px;white-space:normal">Yield: the income the asset-class model credits (earnings yield for equities, rent for housing, none for metals). Full model: the dedicated model's score with timing and macro. Worst fall: the deepest drop from a high in the dedicated model's daily prices over the last ten years.</p>`}
 /* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
 const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
-const kindOf=i=>i.model==='stocks'?'stock':SNAP_SIZE.has(i.id)?"market cap":'sector';
-function hlRow(i){const d=i.prev&&i.prev.score!=null?i.score-i.prev.score:null;
-  return `<li class="row" data-id="${i.id}" tabindex="0"><span><b>${esc(shortName(i.name))}</b> <span class="tag">${kindOf(i)}</span></span><span class="nw">${chip(i.score)} <b>${i.score.toFixed(0)}</b>${d!=null&&Math.abs(d)>=1?` <span class="tag">${d>0?'+':''}${d.toFixed(0)}</span>`:''}</span></li>`}
+function hlRow(i){const p=i.prev3,d=p&&p.score!=null?i.score-p.score:null;
+  return `<li class="row" data-id="${i.id}" tabindex="0"><span><b>${esc(shortName(i.name))}</b></span><span class="nw">${chip(i.score)} <b>${i.score.toFixed(0)}</b>${d!=null&&Math.abs(d)>=1?` <span class="tag">${d>0?'+':''}${d.toFixed(0)}</span>`:''}</span></li>`}
 function ovSnapshot(){OV_DRAW=[];
   const IN=FULL_ITEMS.filter(i=>!i.wide&&TABS.india.scope(i)&&i.score!=null);
   const idx=IN.filter(i=>i.model==='sectors').sort((a,b)=>a.score-b.score);
   const cheap=idx.filter(i=>i.score<=50).slice(0,6),rich=idx.filter(i=>i.score>65).sort((a,b)=>b.score-a.score).slice(0,6);
-  const n=byId.NIFTY50,M=DATA.mood&&DATA.mood.now,nd=n&&n.prev&&n.prev.score!=null?n.score-n.prev.score:null;
+  const n=byId.NIFTY50,M=DATA.mood&&DATA.mood.now,nd=n&&n.prev3&&n.prev3.score!=null?n.score-n.prev3.score:null;
   const buyN=idx.filter(i=>i.score<=35).length,accN=idx.filter(i=>i.score>35&&i.score<=50).length;
   const kpi=(l,v,sub,col,attrs='')=>`<div class="kpi" style="border-top-color:${col}"${attrs}><div class="kl">${l}</div><div class="kv2">${v}</div><div class="ks">${sub}</div></div>`;
   const list=(t,h,l,empty)=>`<section class="card"><h2>${t}</h2><p class="hint">${h}</p>${l.length?`<ul class="hlist">${l.map(hlRow).join('')}</ul>`:`<div class="empty">${empty}</div>`}</section>`;
   return `<div class="kpis k3">
-    ${n?kpi('Nifty 50',n.score.toFixed(0),`${chip(n.score)}${nd!=null?` <span class="tag">${nd>0?'+':''}${nd.toFixed(1)} vs last run</span>`:''}`,bcol(n.score),` role="button" tabindex="0" data-id="NIFTY50"`):''}
+    ${n?kpi('Nifty 50',n.score.toFixed(0),`${chip(n.score)}${nd!=null?` <span class="tag">${nd>0?'+':''}${nd.toFixed(1)} since ${esc(monthOf(n.prev3.asof))}</span>`:''}`,bcol(n.score),` role="button" tabindex="0" data-id="NIFTY50"`):''}
     ${M?kpi('Market mood',M.score.toFixed(0),`${moodWord(M.score)} <span class="tag">0 fearful · 100 greedy</span>`,M.score<35?'var(--b2)':M.score<65?'var(--b4)':'var(--b6)'):''}
-    ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate <span class="tag">sectors and market-cap slices</span>`,'var(--b2)')}
+    ${kpi('Indices in buy bands',`${buyN+accN}<span class="kof"> of ${idx.length}</span>`,`${buyN} Buy · ${accN} Accumulate`,'var(--b2)')}
   </div>
   <h2 class="sech">Indian equity highlights</h2>
   <div class="grid g2 hlgrid">
-    ${list('Cheapest indices','Sectors and market-cap slices in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
+    ${list('Cheapest indices','Indices in the blue bands, cheapest first.',cheap,'Nothing in a blue band today.')}
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
   </div>
   ${changesCard(i=>TABS.india.scope(i)&&i.model!=='stocks')}
   <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
-  <details class="more"><summary>Does the scale work? Back-test, live track record and price-only check</summary>${backtestCard()}${trackCard()}${proxyCard()}</details>
   <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
 }
 /* ---------- Snapshot: what changed, where the models disagree, does the band scale work ---------- */
 const BIDX=b=>BANDS.findIndex(x=>x[0]===b);
+const monthOf=a=>{const m=/^(\d{4})-(\d{2})/.exec(a||'');return m?['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+m[1]:a};
 function changesCard(only){
-  const l=FULL_ITEMS.filter(i=>!i.wide&&i.prev&&i.prev.score!=null&&(!only||only(i)));
+  const l=FULL_ITEMS.filter(i=>!i.wide&&i.prev3&&i.prev3.score!=null&&(!only||only(i))).map(i=>Object.assign(Object.create(i),{prev:i.prev3}));
   const moved=l.filter(i=>i.prev.band!==i.band).sort((a,b)=>Math.abs(b.score-b.prev.score)-Math.abs(a.score-a.prev.score));
   const big=l.filter(i=>i.prev.band===i.band&&Math.abs(i.score-i.prev.score)>=5).sort((a,b)=>Math.abs(b.score-b.prev.score)-Math.abs(a.score-a.prev.score)).slice(0,8);
   const row=i=>{const d=i.score-i.prev.score,dir=BIDX(i.band)<BIDX(i.prev.band)?'cheaper':'richer';
-    return `<tr class="row" data-id="${i.id}" tabindex="0" style="display:table-row"><td><b>${esc(shortName(i.name))}</b> <span class="tag">${only?kindOf(i):esc(TABS[tabOf(i)].t)}</span></td><td><span class="nw">${chip(i.prev.score)} <span class="tag">${i.prev.score}</span></span> → <span class="nw">${chip(i.score)} <span class="tag">${i.score}</span></span></td><td class="nw" style="text-align:right"><b>${d>0?'+':''}${d.toFixed(1)}</b></td><td class="tag mh">${i.prev.band!==i.band?(dir==='cheaper'?'moved toward buy':'moved toward sell'):''} · vs ${esc(i.prev.asof)}</td></tr>`};
+    return `<tr class="row" data-id="${i.id}" tabindex="0" style="display:table-row"><td><b>${esc(shortName(i.name))}</b> ${only?'':`<span class="tag">${esc(TABS[tabOf(i)].t)}</span>`}</td><td><span class="nw">${chip(i.prev.score)} <span class="tag">${i.prev.score}</span></span> → <span class="nw">${chip(i.score)} <span class="tag">${i.score}</span></span></td><td class="nw" style="text-align:right"><b>${d>0?'+':''}${d.toFixed(1)}</b></td><td class="tag mh">${i.prev.band!==i.band?(dir==='cheaper'?'moved toward buy':'moved toward sell'):''} · since ${esc(monthOf(i.prev.asof))}</td></tr>`};
   const n=l.length;
-  return `<section class="card" style="margin-bottom:14px"><h2>What changed since the last run</h2>
-    <p class="hint">Readings that changed band since the last run, then the largest moves within a band (5 points or more).${only?'':` ${n} readings have a previous score to compare with.`}</p>
-    ${moved.length?`<div class="tscroll"><table class="st"><thead><tr><th>Reading</th><th>Was → now</th><th style="text-align:right">Change</th><th class="mh"></th></tr></thead><tbody>${moved.map(row).join('')}</tbody></table></div>`:'<div class="empty">No reading changed band since the last run.</div>'}
+  return `<section class="card" style="margin-bottom:14px"><h2>What changed over the last 3 months</h2>
+    <p class="hint">Each reading against its oldest score from the last 3 months: band changes first, then the largest moves within a band (5 points or more).${only?'':` ${n} readings have a previous score to compare with.`}</p>
+    ${moved.length?`<div class="tscroll"><table class="st"><thead><tr><th>Reading</th><th>Was → now</th><th style="text-align:right">Change</th><th class="mh"></th></tr></thead><tbody>${moved.map(row).join('')}</tbody></table></div>`:'<div class="empty">No reading changed band in the last 3 months.</div>'}
     ${big.length?`<h3>Big moves within a band</h3><div class="tscroll"><table class="st"><tbody>${big.map(row).join('')}</tbody></table></div>`:''}</section>`}
 const AC_REIT=()=>{const r=FULL_ITEMS.filter(i=>i.model==='reits').map(i=>i.score).sort((a,b)=>a-b);return r.length?r[Math.floor(r.length/2)]:null};
 function disagreeCard(){

@@ -255,6 +255,17 @@ for it in items:
     elif it.get('history') and len(it['history'])>1 and it['history'][-2][1] is not None:
         prev={'score':it['history'][-2][1],'asof':it['history'][-2][0],'source':'score history'}
     if prev: prev['band']=band(prev['score']); it['prev']=prev
+    # prev3: the oldest reading within the last 3 months, so the Snapshot shows a quarter's drift, not every monthly wiggle
+    try: cut=(datetime.date.fromisoformat(str(cur)[:10])-datetime.timedelta(days=92)).isoformat()
+    except Exception: cut=None
+    p3=None
+    if cut:
+        win=[a for a in older if a>=cut and it['id'] in snaps[k][a]]
+        hw=[h for h in (it.get('history') or []) if h[1] is not None and cut[:7]<=str(h[0])[:7]<str(cur)[:7]]
+        cands=[(a,snaps[k][a][it['id']]) for a in win]+[(str(h[0]),h[1]) for h in hw]
+        if cands: a,sc=min(cands); p3={'score':sc,'asof':a,'band':band(sc)}
+    if p3: it['prev3']=p3
+    elif prev: it['prev3']=prev
 os.makedirs(os.path.join(ROOT,'data'),exist_ok=True)
 json.dump(snaps,open(snp,'w'),separators=(',',':'))
 
