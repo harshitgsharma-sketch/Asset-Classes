@@ -18,9 +18,9 @@ This month: market mood **34/100 (fearful)**; **23** readings changed band; **13
 |---|---|---|---|
 | WIG20 | International | Trim (68.1) | **Hold** (52.3) |
 | JSW Steel | Indian equities | Hold (50.2) | **Accumulate** (35.1) |
-| Aluminium | Commodities | Hold (54.2) | **Accumulate** (39.9) |
 | HDFC Bank | Indian equities | Accumulate (42.8) | **Hold** (56.9) |
 | Nifty 50 (global 5-yr lens) | International | Accumulate (47.1) | **Hold** (58.4) |
+| Aluminium | Commodities | Hold (54.2) | **Accumulate** (44.1) |
 | Long G-sec (10-yr gilt / constant-maturity fund) | Fixed income | Accumulate (48.1) | **Hold** (57.9) |
 | S&P/BMV IPC | International | Buy (33.6) | **Accumulate** (42.6) |
 | Medium G-sec (5-yr gilt / target-maturity fund) | Fixed income | Accumulate (44.6) | **Hold** (53.6) |
@@ -39,22 +39,22 @@ This month: market mood **34/100 (fearful)**; **23** readings changed band; **13
 - **Iron ore** (Commodities): 22.2, Buy
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.1, Buy · Strongest buy: add + overweight
+- **Solana** (Crypto): 29.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
-- **Solana** (Crypto): 29.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **RBI Floating Rate Savings Bond 2020 (T), 7-yr** (Fixed income): 29.9, Buy · Buy floating
+- **XRP** (Crypto): 30.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 30.2, Buy · Park new money here
-- **XRP** (Crypto): 31.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 30.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Mumbai housing** (Real estate): 31.4, Buy · Valuation only: check the rent-vs-buy calculator on your own numbers
-- **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
 
 ## Buy in stages rather than at once
 
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 29.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
-- **Solana** (Crypto): 29.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **XRP** (Crypto): 31.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 30.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 30.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
-- **Ethereum** (Crypto): 32.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty Alpha Low-Volatility 30** (Indian equities): 33.5, Buy · Neutral
 
 Cheap, but timing or the macro filter argues against a lump sum.
