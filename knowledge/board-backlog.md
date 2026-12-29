@@ -10,6 +10,20 @@ Every actionable idea from the knowledge notes, and what was decided for the Ent
 
 Everything else is blocked on data.
 
+## Board upgrades
+
+Not new signals: trust, readability, evidence and usefulness. Ten upgrades in four pull requests; anything that would move a live score ships behind a switch or as a shadow report first.
+
+| # | Upgrade | Status | Where | Live-score effect |
+|---|---|---|---|---|
+| A1 | Tests: golden scores per engine, band edges, provisional scores, ledger grader; CI on push and PR | **Built (PR A)** | `tests/`, `.github/workflows/tests.yml` | None |
+| A2 | Provenance: a source (URL, publisher) and rule per input column, retrieval dates, second sources; audit stops publishing on an unsourced input | **Built (PR A)** | `models/provenance/`, `scripts/audit_provenance.py`, `scripts/check_signals.py` | None (adds a `source` column to the altcoin, asset-class, fixed-income and real-asset score logs) |
+| A3 | Official feeds in place of hand research | **Built behind a switch (PR A)** | `scripts/fetch_official.py`, `models/official/`, `models/official_inputs.py`, `research/official-feeds/shadow.md` | None while off. Shadow: Nifty 50 Dec-2026 52.8 → 51.8 (Hold either way); mean move 1.4 points; band changes in 3 of 62 months |
+
+**A3 feed by feed.**
+- Automated: Nifty 50 P/E, P/B and dividend yield (NSE Indices, already fetched daily; now second-sourced and switchable), Midcap 150 ÷ Nifty P/E (**Nifty #16 feed, unblocked**), FPI equity and debt flows (NSDL monthly report since 2014; **#39 half-unblocked**: FII history for the split-sample test), equity MF net inflow (AMFI monthly report), RBI repo, SDF, MSF, 91-day T-bill and USD/INR reference rate (RBI home page, daily snapshot from 29 Dec 2026), breadth proxy (share of ~500 Nifty 500 stocks above their 150-day EMA, weekly for 2 years: **Nifty #9 proxy**, not the model's "% above 200-DMA").
+- Not automated, and why: **SIP stoppage ratio (#38)**: AMFI shows SIP registrations and closures only on its script-rendered site and in PDFs; no machine-readable file was found. **DII flows (#39 other half)**: NSE's provisional FII/DII data is served only by an API that refuses scripts (redirects); not worked around. **IPO counts / primary issuance (Nifty #32)**: SEBI and RBI publish them in bulletin PDFs only; no free monthly file. **Global liquidity (#32 in the Bravos batch)**: needs four central banks' M2 each month; unchanged. These stay hand-researched, with their source in the provenance ledger.
+
 ## Built
 
 | Idea | Built on | What shipped | Result |

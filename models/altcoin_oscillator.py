@@ -101,6 +101,13 @@ def score_row(row):
     return {"osc": osc, "b": bsc, "sig": sig, "live": live, "cov": w_live/w_all, "drivers": drivers}
 
 
+# Provenance (board upgrade A2): every input is a month-end close from crypto-prices-monthly.csv (Yahoo, via
+# scripts/fetch_crypto_history.py) plus the Bitcoin model's Filter bucket. The model went live on 24-Nov-2026.
+LIVE_FROM = "2026-11"
+LIVE_SOURCE = "live: Yahoo month-end closes (crypto-prices-monthly.csv, scripts/fetch_crypto_history.py); Filter from btc-score-log.csv"
+RECON_SOURCE = "reconstructed: Yahoo month-end closes (crypto-prices-monthly.csv); Filter from btc-score-log.csv"
+
+
 def cmd_score():
     px = pd.read_csv(PRICES, dtype={"month": str}).set_index("month")
     bl = pd.read_csv(BTC_LOG, dtype={"month": str}).set_index("month")["filter"]
@@ -116,7 +123,8 @@ def cmd_score():
             rows.append({"month": m, "coin": key, "name": name, "price_usd": round(float(r["price"]), 6),
                          "oscillator": round(s["osc"], 1), "valuation": round(s["b"].get("Valuation", float("nan")), 1),
                          "timing": round(s["b"].get("Timing", float("nan")), 1), "filter": round(s["b"].get("Filter", float("nan")), 1),
-                         "coverage": round(s["cov"], 2), "live": f"{s['live']}/{len(IND)}", "signal": s["sig"]})
+                         "coverage": round(s["cov"], 2), "live": f"{s['live']}/{len(IND)}", "signal": s["sig"],
+                         "source": (LIVE_SOURCE if m >= LIVE_FROM else RECON_SOURCE)})
     log = pd.DataFrame(rows).sort_values(["coin", "month"]).reset_index(drop=True)
     log.to_csv(LOG, index=False)
     last = log.groupby("coin").tail(1)
