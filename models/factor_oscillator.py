@@ -218,7 +218,7 @@ def run(keys=None, verbose=True):
                          "lookthrough_abs": None if lt[0] is None else round(lt[0], 1),
                          "lookthrough_rel": None if lt[1] is None else round(lt[1], 1),
                          "sector_log_month": sec_m, "flags": "; ".join(s["flags"]),
-                         "pe": r.get("pe"), "source": r.get("source")})
+                         "pe": r.get("pe"), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or key in keys) and month == df.month.max():
                 print(f"\n=== {ci['name']} ({key}) {month}: ABS {s['osc']:.1f} {s['signal']} | REL {s['rel'] if s['rel'] is None else round(s['rel'],1)} "
                       f"| {s['quadrant']} | coverage {s['coverage']:.0%}, indicators {s['n_ind']}")

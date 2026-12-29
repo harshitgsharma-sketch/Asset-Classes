@@ -278,6 +278,14 @@ try:
         if p: it['provisional']=dict(p,band=band(p['score']),at=provisional.get('prices_at'))
 except Exception as e: print('WARN provisional.json:',e)
 
+# ---- why it moved (scripts/why_moved.py, board upgrade B4): month-over-month change split into indicator contributions
+try:
+    import sys as _sys; _sys.path.insert(0,os.path.join(ROOT,'scripts')); import why_moved
+    _why=why_moved.explain()
+    for it in items:
+        if it['id'] in _why: it['why']=_why[it['id']]
+except Exception as e: print('WARN why_moved:',e)
+
 # ---- live track record: months scored at the time (not reconstructed), and the price change since
 LIVEKEY={'GOLD':'gold_usd','NIFTY50':'nifty','BTC':'btc_usd','CMD_SILVER':'silver_usd','CMD_BRENT':'brent_usd','CMD_COPPER':'copper_usd_t'}
 pv=(prices or {}).get('values',{})

@@ -26,6 +26,12 @@ def headline(i):
     return i.get('score') is not None and (i['model'] != 'stocks' or (i.get('meta') or {}).get('Universe') == 'Nifty 50' or i.get('watch'))
 
 
+def why(i, n=3):
+    """Top indicator contributions to the month-over-month change (scripts/why_moved.py), e.g. 'P/E +2.1, VIX -0.6'."""
+    w = i.get('why') or {}
+    return ', '.join(f"{t['name']} {t['delta']:+.1f}" for t in (w.get('top') or [])[:n]) or '—'
+
+
 def tab(i):
     return 'Commodities' if i['id'] == 'GOLD' else TAB.get(i['model'], '')
 
@@ -64,8 +70,8 @@ def build(d):
               f"- **Neutral:** {len(acs) - len(tilt('Overweight')) - len(tilt('Underweight'))} others", '']
     L += ['## What changed band since the last run', '']
     if moved:
-        L += ['| Reading | Area | Was | Now |', '|---|---|---|---|']
-        L += [f"| {i['name']} | {tab(i)} | {i['prev']['band']} ({i['prev']['score']}) | **{i['band']}** ({i['score']}) |" for i in moved[:15]]
+        L += ['| Reading | Area | Was | Now | What moved it (change × weight, last month) |', '|---|---|---|---|---|']
+        L += [f"| {i['name']} | {tab(i)} | {i['prev']['band']} ({i['prev']['score']}) | **{i['band']}** ({i['score']}) | {why(i)} |" for i in moved[:15]]
         if len(moved) > 15:
             L.append(f'\n…and {len(moved) - 15} more on the Snapshot tab.')
     else:
@@ -115,12 +121,15 @@ def main():
     if new:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import band_alerts
-        body = text + f'\n\n{SITE}#knowledge/{slug}'
-        for f, args in ((band_alerts.github_issue, (title, body)), (band_alerts.telegram, (title + '\n' + SITE + '#knowledge/' + slug,))):
-            try:
-                f(*args)
-            except Exception as e:
-                print(f'WARN {f.__name__}: {type(e).__name__}: {e}')
+        body = text + f'\n\n{SITE}#knowledge/{slug}\n\n{band_alerts.MARK} kind:summary'
+        try:
+            band_alerts.close_superseded(band_alerts.github_issue(title, body), 'summary')   # last month's note is closed
+        except Exception as e:
+            print(f'WARN github: {type(e).__name__}: {e}')
+        try:
+            band_alerts.telegram(title + '\n' + SITE + '#knowledge/' + slug)
+        except Exception as e:
+            print(f'WARN telegram: {type(e).__name__}: {e}')
 
 
 if __name__ == '__main__':

@@ -88,6 +88,20 @@ def score_row(row):
         out["Signal"] = "BUY VETOED - wait"
     return out
 
+
+def pulls(row):
+    """Each indicator's pull on the oscillator, effective weight x (score - 50): they sum to oscillator - 50,
+    so a month-over-month change splits exactly into indicator contributions (board upgrade B4)."""
+    den = {b: sum(WEIGHT[k] for k, v in SPEC.items() if v[1] == b and not pd.isna(row.get(f"i{k:02d}", np.nan))) for b in BUCKET_W}
+    tot = sum(BUCKET_W[b] for b in den if den[b])
+    out = {}
+    for k, v in SPEC.items():
+        x = row.get(f"i{k:02d}", np.nan)
+        if x is None or pd.isna(x) or not tot:
+            continue
+        out[v[0]] = round(BUCKET_W[v[1]]/tot*WEIGHT[k]/den[v[1]]*(ind_score(k, float(x)) - 50), 2)
+    return json.dumps(out, separators=(",", ":"))
+
 def fill_derived(df):
     """Fill price-derived indicators from gold_usd where blank (month-end conventions)."""
     g = df["gold_usd"]
@@ -112,7 +126,7 @@ def cmd_score():
         rows.append({"month": r["month"], "gold_usd": r["gold_usd"],
                      "oscillator": round(s["Oscillator"], 1), "valuation": round(s["Valuation"], 1),
                      "timing": round(s["Timing"], 1), "filter": round(s["Filter"], 1),
-                     "coverage": round(s["Coverage"], 2), "signal": s["Signal"], "source": r["source"]})
+                     "coverage": round(s["Coverage"], 2), "signal": s["Signal"], "source": r["source"], "pulls": pulls(r.to_dict())})
     log = pd.DataFrame(rows); log.to_csv(LOG, index=False)
     last = log.iloc[-1]; prev = log.iloc[-2]
     log["year"] = log.month.str[:4]

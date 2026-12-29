@@ -289,7 +289,8 @@ def run(keys=None, verbose=True):
                          "blend_abs_v04": r1(s["blend"]), "inr_blend": r1(s["inr"]), "relative": r1(s["rel"]),
                          "val_indicators": s["n_val"], "cycle_gap": s["cycle_gap"],
                          "coverage": round(s["coverage"], 2), "core_of_26": s["core"],
-                         "exp_parts": er.get("exp_parts"), "flags": "; ".join(s["flags"]), "source": rd.get("source")})
+                         "exp_parts": er.get("exp_parts"), "flags": "; ".join(s["flags"]), "source": rd.get("source"),
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or key in keys) and latest:
                 print(f"\n=== {ci['name']} ({key}) {month}: 5-YR {s['five']:.1f} {s['signal']} | TIMING {r1(s['timing'])} -> {s['plan']} | "
                       f"exp. {er.get('exp_inr_net','n/a')}% p.a. INR net | design {s['core']}")

@@ -288,6 +288,7 @@ function openDrawer(id){
   const sum=[
     i.action?dsec('',`<div class="dact"><span>Model's action</span>${esc(i.action)}</div>`,'plain'):'',
     i.provisional?dsec('Between monthly runs',provLine(i)):'',
+    i.why&&i.why.top&&i.why.top.length?dsec(`Why it moved, ${esc(monthOf(i.why.from))} → ${esc(monthOf(i.why.to))}`,whyLine(i.why)):'',
     '',   // staged-entry plans lived on the My portfolio tab, now removed
     i.score!=null?dsec('Signal',`<div class="dsig"><b>${i.conv}</b><span class="cbar" style="width:140px;height:8px"><i style="width:${i.conv}%;background:${i.side==='buy'?'var(--b2)':'var(--b6)'}"></i></span><span>${convWord(i.conv)} ${i.side} signal</span></div>
       <div class="mstats">${stat('Drivers agreeing',i.bkN?`${i.agreeN} of ${i.bkN}`:'—',i.bkN?'point the same way':'single score')}${stat('Momentum',i.d1!=null?`${i.d1>0?'+':''}${i.d1} / ${i.d3>0?'+':''}${i.d3}`:'—',i.d1!=null?'1 month / 3 months':'one month of history')}${stat('From high',DD?(DD.now>-0.0005?'At high':pct(DD.now)):'—',DD?(DD.now<=-0.0005?ddWord(DD):'10-year window'):'no price history')}${stat('Confidence',TIERNAME[i.tier],`weight ×${CW[i.tier]}`)}</div>`):'',
@@ -727,6 +728,10 @@ function ovGlobal(){
     <div class="tag" style="margin-top:6px;white-space:normal">NSE = an India-listed ETF or fund exists; LRS = only through the overseas remittance route (TCS and foreign-asset reporting apply). Hover a tile for the exact route.</div></section>`;
 }
 const PKEY={GOLD:'gold_usd',CMD_SILVER:'silver_usd',CMD_BRENT:'brent_usd',CMD_COPPER:'copper_usd_t',BTC:'btc_usd'};
+/* Why it moved (scripts/why_moved.py, board upgrade B4): the month-over-month change split into indicator
+   contributions (change in score x effective weight); + pushes toward sell. Display only. */
+function whyLine(w){if(!w||!w.top||!w.top.length)return '';const sg=v=>(v>0?'+':'')+v.toFixed(1);
+  return `<div style="white-space:normal">${w.prev} → ${w.score} <b>(${sg(w.change)})</b>: ${w.top.map(t=>`${esc(t.name)} <b>${sg(t.delta)}</b>${t.note?` <span class="tag">${esc(t.note)}</span>`:''}`).join(' · ')}${Math.abs(w.other)>=0.1?` · <span class="tag">other ${sg(w.other)}</span>`:''}</div><div class="tag" style="white-space:normal">Each indicator's change × its weight in the score; + pushes toward sell, − toward buy.</div>`}
 /* Provisional: the same model at today's prices (scripts/provisional_scores.py). Never replaces the official score. */
 function provLine(i,compact){const p=i.provisional;if(!p||p.score==null)return '';const d=p.score-i.score,moved=p.band!==i.band;
   const when=p.at?new Date(p.at).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'today';
