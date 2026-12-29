@@ -1,0 +1,64 @@
+ledger_id,channel,item,date,stance,horizon_months,due,status,excess_pct,benchmark,correct
+CS-0001,Bravos Research,GLB_SP500,2022-07-01,-1,6,2023-01,not graded: dated to the year only,,,
+CS-0001,Bravos Research,GLB_SP500,2022-07-01,-1,12,2023-07,not graded: dated to the year only,,,
+CS-0001,Bravos Research,GLB_SP500,2022-07-01,-1,36,2025-07,not graded: dated to the year only,,,
+CS-0002,Bravos Research,GLB_SP500,2023-07-01,-1,6,2024-01,not graded: dated to the year only,,,
+CS-0002,Bravos Research,GLB_SP500,2023-07-01,-1,12,2024-07,not graded: dated to the year only,,,
+CS-0002,Bravos Research,GLB_SP500,2023-07-01,-1,36,2026-07,not graded: dated to the year only,,,
+CS-0003,Bravos Research,GLB_SP500,2023-07-01,-1,6,2024-01,not graded: dated to the year only,,,
+CS-0003,Bravos Research,GLB_SP500,2023-07-01,-1,12,2024-07,not graded: dated to the year only,,,
+CS-0003,Bravos Research,GLB_SP500,2023-07-01,-1,36,2026-07,not graded: dated to the year only,,,
+CS-0004,ET Money,NIFTY50,2024-06-15,0,6,2024-12,graded,-4.3,vs cash 6.5%/yr,0
+CS-0004,ET Money,NIFTY50,2024-06-15,0,12,2025-06,graded,1.0,vs cash 6.5%/yr,1
+CS-0004,ET Money,NIFTY50,2024-06-15,0,36,2027-06,pending,,,
+CS-0005,ET Money,SEC_MIDCAP150,2024-06-15,-1,6,2024-12,graded,2.8,vs Nifty 50 TRI,0
+CS-0005,ET Money,SEC_MIDCAP150,2024-06-15,-1,12,2025-06,graded,-1.4,vs Nifty 50 TRI,1
+CS-0005,ET Money,SEC_MIDCAP150,2024-06-15,-1,36,2027-06,pending,,,
+CS-0006,ET Money,SEC_SMALLCAP250,2024-07-01,-1,6,2025-01,not graded: dated to the year only,,,
+CS-0006,ET Money,SEC_SMALLCAP250,2024-07-01,-1,12,2025-07,not graded: dated to the year only,,,
+CS-0006,ET Money,SEC_SMALLCAP250,2024-07-01,-1,36,2027-07,not graded: dated to the year only,,,
+CS-0007,ET Money,SEC_IT,2025-05-15,1,6,2025-11,graded,-5.2,vs Nifty 50 TRI,0
+CS-0007,ET Money,SEC_IT,2025-05-15,1,12,2026-05,graded,-16.4,vs Nifty 50 TRI,0
+CS-0007,ET Money,SEC_IT,2025-05-15,1,36,2028-05,pending,,,
+CS-0008,ET Money,SEC_PHARMA,2025-05-15,-1,6,2025-11,graded,1.1,vs Nifty 50 TRI,0
+CS-0008,ET Money,SEC_PHARMA,2025-05-15,-1,12,2026-05,graded,18.2,vs Nifty 50 TRI,0
+CS-0008,ET Money,SEC_PHARMA,2025-05-15,-1,36,2028-05,pending,,,
+CS-0009,ET Money,NIFTY50,2026-01-15,0,6,2026-07,graded,-6.2,vs cash 6.5%/yr,0
+CS-0009,ET Money,NIFTY50,2026-01-15,0,12,2027-01,pending,,,
+CS-0009,ET Money,NIFTY50,2026-01-15,0,36,2029-01,pending,,,
+CS-0010,ET Money,SEC_MIDCAP150,2026-01-15,-1,6,2026-07,graded,11.1,vs Nifty 50 TRI,0
+CS-0010,ET Money,SEC_MIDCAP150,2026-01-15,-1,12,2027-01,pending,,,
+CS-0010,ET Money,SEC_MIDCAP150,2026-01-15,-1,36,2029-01,pending,,,
+CS-0011,ET Money,SEC_SMALLCAP250,2026-01-15,-1,6,2026-07,graded,17.0,vs Nifty 50 TRI,0
+CS-0011,ET Money,SEC_SMALLCAP250,2026-01-15,-1,12,2027-01,pending,,,
+CS-0011,ET Money,SEC_SMALLCAP250,2026-01-15,-1,36,2029-01,pending,,,
+CS-0012,WeekendInvesting,NIFTY50,2026-07-01,1,6,2027-01,not graded: dated to the year only,,,
+CS-0012,WeekendInvesting,NIFTY50,2026-07-01,1,12,2027-07,not graded: dated to the year only,,,
+CS-0012,WeekendInvesting,NIFTY50,2026-07-01,1,36,2029-07,not graded: dated to the year only,,,
+CS-0013,Yadnya,GLB_SP500,2026-07-01,0,6,2027-01,not graded: dated to the year only,,,
+CS-0013,Yadnya,GLB_SP500,2026-07-01,0,12,2027-07,not graded: dated to the year only,,,
+CS-0013,Yadnya,GLB_SP500,2026-07-01,0,36,2029-07,not graded: dated to the year only,,,
+CS-0014,Yadnya,NIFTY50,2026-07-01,0,6,2027-01,not graded: dated to the year only,,,
+CS-0014,Yadnya,NIFTY50,2026-07-01,0,12,2027-07,not graded: dated to the year only,,,
+CS-0014,Yadnya,NIFTY50,2026-07-01,0,36,2029-07,not graded: dated to the year only,,,
+CS-0015,Yadnya,SEC_METAL,2026-07-01,-1,6,2027-01,not graded: dated to the year only,,,
+CS-0015,Yadnya,SEC_METAL,2026-07-01,-1,12,2027-07,not graded: dated to the year only,,,
+CS-0015,Yadnya,SEC_METAL,2026-07-01,-1,36,2029-07,not graded: dated to the year only,,,
+CS-0016,Investing With Upsurge,SEC_IT,2026-07-15,-1,6,2027-01,pending,,,
+CS-0016,Investing With Upsurge,SEC_IT,2026-07-15,-1,12,2027-07,pending,,,
+CS-0016,Investing With Upsurge,SEC_IT,2026-07-15,-1,36,2029-07,pending,,,
+CS-0017,WeekendInvesting,CMD_COPPER,2026-11-15,-1,6,2027-05,pending,,,
+CS-0017,WeekendInvesting,CMD_COPPER,2026-11-15,-1,12,2027-11,pending,,,
+CS-0017,WeekendInvesting,CMD_COPPER,2026-11-15,-1,36,2029-11,pending,,,
+CS-0018,WeekendInvesting,GLB_SP500,2026-11-15,-1,6,2027-05,pending,,,
+CS-0018,WeekendInvesting,GLB_SP500,2026-11-15,-1,12,2027-11,pending,,,
+CS-0018,WeekendInvesting,GLB_SP500,2026-11-15,-1,36,2029-11,pending,,,
+CS-0019,Investing With Upsurge,SEC_IT,2026-11-27,2,6,2027-05,pending,,,
+CS-0019,Investing With Upsurge,SEC_IT,2026-11-27,2,12,2027-11,pending,,,
+CS-0019,Investing With Upsurge,SEC_IT,2026-11-27,2,36,2029-11,pending,,,
+CS-0020,Bravos Research,GLB_SP500,2026-12-01,-1,6,2027-06,pending,,,
+CS-0020,Bravos Research,GLB_SP500,2026-12-01,-1,12,2027-12,pending,,,
+CS-0020,Bravos Research,GLB_SP500,2026-12-01,-1,36,2029-12,pending,,,
+CS-0021,Bravos Research,US_TREASURY,2026-12-01,1,6,2027-06,pending,,,
+CS-0021,Bravos Research,US_TREASURY,2026-12-01,1,12,2027-12,pending,,,
+CS-0021,Bravos Research,US_TREASURY,2026-12-01,1,36,2029-12,pending,,,

@@ -293,6 +293,18 @@ try:
         o=_od['odds'].get(it['id'])
         if o and o.get('n',0)>=6: it['odds']=dict(o,near=_od.get('near_points'))
 except Exception as e: print('WARN research/bands/odds.json:',e)
+# ---- shared risk (board upgrade D9, research/independent-bets): which readings move together, and what a USD/INR,
+# repo or Brent shock would do to this one. Display only.
+try:
+    _ib=json.load(open(os.path.join(ROOT,'research','independent-bets','results.json')))
+    _nm={it['id']:it['name'] for it in items}
+    for it in items:
+        grp=next((g for g in _ib.get('groups',[]) if it['id'] in g),None)
+        sh=[x for x in _ib.get('per_reading',{}).get(it['id'],[]) if abs(x['score']-x['from'])>=1]
+        if (grp and len(grp)>1) or sh:
+            it['risk']=dict(n_eff=_ib.get('n_eff'),n=len(_ib.get('readings',[])),
+                            group=[_nm.get(g,g) for g in (grp or []) if g!=it['id']],shocks=sh)
+except Exception as e: print('WARN research/independent-bets/results.json:',e)
 
 # ---- live track record: months scored at the time (not reconstructed), and the price change since
 LIVEKEY={'GOLD':'gold_usd','NIFTY50':'nifty','BTC':'btc_usd','CMD_SILVER':'silver_usd','CMD_BRENT':'brent_usd','CMD_COPPER':'copper_usd_t'}
