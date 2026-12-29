@@ -350,7 +350,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
    ASSET-CLASS TABS: seven self-contained tabs, each with its own tools
    ===================================================================== */
 const TABS={
-  snapshot:{t:'Snapshot',sub:'Indian equities at a glance: the Nifty 50, market mood, the cheapest and richest indices, and what moved.',scope:()=>true,
+  snapshot:{t:'Snapshot',sub:'Indian equities at a glance: the Nifty 50, market mood, the cheapest and richest indices, what moved, and how the Indian economy is doing.',scope:()=>true,
     notes:['market-legends-council-2026-11-23','market-legends','sector-investing-playbook','sector-rotation-research-evidence','board-backlog']},
   india:{t:'Indian equities',sub:'Three cuts: by market cap (Nifty 50, large, mid and small caps), by sector, and by individual stock (Nifty 50 and your watchlist).',scope:i=>i.id==='NIFTY50'||['sectors','factors','stocks'].includes(i.model),
     notes:['market-legends-council-2026-11-23','watchlist-analysis-2026-11','sector-investing-playbook','india-sector-facts-2016-2026','sector-froth-signals','valuing-cyclical-sectors','sector-rotation-7-indian-bull-runs','flat-markets-are-not-dead-markets','identifying-winning-sectors']},
@@ -420,6 +420,32 @@ function acTable(ac){
       <td style="text-align:right" title="${w?'Deepest fall from a high since '+esc(w.window_from||'')+', reached '+esc(w.worst_date||''):'No daily price history (bonds and cash are priced off yields)'}">${w?pct(w.worst):'—'}</td>
       <td>${esc(a.tilt||'')}</td><td style="color:var(--ink-2)">${esc(a.access||'')}</td></tr>`}).join('')}</tbody></table></div>
     <p class="tag" style="margin-top:6px;white-space:normal">Yield: the income the asset-class model credits (earnings yield for equities, rent for housing, none for metals). Full model: the dedicated model's score with timing and macro. Worst fall: the deepest drop from a high in the dedicated model's daily prices over the last ten years.</p>`}
+/* ---------- Snapshot: Indian economy (10 macro + 10 micro indicators). 100 = strong economy; NOT the board's
+   valuation bands, so it uses its own green scale. Data: knowledge/india-economy-quarterly.csv via scripts/india_economy.py. */
+const ecoWord=s=>s>=70?'strong':s>=55?'firm':s>=40?'mixed':s>=25?'soft':'weak';
+const ecoCol=s=>`color-mix(in srgb,var(--s3) ${Math.round(20+s*.8)}%,var(--line))`;
+function ecoTrend(E){const T=E.trend,W=520,H=160,pad=26,bw=(W-pad*2)/T.length;
+  const y=v=>H-22-(v/100)*(H-40);
+  const bars=T.map((t,j)=>{const x=pad+j*bw,last=j===T.length-1;
+    return `<g><rect x="${(x+bw*.18).toFixed(1)}" y="${y(t.overall).toFixed(1)}" width="${(bw*.64).toFixed(1)}" height="${(H-22-y(t.overall)).toFixed(1)}" rx="3" fill="${ecoCol(t.overall)}"${last?' fill-opacity=".55" stroke="var(--s3)" stroke-dasharray="3 2"':''}><title>${esc(t.label)}: ${t.overall.toFixed(0)} overall · macro ${t.macro.toFixed(0)} · micro ${t.micro.toFixed(0)}</title></rect>
+      <text x="${(x+bw/2).toFixed(1)}" y="${(y(t.overall)-4).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${t.overall.toFixed(0)}</text>
+      <text x="${(x+bw/2).toFixed(1)}" y="${H-6}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${esc(t.label.split(' (')[0])}${last?' *':''}</text></g>`}).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Economy health score by quarter">${bars}</svg>`}
+function ecoTable(E,view){const L=E.labels.map(l=>l.split(' (')[0]);
+  return `<div class="tscroll"><table class="st"><thead><tr><th>Indicator</th>${L.map(l=>`<th class="num">${esc(l)}</th>`).join('')}</tr></thead><tbody>${E.indicators.filter(i=>i.view===view).map(i=>`<tr><td><b>${esc(i.name)}</b> <span class="tag">${esc(i.unit)}</span><div class="tag" style="white-space:normal">${esc(i.why)} Scale: ${esc(i.scale)}.</div></td>${i.series.map(c=>c?`<td class="num" title="${esc(c.source+(c.note?' · '+c.note:''))}"><a href="${esc(c.url.startsWith('http')?c.url:'https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/'+c.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${c.value}</a><div class="tag" style="color:var(--ink);font-weight:600">${c.score.toFixed(0)}</div></td>`:'<td class="num tag">—</td>').join('')}</tr>`).join('')}</tbody></table></div>`}
+function econSection(){const E=DATA.economy;if(!E||!E.trend||!E.trend.length)return '';
+  const n=E.now,mv=v=>v==null?'':` <span class="tag">${v>0?'+':''}${v.toFixed(0)} like for like</span>`;
+  const kpi=(l,v,sub)=>`<div class="kpi" style="border-top-color:var(--s3)"><div class="kl">${l}</div><div class="kv2">${v.toFixed(0)}</div><div class="ks">${sub}</div></div>`;
+  return `<h2 class="sech">Indian economy</h2>
+  <div class="kpis k3">
+    ${kpi('Economy health',n.overall,`${ecoWord(n.overall)}${mv(n.move)}`)}
+    ${kpi('Macro (10 indicators)',n.macro,`${ecoWord(n.macro)}${mv(n.move_macro)} <span class="tag">${n.macro_n} read so far</span>`)}
+    ${kpi('Micro (10 indicators)',n.micro,`${ecoWord(n.micro)}${mv(n.move_micro)} <span class="tag">${n.micro_n} read so far</span>`)}
+  </div>
+  <section class="card"><h2>Health score by quarter</h2><p class="hint">0 weak · 100 strong. Not a valuation score and not a buy or sell signal. * ${esc(n.label)} is in progress (mostly October data); "like for like" compares only indicators read in both quarters.</p>${ecoTrend(E)}</section>
+  <details class="more"><summary>Macro: 10 indicators of the economy as a whole</summary>${ecoTable(E,'macro')}</details>
+  <details class="more"><summary>Micro: 10 indicators of activity on the ground</summary>${ecoTable(E,'micro')}
+    <p class="tag" style="white-space:normal">Each cell: the reading, and its 0–100 score below it. Hover for the source; click to open it. Mostly from the Finance Ministry's Monthly Economic Review. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/india-economy/README.md" target="_blank" rel="noopener">How it is scored</a></p></details>`}
 /* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
 const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
 function hlRow(i){const p=i.prev3,d=p&&p.score!=null?i.score-p.score:null;
@@ -443,6 +469,7 @@ function ovSnapshot(){OV_DRAW=[];
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
   </div>
   ${changesCard(i=>TABS.india.scope(i)&&i.model!=='stocks')}
+  ${econSection()}
   <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
   <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
 }

@@ -353,7 +353,14 @@ def mood():
     return {'now':cur,'history':[[x['month'],x['score']] for x in out]}
 mood_=mood()
 
-out={'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
+# ---- Indian economy: 10 macro + 10 micro indicators, 0-100 health score by quarter (knowledge/india-economy-quarterly.csv).
+# 100 = strong economy; not the board's valuation scale. Display only.
+economy=None
+try:
+    sys.path.insert(0,os.path.join(ROOT,'scripts')); import india_economy; economy=india_economy.build(ROOT)
+except Exception as e: print('WARN india economy:',e)
+
+out={'economy':economy,'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
 os.makedirs(os.path.join(ROOT,'data'),exist_ok=True)
 json.dump(out,open(os.path.join(ROOT,'data','signals.json'),'w'),separators=(',',':'),allow_nan=False)
 print('signals.json:',len(items),'items;',{k:v['asof'] for k,v in meta.items()})
