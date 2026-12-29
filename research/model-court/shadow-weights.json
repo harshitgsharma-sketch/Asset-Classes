@@ -1,0 +1,1039 @@
+{
+ "about": "Shadow weight multipliers from the model court (board upgrade C6). NOT used by the live engines.",
+ "rules": {
+  "strict": {
+   "earns": 1.0,
+   "suggestive": 0.5,
+   "no evidence": 0.0,
+   "wrong way": 0.0,
+   "untested": 1.0
+  },
+  "lenient": {
+   "earns": 1.0,
+   "suggestive": 0.5,
+   "no evidence": 0.5,
+   "wrong way": 0.0,
+   "untested": 1.0
+  }
+ },
+ "models": {
+  "gold": {
+   "i01": {
+    "name": "US 10-yr real yield (TIPS)",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   },
+   "i02": {
+    "name": "Expected Fed change next ~6m",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i03": {
+    "name": "Central-bank buying, last qtr",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i04": {
+    "name": "Dollar index (DXY)",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   },
+   "i05": {
+    "name": "Gold / US CPI index",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i06": {
+    "name": "Gold ETF flow, last month",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i07": {
+    "name": "Gold / 200-day MA",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i08": {
+    "name": "10-yr term premium (ACM)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i09": {
+    "name": "CFTC managed-money net long",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i10": {
+    "name": "Gold per $1T US M2",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i11": {
+    "name": "Gold / industry AISC",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i12": {
+    "name": "Dow / Gold",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i13": {
+    "name": "USD/INR 12-mo change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i14": {
+    "name": "Yield curve 10y-2y",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i15": {
+    "name": "China physical premium",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i16": {
+    "name": "Gold share of CB reserves",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i17": {
+    "name": "Monthly RSI(14)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i18": {
+    "name": "Geopolitical Risk Index",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i19": {
+    "name": "Gold / 200-week MA",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i20": {
+    "name": "US CPI YoY",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i21": {
+    "name": "Gold share of global fin. assets",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i22": {
+    "name": "Gold volatility (GVZ)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i23": {
+    "name": "GDX/GLD 3-mo change",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i24": {
+    "name": "Distance from ATH",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i25": {
+    "name": "Z-score vs 3-yr trend",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i26": {
+    "name": "Hulbert Gold Newsletter Sentiment",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i27": {
+    "name": "Gold / silver",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i28": {
+    "name": "Gold miners Bullish % Index",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i29": {
+    "name": "JM Bullion Fear & Greed",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i30": {
+    "name": "Gold / Brent",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   }
+  },
+  "nifty": {
+   "i01": {
+    "name": "BEER (10y G-sec / earnings yield)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i03": {
+    "name": "Expected RBI repo change ~6m",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i04": {
+    "name": "Nifty / 200-day MA",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i05": {
+    "name": "10y G-sec 6-m change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i06": {
+    "name": "12-m forward PE",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i07": {
+    "name": "EPS revisions 3-m (FY+1)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i08": {
+    "name": "India VIX",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i09": {
+    "name": "% Nifty 500 above 200-DMA",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i10": {
+    "name": "FII net flow, 3 m",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i11": {
+    "name": "Nifty / 200-week MA",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i12": {
+    "name": "Dollar index (DXY)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i13": {
+    "name": "Brent crude",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i14": {
+    "name": "India-US 10y spread",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i15": {
+    "name": "FII ownership (Nifty 500)",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   },
+   "i16": {
+    "name": "Midcap 150 PE / Nifty PE",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i17": {
+    "name": "India fwd-PE premium to MSCI EM",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i18": {
+    "name": "US high-yield OAS",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i19": {
+    "name": "Monthly RSI(14)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i20": {
+    "name": "India CPI YoY",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i21": {
+    "name": "Market cap / GDP",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i22": {
+    "name": "Shiller CAPE",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i24": {
+    "name": "Equity MF net inflow, 3-m avg",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i25": {
+    "name": "System liquidity (LAF % NDTL)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i26": {
+    "name": "Nifty EPS growth, TTM YoY",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i27": {
+    "name": "Real GDP growth YoY",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i28": {
+    "name": "Manufacturing PMI",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i29": {
+    "name": "Nifty 3-yr CAGR",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i30": {
+    "name": "Distance from ATH",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "i31": {
+    "name": "Rupee REER (40-ccy)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i32": {
+    "name": "Primary issuance, 3 m",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i33": {
+    "name": "MTF book YoY",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i35": {
+    "name": "Corporate profit / GDP",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i36": {
+    "name": "Bank credit growth YoY",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i37": {
+    "name": "Promoter holding chg, 4 qtrs",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i38": {
+    "name": "Bank Nifty / Nifty 3-m rel.",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i39": {
+    "name": "Nifty put-call ratio (OI)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i40": {
+    "name": "Nifty / Gold (Rs/10 g parity)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i02": {
+    "name": "Nifty trailing PE (NSE 2005-2026, TRI)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i23": {
+    "name": "Nifty price-to-book (NSE 2005-2026, TRI)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "i34": {
+    "name": "Nifty dividend yield (NSE 2005-2026, TRI)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   }
+  },
+  "btc": {
+   "i01": {
+    "name": "MVRV (price / realized price)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i02": {
+    "name": "Price / 200-week MA",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i03": {
+    "name": "Distance from ATH",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i04": {
+    "name": "Halving-cycle phase heat",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i05": {
+    "name": "Puell multiple",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i06": {
+    "name": "Price / 200-day MA (Mayer)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i07": {
+    "name": "Perp funding, 30-d annualised",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i08": {
+    "name": "US spot ETF net flow, month",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i09": {
+    "name": "Crypto Fear & Greed",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i10": {
+    "name": "Monthly RSI(14)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i11": {
+    "name": "Stablecoin supply, 3-m change",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "i12": {
+    "name": "Dollar index (DXY)",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   },
+   "i13": {
+    "name": "US 10-yr real yield (TIPS)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i14": {
+    "name": "Expected Fed change next ~6m",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "i15": {
+    "name": "US M2 YoY (liquidity proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   }
+  },
+  "commodities": {
+   "SV1": {
+    "name": "Silver: Gold / silver ratio (high = silver cheap)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "SV2": {
+    "name": "Silver: Silver / US CPI x100 (real price)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "SV3": {
+    "name": "Silver: INR price vs its 36-m average (%)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "SV4": {
+    "name": "Silver: Gold model Valuation bucket (import; monetary-metal level)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ST1": {
+    "name": "Silver: US 10-yr real yield (TIPS) [= gold i01]",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   },
+   "ST2": {
+    "name": "Silver: Expected Fed change next ~6m [= gold i02]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ST3": {
+    "name": "Silver: Dollar index (DXY) [= gold i04]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ST4": {
+    "name": "Silver: USD/INR 12-m change [= gold i13]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ST5": {
+    "name": "Silver: Silver / 200-day MA (10-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ST6": {
+    "name": "Silver: Monthly RSI(14) of silver",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ST7": {
+    "name": "Silver: COMEX silver non-commercial net long (% OI)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ST8": {
+    "name": "Silver: Global silver ETP flow, last month",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ST9": {
+    "name": "Silver: Distance from all-time high",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ST10": {
+    "name": "Silver: J.P. Morgan Global Manufacturing PMI (industrial demand)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "SF1": {
+    "name": "Silver: Silver / 200-week MA (46-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "SF2": {
+    "name": "Silver: Silver market balance, current year (Silver Institute; - = deficit)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "SF3": {
+    "name": "Silver: Silver USD 12-m change",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OV1": {
+    "name": "Brent: Brent / US CPI x100 (real price)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "OV2": {
+    "name": "Brent: Gold / Brent (high = oil cheap vs gold) [= gold i30]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "OT1": {
+    "name": "Brent: Brent / 200-day MA (10-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OT2": {
+    "name": "Brent: Monthly RSI(14) of Brent",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OT3": {
+    "name": "Brent: Brent 1st minus 12th month spread (+ = backwardation)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OT4": {
+    "name": "Brent: EIA STEO global stock change, next 2 qtrs (+ = build)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OT5": {
+    "name": "Brent: Dollar index (DXY) [= gold i04]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "OT6": {
+    "name": "Brent: USD/INR 12-m change [= gold i13]",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "OT7": {
+    "name": "Brent: J.P. Morgan Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OF1": {
+    "name": "Brent: Brent / 200-week MA (46-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "OF2": {
+    "name": "Brent: Brent USD 12-m change",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CV1": {
+    "name": "Copper: Copper / US CPI (real price, $/t per CPI point)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CV2": {
+    "name": "Copper: Copper ($/lb) / gold ($/oz) x1000 (low = copper cheap vs gold)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT1": {
+    "name": "Copper: COMEX copper non-commercial net long (% OI)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT2": {
+    "name": "Copper: ICSG refined balance, next year (+ = surplus)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT3": {
+    "name": "Copper: Distance from all-time high",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT4": {
+    "name": "Copper: Dollar index (DXY) [= gold i04]",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT5": {
+    "name": "Copper: USD/INR 12-m change [= gold i13]",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT6": {
+    "name": "Copper: J.P. Morgan Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CT7": {
+    "name": "Copper: Copper / 200-day MA (10-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CF1": {
+    "name": "Copper: ICSG refined balance, current year (+ = surplus)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "CF2": {
+    "name": "Copper: Copper / 200-week MA (46-month proxy)",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ALV1": {
+    "name": "Aluminium: Price percentile in its own 10-year record (nominal)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ALV2": {
+    "name": "Aluminium: Price vs its 10-year average (nominal, %)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ALT1": {
+    "name": "Aluminium: Price / 200-day MA (10-month proxy)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ALT2": {
+    "name": "Aluminium: Monthly RSI(14)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ALT3": {
+    "name": "Aluminium: Dollar index (DXY)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ALT4": {
+    "name": "Aluminium: USD/INR 12-m change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ALT5": {
+    "name": "Aluminium: Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ALF1": {
+    "name": "Aluminium: Price / 200-week MA (46-month proxy)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ALF2": {
+    "name": "Aluminium: 12-m price change (%)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ZNV1": {
+    "name": "Zinc: Price percentile in its own 10-year record (nominal)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ZNV2": {
+    "name": "Zinc: Price vs its 10-year average (nominal, %)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ZNT1": {
+    "name": "Zinc: Price / 200-day MA (10-month proxy)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ZNT2": {
+    "name": "Zinc: Monthly RSI(14)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ZNT3": {
+    "name": "Zinc: Dollar index (DXY)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ZNT4": {
+    "name": "Zinc: USD/INR 12-m change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "ZNT5": {
+    "name": "Zinc: Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "ZNF1": {
+    "name": "Zinc: Price / 200-week MA (46-month proxy)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "ZNF2": {
+    "name": "Zinc: 12-m price change (%)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FEV1": {
+    "name": "Ironore: Price percentile in its own 10-year record (nominal)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FEV2": {
+    "name": "Ironore: Price vs its 10-year average (nominal, %)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FET1": {
+    "name": "Ironore: Price / 200-day MA (10-month proxy)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FET2": {
+    "name": "Ironore: Monthly RSI(14)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FET3": {
+    "name": "Ironore: Dollar index (DXY)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FET4": {
+    "name": "Ironore: USD/INR 12-m change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FET5": {
+    "name": "Ironore: Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "FEF1": {
+    "name": "Ironore: Price / 200-week MA (46-month proxy)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "FEF2": {
+    "name": "Ironore: 12-m price change (%)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "NGV1": {
+    "name": "Natgas: Price percentile in its own 10-year record (nominal)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "NGV2": {
+    "name": "Natgas: Price vs its 10-year average (nominal, %)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "NGT1": {
+    "name": "Natgas: Price / 200-day MA (10-month proxy)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "NGT2": {
+    "name": "Natgas: Monthly RSI(14)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "NGT3": {
+    "name": "Natgas: Dollar index (DXY)",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "NGT4": {
+    "name": "Natgas: USD/INR 12-m change",
+    "verdict": "no evidence",
+    "strict": 0.0,
+    "lenient": 0.5
+   },
+   "NGT5": {
+    "name": "Natgas: Global Manufacturing PMI",
+    "verdict": "untested",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "NGF1": {
+    "name": "Natgas: Price / 200-week MA (46-month proxy)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "NGF2": {
+    "name": "Natgas: 12-m price change (%)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   }
+  },
+  "altcoins": {
+   "V1": {
+    "name": "Price percentile in its own history (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "V2": {
+    "name": "Price vs its 4-year average (%) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "V3": {
+    "name": "Price in BTC: percentile in its own history (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "T1": {
+    "name": "Price / 10-month average (~200-DMA) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "T2": {
+    "name": "Monthly RSI(14) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
+   },
+   "T3": {
+    "name": "12-month change (%) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "T4": {
+    "name": "Distance from all-time high (%) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "earns",
+    "strict": 1.0,
+    "lenient": 1.0
+   },
+   "F1": {
+    "name": "Bitcoin model Filter bucket (macro, liquidity) (ETH, XRP, BNB, SOL pooled)",
+    "verdict": "wrong way",
+    "strict": 0.0,
+    "lenient": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "about": "Shadow band evidence (board upgrade C7). History, not a forecast; the live bands are unchanged.",
+ "proposal": {
+  "board": {
+   "cheap_edge_at_or_below": 35,
+   "rich_edge_above": 65
+  },
+  "board, strict court weights": {
+   "cheap_edge_at_or_below": 35,
+   "rich_edge_above": 65
+  },
+  "nse": {
+   "cheap_edge_at_or_below": 35,
+   "rich_edge_above": null
+  }
+ },
+ "near_points": 7.5,
+ "odds": {
+  "GOLD": {
+   "score": 51.1,
+   "zone": "no edge",
+   "n": 39,
+   "base_up_pct": 76,
+   "base_median_pct": 16,
+   "from": "2018-01",
+   "to": "2025-12",
+   "up_pct": 85,
+   "median_pct": 26,
+   "episodes": 10
+  },
+  "NIFTY50": {
+   "score": 52.8,
+   "zone": "no edge",
+   "n": 50,
+   "base_up_pct": 74,
+   "base_median_pct": 9,
+   "from": "2018-01",
+   "to": "2025-12",
+   "up_pct": 68,
+   "median_pct": 9,
+   "episodes": 10
+  },
+  "BTC": {
+   "score": 27.0,
+   "zone": "cheap end: edge",
+   "n": 22,
+   "base_up_pct": 64,
+   "base_median_pct": 38,
+   "from": "2018-01",
+   "to": "2025-12",
+   "up_pct": 95,
+   "median_pct": 65,
+   "episodes": 6
+  },
+  "CMD_SILVER": {
+   "score": 36.9,
+   "zone": "no edge",
+   "n": 36,
+   "base_up_pct": 86,
+   "base_median_pct": 22,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 86,
+   "median_pct": 20,
+   "episodes": 6
+  },
+  "CMD_BRENT": {
+   "score": 57.5,
+   "zone": "no edge",
+   "n": 10,
+   "base_up_pct": 37,
+   "base_median_pct": -5,
+   "from": "2022-11",
+   "to": "2025-12",
+   "up_pct": 0,
+   "median_pct": -14,
+   "episodes": 3
+  },
+  "CMD_COPPER": {
+   "score": 55.1,
+   "zone": "no edge",
+   "n": 0,
+   "base_up_pct": null,
+   "base_median_pct": null,
+   "from": null,
+   "to": null
+  },
+  "CMD_ALUMINIUM": {
+   "score": 41.2,
+   "zone": "no edge",
+   "n": 18,
+   "base_up_pct": 60,
+   "base_median_pct": 9,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 61,
+   "median_pct": 9,
+   "episodes": 4
+  },
+  "CMD_ZINC": {
+   "score": 62.1,
+   "zone": "no edge",
+   "n": 9,
+   "base_up_pct": 55,
+   "base_median_pct": 3,
+   "from": "2021-11",
+   "to": "2025-11",
+   "up_pct": 56,
+   "median_pct": 1,
+   "episodes": 5
+  },
+  "CMD_IRONORE": {
+   "score": 22.2,
+   "zone": "cheap end: edge",
+   "n": 6,
+   "base_up_pct": 36,
+   "base_median_pct": -5,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 83,
+   "median_pct": 16,
+   "episodes": 4
+  },
+  "CMD_NATGAS": {
+   "score": 34.6,
+   "zone": "cheap end: edge",
+   "n": 10,
+   "base_up_pct": 36,
+   "base_median_pct": -12,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 50,
+   "median_pct": 9,
+   "episodes": 6
+  },
+  "CRY_ETH": {
+   "score": 31.0,
+   "zone": "cheap end: edge",
+   "n": 4,
+   "base_up_pct": 54,
+   "base_median_pct": 7,
+   "from": "2021-11",
+   "to": "2025-12"
+  },
+  "CRY_XRP": {
+   "score": 29.9,
+   "zone": "cheap end: edge",
+   "n": 17,
+   "base_up_pct": 52,
+   "base_median_pct": 5,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 94,
+   "median_pct": 82,
+   "episodes": 4
+  },
+  "CRY_BNB": {
+   "score": 41.4,
+   "zone": "no edge",
+   "n": 8,
+   "base_up_pct": 56,
+   "base_median_pct": 8,
+   "from": "2021-11",
+   "to": "2025-12",
+   "up_pct": 100,
+   "median_pct": 132,
+   "episodes": 3
+  },
+  "CRY_SOL": {
+   "score": 29.7,
+   "zone": "cheap end: edge",
+   "n": 16,
+   "base_up_pct": 48,
+   "base_median_pct": -2,
+   "from": "2022-03",
+   "to": "2025-12",
+   "up_pct": 69,
+   "median_pct": 423,
+   "episodes": 1
+  }
+ },
+ "tests": {
+  "board": [
+   {
+    "side": "low",
+    "cut": 10,
+    "n": 13,
+    "excess_ann": 25.4,
+    "p": 0.2653673163418291,
+    "p_holm": 0.28385807096451776
+   },
+   {
+    "side": "low",
+    "cut": 15,
+    "n": 19,
+    "excess_ann": 31.6,
+    "p": 0.14192903548225888,
+    "p_holm": 0.28385807096451776
+   },
+   {
+    "side": "low",
+    "cut": 20,
+    "n": 27,
+    "excess_ann": 38.7,
+    "p": 0.04397801099450275,
+    "p_holm": 0.13193403298350825
+   },
+   {
+    "side": "low",
+    "cut": 25,
+    "n": 57,
+    "excess_ann": 37.5,
+    "p": 0.0024987506246876563,
+    "p_holm": 0.012493753123438282
+   },
+   {
+    "side": "low",
+    "cut": 30,
+    "n": 91,
+    "excess_ann": 42.8,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "low",
+    "cut": 35,
+    "n": 137,
+    "excess_ann": 38.5,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "high",
+    "cut": 65,
+    "n": 130,
+    "excess_ann": 45.6,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "high",
+    "cut": 70,
+    "n": 95,
+    "excess_ann": 50.2,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "high",
+    "cut": 75,
+    "n": 66,
+    "excess_ann": 51.4,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "high",
+    "cut": 80,
+    "n": 42,
+    "excess_ann": 60.8,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005497251374312844
+   },
+   {
+    "side": "high",
+    "cut": 85,
+    "n": 22,
+    "excess_ann": 62.5,
+    "p": 0.014992503748125937,
+    "p_holm": 0.05997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 90,
+    "n": 8,
+    "excess_ann": 18.2,
+    "p": null,
+    "p_holm": null
+   }
+  ],
+  "board, strict court weights": [
+   {
+    "side": "low",
+    "cut": 10,
+    "n": 14,
+    "excess_ann": 47.8,
+    "p": 0.10994502748625687,
+    "p_holm": 0.10994502748625687
+   },
+   {
+    "side": "low",
+    "cut": 15,
+    "n": 19,
+    "excess_ann": 64.5,
+    "p": 0.028985507246376812,
+    "p_holm": 0.057971014492753624
+   },
+   {
+    "side": "low",
+    "cut": 20,
+    "n": 34,
+    "excess_ann": 58.3,
+    "p": 0.010994502748625687,
+    "p_holm": 0.03298350824587706
+   },
+   {
+    "side": "low",
+    "cut": 25,
+    "n": 52,
+    "excess_ann": 65.2,
+    "p": 0.0009995002498750624,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 30,
+    "n": 80,
+    "excess_ann": 54.7,
+    "p": 0.0009995002498750624,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 35,
+    "n": 111,
+    "excess_ann": 55.0,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 65,
+    "n": 219,
+    "excess_ann": 28.8,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 70,
+    "n": 192,
+    "excess_ann": 28.8,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 75,
+    "n": 150,
+    "excess_ann": 31.6,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 80,
+    "n": 110,
+    "excess_ann": 32.3,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 85,
+    "n": 85,
+    "excess_ann": 29.5,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "high",
+    "cut": 90,
+    "n": 62,
+    "excess_ann": 25.1,
+    "p": 0.001999000499750125,
+    "p_holm": 0.0079960019990005
+   }
+  ],
+  "nse": [
+   {
+    "side": "low",
+    "cut": 10,
+    "n": 75,
+    "excess_ann": 24.2,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 15,
+    "n": 135,
+    "excess_ann": 18.3,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 20,
+    "n": 188,
+    "excess_ann": 13.9,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 25,
+    "n": 248,
+    "excess_ann": 12.1,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 30,
+    "n": 308,
+    "excess_ann": 10.4,
+    "p": 0.0004997501249375312,
+    "p_holm": 0.005997001499250375
+   },
+   {
+    "side": "low",
+    "cut": 35,
+    "n": 349,
+    "excess_ann": 9.4,
+    "p": 0.0014992503748125937,
+    "p_holm": 0.010494752623688156
+   },
+   {
+    "side": "high",
+    "cut": 65,
+    "n": 884,
+    "excess_ann": 3.4,
+    "p": 0.00849575212393803,
+    "p_holm": 0.050974512743628186
+   },
+   {
+    "side": "high",
+    "cut": 70,
+    "n": 805,
+    "excess_ann": 3.3,
+    "p": 0.010994502748625687,
+    "p_holm": 0.054972513743128434
+   },
+   {
+    "side": "high",
+    "cut": 75,
+    "n": 721,
+    "excess_ann": 3.5,
+    "p": 0.014992503748125937,
+    "p_holm": 0.054972513743128434
+   },
+   {
+    "side": "high",
+    "cut": 80,
+    "n": 627,
+    "excess_ann": 3.7,
+    "p": 0.017991004497751123,
+    "p_holm": 0.054972513743128434
+   },
+   {
+    "side": "high",
+    "cut": 85,
+    "n": 513,
+    "excess_ann": 4.8,
+    "p": 0.012993503248375811,
+    "p_holm": 0.054972513743128434
+   },
+   {
+    "side": "high",
+    "cut": 90,
+    "n": 396,
+    "excess_ann": 5.4,
+    "p": 0.03398300849575212,
+    "p_holm": 0.054972513743128434
+   }
+  ]
+ },
+ "bands": {
+  "board": [
+   {
+    "band": "Strong buy",
+    "n": 27,
+    "up_pct": 78,
+    "excess_ann": 38.7
+   },
+   {
+    "band": "Buy",
+    "n": 110,
+    "up_pct": 86,
+    "excess_ann": 38.5
+   },
+   {
+    "band": "Accumulate",
+    "n": 281,
+    "up_pct": 65,
+    "excess_ann": 7.6
+   },
+   {
+    "band": "Hold",
+    "n": 223,
+    "up_pct": 56,
+    "excess_ann": -7.1
+   },
+   {
+    "band": "Trim",
+    "n": 88,
+    "up_pct": 30,
+    "excess_ann": -28.0
+   },
+   {
+    "band": "Exit",
+    "n": 42,
+    "up_pct": 19,
+    "excess_ann": -37.8
+   }
+  ],
+  "board, strict court weights": [
+   {
+    "band": "Strong buy",
+    "n": 34,
+    "up_pct": 79,
+    "excess_ann": 58.3
+   },
+   {
+    "band": "Buy",
+    "n": 77,
+    "up_pct": 82,
+    "excess_ann": 53.6
+   },
+   {
+    "band": "Accumulate",
+    "n": 161,
+    "up_pct": 69,
+    "excess_ann": 10.4
+   },
+   {
+    "band": "Hold",
+    "n": 125,
+    "up_pct": 49,
+    "excess_ann": -7.1
+   },
+   {
+    "band": "Trim",
+    "n": 109,
+    "up_pct": 42,
+    "excess_ann": -20.2
+   },
+   {
+    "band": "Exit",
+    "n": 110,
+    "up_pct": 48,
+    "excess_ann": -24.4
+   }
+  ],
+  "nse": [
+   {
+    "band": "Strong buy",
+    "n": 188,
+    "up_pct": 84,
+    "excess_ann": 13.9
+   },
+   {
+    "band": "Buy",
+    "n": 161,
+    "up_pct": 74,
+    "excess_ann": 4.4
+   },
+   {
+    "band": "Accumulate",
+    "n": 194,
+    "up_pct": 77,
+    "excess_ann": 0.6
+   },
+   {
+    "band": "Hold",
+    "n": 220,
+    "up_pct": 72,
+    "excess_ann": -1.5
+   },
+   {
+    "band": "Trim",
+    "n": 257,
+    "up_pct": 72,
+    "excess_ann": -2.4
+   },
+   {
+    "band": "Exit",
+    "n": 627,
+    "up_pct": 67,
+    "excess_ann": -3.6
+   }
+  ]
+ }
+}
