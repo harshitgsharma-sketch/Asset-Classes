@@ -292,7 +292,7 @@ def run(keys=None, verbose=True):
                          "relative": None if s["rel"] is None else round(s["rel"], 1),
                          "signal": s["signal"], "quadrant": s["quadrant"],
                          "coverage": round(s["coverage"], 2), "core_of_17": s["core"], "flags": "; ".join(s["flags"]),
-                         "pe": r.get("pe"), "source": r.get("source")})
+                         "pe": r.get("pe"), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or key in keys) and month == df.month.max():
                 print(f"\n=== {ci['name']} ({key}) {month}: ABS {s['osc']:.1f} {s['signal']} | REL {s['rel'] if s['rel'] is None else round(s['rel'],1)} "
                       f"| {s['quadrant']} | coverage {s['coverage']:.0%} of v1 set, design core {s['core']}")

@@ -161,7 +161,8 @@ def run(keys=None, verbose=True):
                          "tax_scenario": cfg["tax"]["scenario"],
                          "indicators_live": res["live"], "coverage": round(res["coverage"], 2),
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','pp') else ' '+d['unit']}->{d['score']:.0f}" for d in res["drivers"]),
-                         "source": row.get("source", "")})
+                         "source": row.get("source", ""),
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in res["drivers"]}, separators=(",", ":"))})
             if verbose and row["month"] == last and (not keys or s["key"] in keys):
                 print(f"\n=== {s['name']} ({s['key']}) {row['month']}: CARRY OSCILLATOR {res['score']:.1f} -> {band(res['score'])} | "
                       f"{action(s['key'], res['score'])} | live {res['live']}, weight coverage {res['coverage']:.0%}")

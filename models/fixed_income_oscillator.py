@@ -149,7 +149,8 @@ def run(keys=None, verbose=True):
                    "veto": s["veto"] or "", "coverage": round(s["coverage"], 2), "indicators_live": s["live"],
                    "drivers": "; ".join(f"{d['id']} {d['value']} {d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
                    "access": inst["access"], "tax": inst["tax"],
-                   "source": str(row.get("source") or "") if not pd.isna(row.get("source")) else ""}
+                   "source": str(row.get("source") or "") if not pd.isna(row.get("source")) else "",
+                   "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))}
             rows.append(rec)
             if month == df.month.max():
                 latest[inst["key"]] = (inst, s, rec)

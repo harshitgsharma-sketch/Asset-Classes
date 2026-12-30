@@ -140,7 +140,8 @@ def run(keys=None, verbose=True):
                          "indicators_live": s["live"], "coverage": round(s["coverage"], 2),
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','x') else ' '+d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
                          "access": a.get("access", ""),
-                         "source": "" if pd.isna(row.get("source")) else str(row.get("source"))})
+                         "source": "" if pd.isna(row.get("source")) else str(row.get("source")),
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and month == df.month.max() and (not keys or a["key"] in keys):
                 print(f"\n=== {a['name']} ({a['key']}) {month}: VALUATION {s['score']:.1f} -> {val_band(s['score'])} | "
                       f"{tilt(s['score'])} | live {s['live']}, weight coverage {s['coverage']:.0%}"

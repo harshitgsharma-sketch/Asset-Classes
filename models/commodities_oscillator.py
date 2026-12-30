@@ -166,7 +166,7 @@ def cmd_score(keys, verbose_drivers=True):
                          "timing": round(b["Timing"], 1) if "Timing" in b else None,
                          "filter": round(b["Filter"], 1) if "Filter" in b else None,
                          "coverage": round(s["coverage"], 2), "live": f"{s['live']}/{s['n_ind']}",
-                         "signal": s["signal"], "source": str(r["source"])[:60]})
+                         "signal": s["signal"], "source": str(r["source"])[:60], "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
     log = pd.DataFrame(rows).sort_values(["commodity", "month"]).reset_index(drop=True)
     log.to_csv(LOG, index=False)
     last_m = df.month.max()
