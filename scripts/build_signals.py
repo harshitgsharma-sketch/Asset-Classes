@@ -118,8 +118,14 @@ for a in ac: a['band']=band(a['score'])
 
 # ---- freshness metadata: latest date mentioned in each model's log 'source' text, else month end
 MON={m:i for i,m in enumerate(['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'],1)}
+CITATION_SOURCE_LOGS={'real-assets-score-log.csv','fixed-income-score-log.csv','asset-classes-score-log.csv','altcoin-score-log.csv'}
 def latest_date(path,month_col='month'):
-    d=pd.read_csv(M+path); txt=' '.join(str(x) for x in d.astype(str).values.ravel())
+    d=pd.read_csv(M+path)
+    # These four logs gained a 'source' column of citations in the provenance audit (board upgrade A2); its dates
+    # are when sources were read, not the data date, so they must not move a model's as-of date. 'pulls' (why it
+    # moved, B4) holds no dates either. Logs whose 'source' column predates A2 keep using it, as before.
+    skip=['pulls']+(['source'] if path in CITATION_SOURCE_LOGS else [])
+    txt=' '.join(str(x) for x in d.drop(columns=[c for c in skip if c in d]).astype(str).values.ravel())
     best=None
     for dd,mm,yy in re.findall(r'(\d{1,2})[- ]([A-Za-z]{3})[a-z]*[- ](\d{2,4})',txt):
         if mm.lower() not in MON: continue
