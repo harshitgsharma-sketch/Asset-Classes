@@ -48,7 +48,7 @@ Applies to: "arbitrage fund or liquid fund?", "where to park cash", "should I wr
 - The arbitrage score is mostly a **tax story**: the post-tax edge (A1) carries the most weight. Run `tax` to show the user's slab; below the 30% slab a liquid fund usually wins.
 - The covered-call score is mostly a **volatility story**: run `sens` to show the India VIX level at which it turns Accumulate/Buy.
 - A low covered-call score never overrides the Nifty model. If the Nifty scores Buy (≤35), hold uncapped; if it scores Trim/Exit, trim per the Nifty §6 rules rather than writing calls.
-- Covered-call yield is the premium received, not a return forecast; report the 1-SD down-month loss and the called-away probability next to it.
+- Covered-call yield is the premium received, not a return forecast; report the 1-SD down-month loss, the called-away probability and the crash stress line (worst and best Nifty month since 2005 with the covered call replayed) next to it.
 
 ## 5. Output template
 
@@ -56,7 +56,7 @@ Applies to: "arbitrage fund or liquid fund?", "where to park cash", "should I wr
 2. **Table** (from `table`): strategy · score · signal · gross yield · post-tax yield · liquid post-tax hurdle · edge vs liquid.
 3. **Drivers** for each strategy (from `drivers`): value, score, Leading/Coincident/Lagging, one-line reason.
 4. **Tax slab table** (from `tax`) and **VIX sensitivity** (from `sens`) with the flip levels.
-5. **Downside give-up:** covered call 1-SD down-month loss, called-away probability, upside cap; arbitrage exit load and negative-spread risk.
+5. **Downside give-up:** covered call 1-SD down-month loss, called-away probability, upside cap, and the stress line (worst month since 2005 → covered call; best month → capped); arbitrage exit load and negative-spread risk.
 6. **Data quality:** estimated inputs, stale imports, §5 design weaknesses.
 7. **Caveat line:** v1, indicative, one month, judgment anchors, not investment advice.
 8. **Files:** chart PNG and score log.

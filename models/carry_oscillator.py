@@ -22,6 +22,7 @@ import json, sys, math
 import pandas as pd
 
 CONFIG, INPUTS, LOG, CHART = "carry-config.json", "carry-inputs-monthly.csv", "carry-score-log.csv", "carry-oscillator.png"
+NIFTY_HISTORY = "nse-history/nifty50_monthly.csv"   # Nifty 50 month-end price, for the covered-call stress line
 THIN_SHRINK = 0.5
 SWEET_SPOT = 58.0   # Nifty oscillator level where covered calls pay best (range-bound Hold market)
 
@@ -69,6 +70,26 @@ class Ctx:
             self.sd_move = (self.vix or vol)*math.sqrt(cc["days"]/365)
         self.repo_exp, self.cpi_exp, self.osc = g("repo_exp1y"), g("cpi_exp1y"), g("osc_nifty")
         self.div = g("nifty_div_yield")
+
+def nifty_month_returns(path=NIFTY_HISTORY, start="2005-01"):
+    """Month -> Nifty 50 price return (%) for that month, from the NSE month-end history. {} if missing."""
+    try:
+        h = pd.read_csv(path, dtype={"period": str})
+    except FileNotFoundError:
+        return {}
+    h = h.dropna(subset=["close"]).sort_values("period")
+    r = (h.close / h.close.shift(1) - 1)*100
+    return {m: v for m, v in zip(h.period, r) if m >= start and not math.isnan(v)}
+
+def stress(month, prem, otm, rets):
+    """Covered call (1-m call at spot*(1+otm), premium prem %) replayed on the worst and best Nifty months
+    before `month`. Point-in-time: only months strictly earlier. A covered call is economically a short put:
+    in a crash the call expires worthless and the holder keeps the whole fall less the premium."""
+    past = {m: v for m, v in rets.items() if m < month}
+    if not past or prem is None: return {}
+    wm = min(past, key=past.get); bm = max(past, key=past.get)
+    return {"worst_month": wm, "worst_month_nifty_pct": past[wm], "worst_month_cc_pct": past[wm] + prem,
+            "best_month": bm, "best_month_nifty_pct": past[bm], "best_month_cc_pct": min(past[bm], otm) + prem}
 
 def _need(*vals):
     return None in vals
@@ -123,7 +144,7 @@ def score_strategy(s, ctx):
         dd["pull"] = round((dd["w"]/d_)*(dd["score"] - 50)*(THIN_SHRINK if thin else 1), 2)
     return {"score": sc, "drivers": drivers, "coverage": d_/w_all, "live": f"{len(drivers)}/{len(s['indicators'])}"}
 
-def info(key, ctx):
+def info(key, ctx, rets=None, otm=2.0):
     """Yield / risk columns shown next to the score (not scored)."""
     if key == "ARBITRAGE":
         return {"gross_yield_pct": ctx.arb3, "post_tax_yield_pct": ctx.arb_pt,
@@ -131,22 +152,29 @@ def info(key, ctx):
                 "downside_note": "no market downside; flat/negative spread month possible"}
     if ctx.cc_gross is None: return {}
     one_sd_loss = None if ctx.sd_move is None else -(ctx.sd_move - ctx.prem)
-    return {"gross_yield_pct": ctx.cc_gross, "post_tax_yield_pct": ctx.cc_pt,
+    st = stress(ctx.row["month"], ctx.prem, otm, rets or {})
+    note = f"keeps full Nifty downside less premium; 1-SD down month {one_sd_loss:.1f}%" if one_sd_loss is not None else ""
+    if st:
+        note += (f"; worst month since 2005 ({st['worst_month']}) Nifty {st['worst_month_nifty_pct']:.1f}% -> covered call "
+                 f"{st['worst_month_cc_pct']:.1f}%; best month ({st['best_month']}) Nifty +{st['best_month_nifty_pct']:.1f}% "
+                 f"-> capped at +{st['best_month_cc_pct']:.1f}%")
+    return {**st, "gross_yield_pct": ctx.cc_gross, "post_tax_yield_pct": ctx.cc_pt,
             "edge_vs_liquid_post_tax_pp": None if _need(ctx.cc_pt, ctx.liq_pt) else ctx.cc_pt + (ctx.div or 0)*(1 - ctx.t["slab"]/100) - ctx.liq_pt,
             "premium_1m_pct": ctx.prem, "prob_called_away_pct": 100*ctx.p_call,
             "one_sd_down_month_pct": one_sd_loss,
-            "downside_note": f"keeps full Nifty downside less premium; 1-SD down month {one_sd_loss:.1f}%" if one_sd_loss is not None else ""}
+            "downside_note": note}
 
 def run(keys=None, verbose=True):
     cfg = json.load(open(CONFIG))
     df = pd.read_csv(INPUTS, dtype={"month": str})
     rows, last = [], df.month.max()
+    rets, otm = nifty_month_returns(), cfg["covered_call"]["otm_pct"]
     for _, r in df.iterrows():
         row = r.to_dict(); ctx = Ctx(row, cfg)
         for s in cfg["strategies"]:
             res = score_strategy(s, ctx)
             if res is None: continue
-            inf = info(s["key"], ctx)
+            inf = info(s["key"], ctx, rets, otm)
             rnd = lambda v: None if v is None else round(v, 2)
             rows.append({"month": row["month"], "strategy": s["key"], "name": s["name"],
                          "oscillator": round(res["score"], 1), "signal": band(res["score"]),
@@ -158,6 +186,12 @@ def run(keys=None, verbose=True):
                          "premium_1m_pct": rnd(inf.get("premium_1m_pct")),
                          "prob_called_away_pct": rnd(inf.get("prob_called_away_pct")),
                          "one_sd_down_month_pct": rnd(inf.get("one_sd_down_month_pct")),
+                         "worst_month": inf.get("worst_month"),
+                         "worst_month_nifty_pct": rnd(inf.get("worst_month_nifty_pct")),
+                         "worst_month_cc_pct": rnd(inf.get("worst_month_cc_pct")),
+                         "best_month": inf.get("best_month"),
+                         "best_month_nifty_pct": rnd(inf.get("best_month_nifty_pct")),
+                         "best_month_cc_pct": rnd(inf.get("best_month_cc_pct")),
                          "tax_scenario": cfg["tax"]["scenario"],
                          "indicators_live": res["live"], "coverage": round(res["coverage"], 2),
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','pp') else ' '+d['unit']}->{d['score']:.0f}" for d in res["drivers"]),

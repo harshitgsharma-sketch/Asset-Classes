@@ -101,7 +101,7 @@ for _,r in d.iterrows():
 # carry
 d=latest(pd.read_csv(P+'carry-score-log.csv'))
 for _,r in d.iterrows():
-    add(id='CRY_'+r.strategy,name=r['name'],model='carry',score=num(r.oscillator),signal=r.signal,buckets={},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.action,meta={'Post-tax yield %':num(r.post_tax_yield_pct),'Edge vs liquid (pp)':num(r.edge_vs_liquid_post_tax_pp),'Tax scenario':r.tax_scenario},flags='Realised vol and dividend yield estimated')
+    add(id='CRY_'+r.strategy,name=r['name'],model='carry',score=num(r.oscillator),signal=r.signal,buckets={},history=[],coverage=num(r.coverage),tier=tier(1,num(r.coverage)),action=r.action,meta={'Post-tax yield %':num(r.post_tax_yield_pct),'Edge vs liquid (pp)':num(r.edge_vs_liquid_post_tax_pp),'Tax scenario':r.tax_scenario,'Worst Nifty month since 2005':(f"{r.worst_month}: Nifty {r.worst_month_nifty_pct:.1f}%, covered call {r.worst_month_cc_pct:.1f}%" if isinstance(r.get('worst_month'),str) else None),'Best Nifty month (call caps it)':(f"{r.best_month}: Nifty +{r.best_month_nifty_pct:.1f}%, covered call +{r.best_month_cc_pct:.1f}%" if isinstance(r.get('best_month'),str) else None)},flags='Realised vol and dividend yield estimated')
 # reits
 d=latest(pd.read_csv(P+'real-assets-score-log.csv'))
 for _,r in d.iterrows():

@@ -91,7 +91,7 @@ Smallcaps had a higher *average* yearly return than midcaps but a lower CAGR. Th
 |---|---|---|
 | Show compounded expected return (after the volatility tax) next to each asset's expected return | Board: candidate | #80 |
 | Judge diversifiers by portfolio CAGR; gold's role rests on its own expected return | Checked against data: already covered | #81 |
-| Covered calls keep the whole crash: show a historical stress line in the carry model | Board: build (display) | #82 |
+| Covered calls keep the whole crash: show a historical stress line in the carry model | Built 2026-12-30 (display only) | #82 |
 | Buy tail insurance (far out-of-the-money Nifty puts) | Knowledge only | #83 |
 | Size positions so that no single loss ends the game | Already covered | #84 |
 
