@@ -1,0 +1,1284 @@
+{
+ "about": "Independent bets and shock test (board upgrade D9). Report only; no score changes.",
+ "months": [
+  "2022-12",
+  "2026-11"
+ ],
+ "readings": [
+  "GOLD",
+  "NIFTY50",
+  "BTC",
+  "CRY_BNB",
+  "CRY_ETH",
+  "CRY_SOL",
+  "CRY_XRP",
+  "CMD_ALUMINIUM",
+  "CMD_BRENT",
+  "CMD_IRONORE",
+  "CMD_NATGAS",
+  "CMD_SILVER",
+  "CMD_ZINC"
+ ],
+ "n_eff": 6.5,
+ "groups": [
+  [
+   "BTC",
+   "CRY_ETH",
+   "CRY_SOL",
+   "CRY_BNB",
+   "CRY_XRP"
+  ],
+  [
+   "GOLD",
+   "CMD_SILVER"
+  ],
+  [
+   "CMD_ALUMINIUM",
+   "CMD_ZINC"
+  ],
+  [
+   "NIFTY50"
+  ],
+  [
+   "CMD_BRENT"
+  ],
+  [
+   "CMD_IRONORE"
+  ],
+  [
+   "CMD_NATGAS"
+  ]
+ ],
+ "corr": {
+  "GOLD": {
+   "GOLD": 1.0,
+   "NIFTY50": -0.02,
+   "BTC": 0.23,
+   "CRY_BNB": 0.25,
+   "CRY_ETH": 0.01,
+   "CRY_SOL": 0.07,
+   "CRY_XRP": -0.02,
+   "CMD_ALUMINIUM": 0.25,
+   "CMD_BRENT": 0.03,
+   "CMD_IRONORE": -0.15,
+   "CMD_NATGAS": -0.02,
+   "CMD_SILVER": 0.54,
+   "CMD_ZINC": 0.28
+  },
+  "NIFTY50": {
+   "GOLD": -0.02,
+   "NIFTY50": 1.0,
+   "BTC": -0.15,
+   "CRY_BNB": -0.1,
+   "CRY_ETH": -0.17,
+   "CRY_SOL": -0.14,
+   "CRY_XRP": -0.1,
+   "CMD_ALUMINIUM": -0.17,
+   "CMD_BRENT": -0.16,
+   "CMD_IRONORE": -0.31,
+   "CMD_NATGAS": -0.06,
+   "CMD_SILVER": -0.19,
+   "CMD_ZINC": -0.08
+  },
+  "BTC": {
+   "GOLD": 0.23,
+   "NIFTY50": -0.15,
+   "BTC": 1.0,
+   "CRY_BNB": 0.58,
+   "CRY_ETH": 0.72,
+   "CRY_SOL": 0.66,
+   "CRY_XRP": 0.56,
+   "CMD_ALUMINIUM": -0.0,
+   "CMD_BRENT": 0.16,
+   "CMD_IRONORE": 0.13,
+   "CMD_NATGAS": -0.29,
+   "CMD_SILVER": 0.13,
+   "CMD_ZINC": -0.03
+  },
+  "CRY_BNB": {
+   "GOLD": 0.25,
+   "NIFTY50": -0.1,
+   "BTC": 0.58,
+   "CRY_BNB": 1.0,
+   "CRY_ETH": 0.7,
+   "CRY_SOL": 0.67,
+   "CRY_XRP": 0.44,
+   "CMD_ALUMINIUM": 0.15,
+   "CMD_BRENT": 0.04,
+   "CMD_IRONORE": -0.03,
+   "CMD_NATGAS": -0.22,
+   "CMD_SILVER": 0.2,
+   "CMD_ZINC": 0.11
+  },
+  "CRY_ETH": {
+   "GOLD": 0.01,
+   "NIFTY50": -0.17,
+   "BTC": 0.72,
+   "CRY_BNB": 0.7,
+   "CRY_ETH": 1.0,
+   "CRY_SOL": 0.75,
+   "CRY_XRP": 0.58,
+   "CMD_ALUMINIUM": 0.01,
+   "CMD_BRENT": 0.11,
+   "CMD_IRONORE": 0.14,
+   "CMD_NATGAS": -0.36,
+   "CMD_SILVER": 0.1,
+   "CMD_ZINC": 0.02
+  },
+  "CRY_SOL": {
+   "GOLD": 0.07,
+   "NIFTY50": -0.14,
+   "BTC": 0.66,
+   "CRY_BNB": 0.67,
+   "CRY_ETH": 0.75,
+   "CRY_SOL": 1.0,
+   "CRY_XRP": 0.54,
+   "CMD_ALUMINIUM": -0.0,
+   "CMD_BRENT": -0.08,
+   "CMD_IRONORE": 0.14,
+   "CMD_NATGAS": -0.2,
+   "CMD_SILVER": 0.05,
+   "CMD_ZINC": 0.03
+  },
+  "CRY_XRP": {
+   "GOLD": -0.02,
+   "NIFTY50": -0.1,
+   "BTC": 0.56,
+   "CRY_BNB": 0.44,
+   "CRY_ETH": 0.58,
+   "CRY_SOL": 0.54,
+   "CRY_XRP": 1.0,
+   "CMD_ALUMINIUM": -0.11,
+   "CMD_BRENT": 0.03,
+   "CMD_IRONORE": 0.01,
+   "CMD_NATGAS": -0.11,
+   "CMD_SILVER": -0.04,
+   "CMD_ZINC": -0.19
+  },
+  "CMD_ALUMINIUM": {
+   "GOLD": 0.25,
+   "NIFTY50": -0.17,
+   "BTC": -0.0,
+   "CRY_BNB": 0.15,
+   "CRY_ETH": 0.01,
+   "CRY_SOL": -0.0,
+   "CRY_XRP": -0.11,
+   "CMD_ALUMINIUM": 1.0,
+   "CMD_BRENT": 0.18,
+   "CMD_IRONORE": 0.34,
+   "CMD_NATGAS": 0.16,
+   "CMD_SILVER": 0.41,
+   "CMD_ZINC": 0.59
+  },
+  "CMD_BRENT": {
+   "GOLD": 0.03,
+   "NIFTY50": -0.16,
+   "BTC": 0.16,
+   "CRY_BNB": 0.04,
+   "CRY_ETH": 0.11,
+   "CRY_SOL": -0.08,
+   "CRY_XRP": 0.03,
+   "CMD_ALUMINIUM": 0.18,
+   "CMD_BRENT": 1.0,
+   "CMD_IRONORE": 0.05,
+   "CMD_NATGAS": -0.09,
+   "CMD_SILVER": 0.1,
+   "CMD_ZINC": 0.01
+  },
+  "CMD_IRONORE": {
+   "GOLD": -0.15,
+   "NIFTY50": -0.31,
+   "BTC": 0.13,
+   "CRY_BNB": -0.03,
+   "CRY_ETH": 0.14,
+   "CRY_SOL": 0.14,
+   "CRY_XRP": 0.01,
+   "CMD_ALUMINIUM": 0.34,
+   "CMD_BRENT": 0.05,
+   "CMD_IRONORE": 1.0,
+   "CMD_NATGAS": 0.06,
+   "CMD_SILVER": 0.14,
+   "CMD_ZINC": 0.41
+  },
+  "CMD_NATGAS": {
+   "GOLD": -0.02,
+   "NIFTY50": -0.06,
+   "BTC": -0.29,
+   "CRY_BNB": -0.22,
+   "CRY_ETH": -0.36,
+   "CRY_SOL": -0.2,
+   "CRY_XRP": -0.11,
+   "CMD_ALUMINIUM": 0.16,
+   "CMD_BRENT": -0.09,
+   "CMD_IRONORE": 0.06,
+   "CMD_NATGAS": 1.0,
+   "CMD_SILVER": 0.06,
+   "CMD_ZINC": 0.08
+  },
+  "CMD_SILVER": {
+   "GOLD": 0.54,
+   "NIFTY50": -0.19,
+   "BTC": 0.13,
+   "CRY_BNB": 0.2,
+   "CRY_ETH": 0.1,
+   "CRY_SOL": 0.05,
+   "CRY_XRP": -0.04,
+   "CMD_ALUMINIUM": 0.41,
+   "CMD_BRENT": 0.1,
+   "CMD_IRONORE": 0.14,
+   "CMD_NATGAS": 0.06,
+   "CMD_SILVER": 1.0,
+   "CMD_ZINC": 0.4
+  },
+  "CMD_ZINC": {
+   "GOLD": 0.28,
+   "NIFTY50": -0.08,
+   "BTC": -0.03,
+   "CRY_BNB": 0.11,
+   "CRY_ETH": 0.02,
+   "CRY_SOL": 0.03,
+   "CRY_XRP": -0.19,
+   "CMD_ALUMINIUM": 0.59,
+   "CMD_BRENT": 0.01,
+   "CMD_IRONORE": 0.41,
+   "CMD_NATGAS": 0.08,
+   "CMD_SILVER": 0.4,
+   "CMD_ZINC": 1.0
+  }
+ },
+ "shared_inputs": {
+  "Gold": [
+   "Brent crude",
+   "Dollar index (DXY)",
+   "Money supply (M2)",
+   "US 10-year / real yield",
+   "USD/INR"
+  ],
+  "Nifty 50": [
+   "Brent crude",
+   "Dollar index (DXY)",
+   "India CPI",
+   "India G-sec yield",
+   "PMI",
+   "RBI repo / policy path",
+   "US 10-year / real yield",
+   "US high-yield spread",
+   "USD/INR"
+  ],
+  "Bitcoin": [
+   "Dollar index (DXY)",
+   "Money supply (M2)",
+   "US 10-year / real yield",
+   "USD/INR"
+  ],
+  "Altcoins": [],
+  "Commodities": [
+   "Brent crude",
+   "Dollar index (DXY)",
+   "PMI",
+   "US 10-year / real yield",
+   "USD/INR"
+  ],
+  "Sectors": [
+   "Money supply (M2)"
+  ],
+  "Factors": [],
+  "Global": [
+   "Brent crude",
+   "Dollar index (DXY)",
+   "India CPI",
+   "PMI",
+   "RBI repo / policy path",
+   "USD/INR"
+  ],
+  "Stocks": [
+   "India G-sec yield"
+  ],
+  "Fixed income": [
+   "Brent crude",
+   "India CPI",
+   "India G-sec yield",
+   "RBI repo / policy path",
+   "US 10-year / real yield",
+   "US high-yield spread"
+  ],
+  "Carry": [
+   "RBI repo / policy path"
+  ],
+  "Real assets": [
+   "India G-sec yield",
+   "RBI repo / policy path",
+   "US 10-year / real yield"
+  ],
+  "Asset classes": [
+   "India G-sec yield",
+   "RBI repo / policy path",
+   "US 10-year / real yield",
+   "USD/INR"
+  ]
+ },
+ "shocks": {
+  "USD/INR +10%": {
+   "touched": [
+    "asset-classes-inputs-monthly.csv:usdinr",
+    "btc-inputs-monthly.csv:usdinr",
+    "commodities-inputs-monthly.csv:usdinr",
+    "gold-inputs-monthly.csv:usdinr",
+    "nifty-inputs-monthly.csv:usdinr"
+   ],
+   "moved": 4,
+   "flips": [],
+   "moves": [
+    {
+     "id": "AC_GOLD",
+     "model": "Asset classes",
+     "name": "Gold (INR)",
+     "base": 52.3,
+     "shocked": 57.1,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "AC_SILVER",
+     "model": "Asset classes",
+     "name": "Silver (INR)",
+     "base": 29.1,
+     "shocked": 31.9,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "CMD_SILVER",
+     "model": "Commodities",
+     "name": "Silver",
+     "base": 36.9,
+     "shocked": 37.5,
+     "from": "Accumulate",
+     "to": "Accumulate"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 52.7,
+     "from": "Hold",
+     "to": "Hold"
+    }
+   ]
+  },
+  "USD/INR -10%": {
+   "touched": [
+    "asset-classes-inputs-monthly.csv:usdinr",
+    "btc-inputs-monthly.csv:usdinr",
+    "commodities-inputs-monthly.csv:usdinr",
+    "gold-inputs-monthly.csv:usdinr",
+    "nifty-inputs-monthly.csv:usdinr"
+   ],
+   "moved": 4,
+   "flips": [
+    {
+     "id": "AC_GOLD",
+     "model": "Asset classes",
+     "name": "Gold (INR)",
+     "base": 52.3,
+     "shocked": 47.6,
+     "from": "Hold",
+     "to": "Accumulate"
+    }
+   ],
+   "moves": [
+    {
+     "id": "AC_GOLD",
+     "model": "Asset classes",
+     "name": "Gold (INR)",
+     "base": 52.3,
+     "shocked": 47.6,
+     "from": "Hold",
+     "to": "Accumulate"
+    },
+    {
+     "id": "AC_SILVER",
+     "model": "Asset classes",
+     "name": "Silver (INR)",
+     "base": 29.1,
+     "shocked": 26.3,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "CMD_SILVER",
+     "model": "Commodities",
+     "name": "Silver",
+     "base": 36.9,
+     "shocked": 36.2,
+     "from": "Accumulate",
+     "to": "Accumulate"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 52.9,
+     "from": "Hold",
+     "to": "Hold"
+    }
+   ]
+  },
+  "Repo +50 bp": {
+   "touched": [
+    "asset-classes-inputs-monthly.csv:repo",
+    "asset-classes-inputs-monthly.csv:repo_exp1y",
+    "carry-inputs-monthly.csv:repo",
+    "carry-inputs-monthly.csv:repo_exp1y",
+    "fixed-income-inputs-monthly.csv:repo",
+    "fixed-income-inputs-monthly.csv:repo_chg_6m",
+    "fixed-income-inputs-monthly.csv:repo_exp1y",
+    "global-indices-inputs-monthly.csv:repo_india",
+    "nifty-inputs-monthly.csv:i03",
+    "nifty-inputs-monthly.csv:repo",
+    "real-assets-inputs-monthly.csv:repo",
+    "real-assets-inputs-monthly.csv:repo_exp1y"
+   ],
+   "moved": 11,
+   "flips": [
+    {
+     "id": "FI_SHORT_1Y",
+     "model": "Fixed income",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 30.2,
+     "shocked": 37.1,
+     "from": "Buy",
+     "to": "Accumulate"
+    },
+    {
+     "id": "AC_GSEC_LONG",
+     "model": "Asset classes",
+     "name": "Long G-secs (10-yr gilt / constant-maturity fund)",
+     "base": 47.4,
+     "shocked": 54.2,
+     "from": "Accumulate",
+     "to": "Hold"
+    },
+    {
+     "id": "AC_SHORT_DEBT",
+     "model": "Asset classes",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 15.1,
+     "shocked": 25.7,
+     "from": "Strong buy",
+     "to": "Buy"
+    }
+   ],
+   "moves": [
+    {
+     "id": "AC_SHORT_DEBT",
+     "model": "Asset classes",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 15.1,
+     "shocked": 25.7,
+     "from": "Strong buy",
+     "to": "Buy"
+    },
+    {
+     "id": "FI_SHORT_1Y",
+     "model": "Fixed income",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 30.2,
+     "shocked": 37.1,
+     "from": "Buy",
+     "to": "Accumulate"
+    },
+    {
+     "id": "AC_GSEC_LONG",
+     "model": "Asset classes",
+     "name": "Long G-secs (10-yr gilt / constant-maturity fund)",
+     "base": 47.4,
+     "shocked": 54.2,
+     "from": "Accumulate",
+     "to": "Hold"
+    },
+    {
+     "id": "CRY_ARBITRAGE",
+     "model": "Carry",
+     "name": "Arbitrage fund (cash-futures carry)",
+     "base": 47.2,
+     "shocked": 50.0,
+     "from": "Accumulate",
+     "to": "Accumulate"
+    },
+    {
+     "id": "FI_GSEC_5Y",
+     "model": "Fixed income",
+     "name": "Medium G-sec (5-yr gilt / target-maturity fund)",
+     "base": 53.6,
+     "shocked": 55.9,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_GSEC_10Y",
+     "model": "Fixed income",
+     "name": "Long G-sec (10-yr gilt / constant-maturity fund)",
+     "base": 57.9,
+     "shocked": 60.0,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 54.4,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_BANK_FD_5Y",
+     "model": "Fixed income",
+     "name": "Bank FD, 5-yr (large bank)",
+     "base": 60.0,
+     "shocked": 58.9,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CORP_AAA_5Y",
+     "model": "Fixed income",
+     "name": "AAA corporate / PSU bonds (~5-yr)",
+     "base": 58.2,
+     "shocked": 57.3,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_FRSB",
+     "model": "Fixed income",
+     "name": "RBI Floating Rate Savings Bond 2020 (T), 7-yr",
+     "base": 29.9,
+     "shocked": 30.8,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "FI_CREDIT_AA_3Y",
+     "model": "Fixed income",
+     "name": "AA credit (~3-yr)",
+     "base": 56.5,
+     "shocked": 55.7,
+     "from": "Hold",
+     "to": "Hold"
+    }
+   ]
+  },
+  "Repo -50 bp": {
+   "touched": [
+    "asset-classes-inputs-monthly.csv:repo",
+    "asset-classes-inputs-monthly.csv:repo_exp1y",
+    "carry-inputs-monthly.csv:repo",
+    "carry-inputs-monthly.csv:repo_exp1y",
+    "fixed-income-inputs-monthly.csv:repo",
+    "fixed-income-inputs-monthly.csv:repo_chg_6m",
+    "fixed-income-inputs-monthly.csv:repo_exp1y",
+    "global-indices-inputs-monthly.csv:repo_india",
+    "nifty-inputs-monthly.csv:i03",
+    "nifty-inputs-monthly.csv:repo",
+    "real-assets-inputs-monthly.csv:repo",
+    "real-assets-inputs-monthly.csv:repo_exp1y"
+   ],
+   "moved": 10,
+   "flips": [
+    {
+     "id": "FI_GSEC_5Y",
+     "model": "Fixed income",
+     "name": "Medium G-sec (5-yr gilt / target-maturity fund)",
+     "base": 53.6,
+     "shocked": 48.3,
+     "from": "Hold",
+     "to": "Accumulate"
+    }
+   ],
+   "moves": [
+    {
+     "id": "AC_GSEC_LONG",
+     "model": "Asset classes",
+     "name": "Long G-secs (10-yr gilt / constant-maturity fund)",
+     "base": 47.4,
+     "shocked": 40.6,
+     "from": "Accumulate",
+     "to": "Accumulate"
+    },
+    {
+     "id": "FI_GSEC_5Y",
+     "model": "Fixed income",
+     "name": "Medium G-sec (5-yr gilt / target-maturity fund)",
+     "base": 53.6,
+     "shocked": 48.3,
+     "from": "Hold",
+     "to": "Accumulate"
+    },
+    {
+     "id": "FI_GSEC_10Y",
+     "model": "Fixed income",
+     "name": "Long G-sec (10-yr gilt / constant-maturity fund)",
+     "base": 57.9,
+     "shocked": 52.9,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "CRY_ARBITRAGE",
+     "model": "Carry",
+     "name": "Arbitrage fund (cash-futures carry)",
+     "base": 47.2,
+     "shocked": 44.3,
+     "from": "Accumulate",
+     "to": "Accumulate"
+    },
+    {
+     "id": "FI_BANK_FD_5Y",
+     "model": "Fixed income",
+     "name": "Bank FD, 5-yr (large bank)",
+     "base": 60.0,
+     "shocked": 58.0,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_FRSB",
+     "model": "Fixed income",
+     "name": "RBI Floating Rate Savings Bond 2020 (T), 7-yr",
+     "base": 29.9,
+     "shocked": 31.6,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 51.1,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CORP_AAA_5Y",
+     "model": "Fixed income",
+     "name": "AAA corporate / PSU bonds (~5-yr)",
+     "base": 58.2,
+     "shocked": 56.6,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CREDIT_AA_3Y",
+     "model": "Fixed income",
+     "name": "AA credit (~3-yr)",
+     "base": 56.5,
+     "shocked": 55.0,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_SHORT_1Y",
+     "model": "Fixed income",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 30.2,
+     "shocked": 29.2,
+     "from": "Buy",
+     "to": "Buy"
+    }
+   ]
+  },
+  "Brent +30%": {
+   "touched": [
+    "commodities-inputs-monthly.csv:brent_usd",
+    "fixed-income-inputs-monthly.csv:brent",
+    "global-indices-inputs-monthly.csv:brent",
+    "gold-inputs-monthly.csv:brent_usd",
+    "nifty-inputs-monthly.csv:brent_usd"
+   ],
+   "moved": 9,
+   "flips": [
+    {
+     "id": "CMD_BRENT",
+     "model": "Commodities",
+     "name": "Brent",
+     "base": 57.5,
+     "shocked": 84.0,
+     "from": "Hold",
+     "to": "Exit"
+    }
+   ],
+   "moves": [
+    {
+     "id": "CMD_BRENT",
+     "model": "Commodities",
+     "name": "Brent",
+     "base": 57.5,
+     "shocked": 84.0,
+     "from": "Hold",
+     "to": "Exit"
+    },
+    {
+     "id": "FI_BANK_FD_5Y",
+     "model": "Fixed income",
+     "name": "Bank FD, 5-yr (large bank)",
+     "base": 60.0,
+     "shocked": 60.9,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_GSEC_10Y",
+     "model": "Fixed income",
+     "name": "Long G-sec (10-yr gilt / constant-maturity fund)",
+     "base": 57.9,
+     "shocked": 58.8,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_GSEC_5Y",
+     "model": "Fixed income",
+     "name": "Medium G-sec (5-yr gilt / target-maturity fund)",
+     "base": 53.6,
+     "shocked": 54.5,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CREDIT_AA_3Y",
+     "model": "Fixed income",
+     "name": "AA credit (~3-yr)",
+     "base": 56.5,
+     "shocked": 57.3,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_FRSB",
+     "model": "Fixed income",
+     "name": "RBI Floating Rate Savings Bond 2020 (T), 7-yr",
+     "base": 29.9,
+     "shocked": 29.1,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 53.5,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CORP_AAA_5Y",
+     "model": "Fixed income",
+     "name": "AAA corporate / PSU bonds (~5-yr)",
+     "base": 58.2,
+     "shocked": 58.9,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_SHORT_1Y",
+     "model": "Fixed income",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 30.2,
+     "shocked": 30.7,
+     "from": "Buy",
+     "to": "Buy"
+    }
+   ]
+  },
+  "Brent -30%": {
+   "touched": [
+    "commodities-inputs-monthly.csv:brent_usd",
+    "fixed-income-inputs-monthly.csv:brent",
+    "global-indices-inputs-monthly.csv:brent",
+    "gold-inputs-monthly.csv:brent_usd",
+    "nifty-inputs-monthly.csv:brent_usd"
+   ],
+   "moved": 10,
+   "flips": [
+    {
+     "id": "CMD_BRENT",
+     "model": "Commodities",
+     "name": "Brent",
+     "base": 57.5,
+     "shocked": 29.7,
+     "from": "Hold",
+     "to": "Buy"
+    }
+   ],
+   "moves": [
+    {
+     "id": "CMD_BRENT",
+     "model": "Commodities",
+     "name": "Brent",
+     "base": 57.5,
+     "shocked": 29.7,
+     "from": "Hold",
+     "to": "Buy"
+    },
+    {
+     "id": "FI_GSEC_5Y",
+     "model": "Fixed income",
+     "name": "Medium G-sec (5-yr gilt / target-maturity fund)",
+     "base": 53.6,
+     "shocked": 52.3,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_BANK_FD_5Y",
+     "model": "Fixed income",
+     "name": "Bank FD, 5-yr (large bank)",
+     "base": 60.0,
+     "shocked": 58.7,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_GSEC_10Y",
+     "model": "Fixed income",
+     "name": "Long G-sec (10-yr gilt / constant-maturity fund)",
+     "base": 57.9,
+     "shocked": 56.6,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CORP_AAA_5Y",
+     "model": "Fixed income",
+     "name": "AAA corporate / PSU bonds (~5-yr)",
+     "base": 58.2,
+     "shocked": 57.1,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_FRSB",
+     "model": "Fixed income",
+     "name": "RBI Floating Rate Savings Bond 2020 (T), 7-yr",
+     "base": 29.9,
+     "shocked": 31.0,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "NIFTY50",
+     "model": "Nifty 50",
+     "name": "Nifty 50",
+     "base": 52.8,
+     "shocked": 51.8,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_CREDIT_AA_3Y",
+     "model": "Fixed income",
+     "name": "AA credit (~3-yr)",
+     "base": 56.5,
+     "shocked": 55.5,
+     "from": "Hold",
+     "to": "Hold"
+    },
+    {
+     "id": "FI_SHORT_1Y",
+     "model": "Fixed income",
+     "name": "Short-term debt (1-yr AAA / CDs)",
+     "base": 30.2,
+     "shocked": 29.6,
+     "from": "Buy",
+     "to": "Buy"
+    },
+    {
+     "id": "GOLD",
+     "model": "Gold",
+     "name": "Gold",
+     "base": 51.1,
+     "shocked": 51.2,
+     "from": "Hold",
+     "to": "Hold"
+    }
+   ]
+  }
+ },
+ "per_reading": {
+  "AC_GOLD": [
+   {
+    "shock": "USD/INR +10%",
+    "score": 57.1,
+    "band": "Hold",
+    "from": 52.3,
+    "flip": false
+   },
+   {
+    "shock": "USD/INR -10%",
+    "score": 47.6,
+    "band": "Accumulate",
+    "from": 52.3,
+    "flip": true
+   }
+  ],
+  "AC_SILVER": [
+   {
+    "shock": "USD/INR +10%",
+    "score": 31.9,
+    "band": "Buy",
+    "from": 29.1,
+    "flip": false
+   },
+   {
+    "shock": "USD/INR -10%",
+    "score": 26.3,
+    "band": "Buy",
+    "from": 29.1,
+    "flip": false
+   }
+  ],
+  "CMD_SILVER": [
+   {
+    "shock": "USD/INR +10%",
+    "score": 37.5,
+    "band": "Accumulate",
+    "from": 36.9,
+    "flip": false
+   },
+   {
+    "shock": "USD/INR -10%",
+    "score": 36.2,
+    "band": "Accumulate",
+    "from": 36.9,
+    "flip": false
+   }
+  ],
+  "NIFTY50": [
+   {
+    "shock": "USD/INR +10%",
+    "score": 52.7,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   },
+   {
+    "shock": "USD/INR -10%",
+    "score": 52.9,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   },
+   {
+    "shock": "Repo +50 bp",
+    "score": 54.4,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 51.1,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 53.5,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 51.8,
+    "band": "Hold",
+    "from": 52.8,
+    "flip": false
+   }
+  ],
+  "AC_SHORT_DEBT": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 25.7,
+    "band": "Buy",
+    "from": 15.1,
+    "flip": true
+   }
+  ],
+  "FI_SHORT_1Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 37.1,
+    "band": "Accumulate",
+    "from": 30.2,
+    "flip": true
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 29.2,
+    "band": "Buy",
+    "from": 30.2,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 30.7,
+    "band": "Buy",
+    "from": 30.2,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 29.6,
+    "band": "Buy",
+    "from": 30.2,
+    "flip": false
+   }
+  ],
+  "AC_GSEC_LONG": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 54.2,
+    "band": "Hold",
+    "from": 47.4,
+    "flip": true
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 40.6,
+    "band": "Accumulate",
+    "from": 47.4,
+    "flip": false
+   }
+  ],
+  "CRY_ARBITRAGE": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 50.0,
+    "band": "Accumulate",
+    "from": 47.2,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 44.3,
+    "band": "Accumulate",
+    "from": 47.2,
+    "flip": false
+   }
+  ],
+  "FI_GSEC_5Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 55.9,
+    "band": "Hold",
+    "from": 53.6,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 48.3,
+    "band": "Accumulate",
+    "from": 53.6,
+    "flip": true
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 54.5,
+    "band": "Hold",
+    "from": 53.6,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 52.3,
+    "band": "Hold",
+    "from": 53.6,
+    "flip": false
+   }
+  ],
+  "FI_GSEC_10Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 60.0,
+    "band": "Hold",
+    "from": 57.9,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 52.9,
+    "band": "Hold",
+    "from": 57.9,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 58.8,
+    "band": "Hold",
+    "from": 57.9,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 56.6,
+    "band": "Hold",
+    "from": 57.9,
+    "flip": false
+   }
+  ],
+  "FI_BANK_FD_5Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 58.9,
+    "band": "Hold",
+    "from": 60.0,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 58.0,
+    "band": "Hold",
+    "from": 60.0,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 60.9,
+    "band": "Hold",
+    "from": 60.0,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 58.7,
+    "band": "Hold",
+    "from": 60.0,
+    "flip": false
+   }
+  ],
+  "FI_CORP_AAA_5Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 57.3,
+    "band": "Hold",
+    "from": 58.2,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 56.6,
+    "band": "Hold",
+    "from": 58.2,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 58.9,
+    "band": "Hold",
+    "from": 58.2,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 57.1,
+    "band": "Hold",
+    "from": 58.2,
+    "flip": false
+   }
+  ],
+  "FI_FRSB": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 30.8,
+    "band": "Buy",
+    "from": 29.9,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 31.6,
+    "band": "Buy",
+    "from": 29.9,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 29.1,
+    "band": "Buy",
+    "from": 29.9,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 31.0,
+    "band": "Buy",
+    "from": 29.9,
+    "flip": false
+   }
+  ],
+  "FI_CREDIT_AA_3Y": [
+   {
+    "shock": "Repo +50 bp",
+    "score": 55.7,
+    "band": "Hold",
+    "from": 56.5,
+    "flip": false
+   },
+   {
+    "shock": "Repo -50 bp",
+    "score": 55.0,
+    "band": "Hold",
+    "from": 56.5,
+    "flip": false
+   },
+   {
+    "shock": "Brent +30%",
+    "score": 57.3,
+    "band": "Hold",
+    "from": 56.5,
+    "flip": false
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 55.5,
+    "band": "Hold",
+    "from": 56.5,
+    "flip": false
+   }
+  ],
+  "CMD_BRENT": [
+   {
+    "shock": "Brent +30%",
+    "score": 84.0,
+    "band": "Exit",
+    "from": 57.5,
+    "flip": true
+   },
+   {
+    "shock": "Brent -30%",
+    "score": 29.7,
+    "band": "Buy",
+    "from": 57.5,
+    "flip": true
+   }
+  ],
+  "GOLD": [
+   {
+    "shock": "Brent -30%",
+    "score": 51.2,
+    "band": "Hold",
+    "from": 51.1,
+    "flip": false
+   }
+  ]
+ }
+}

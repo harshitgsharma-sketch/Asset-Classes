@@ -1,11 +1,22 @@
-date,channel,video,item,stance,confidence,evidence
-2025-05-15,ET Money,How to Stay Ahead in the Market By Identifying Winning Sectors,SEC_PHARMA,-1,stated,Pharma P/B premium to the Nifty 500 of 36.6% against an 18.8% median: expensive
-2025-05-15,ET Money,How to Stay Ahead in the Market By Identifying Winning Sectors,SEC_IT,1,stated,IT P/B premium of 93.2% against a 104.3% median: cheap
-2026-01-15,ET Money,Segment valuation premiums (Jan 2026),SEC_MIDCAP150,-1,stated,Midcaps the richest segment: P/B premium to median 26-78%
-2026-01-15,ET Money,Segment valuation premiums (Jan 2026),SEC_SMALLCAP250,-1,stated,Small-cap froth markers: P/E 177% premium to large caps against a usual 6%
-2026-01-15,ET Money,Segment valuation premiums (Jan 2026),NIFTY50,0,stated,Large caps the least expensive segment (premium up to 38%)
-2026-11-15,WeekendInvesting,Copper is Flashing a Bearish Signal,CMD_COPPER,-1,stated,Copper weakening since Aug 2026 with a bearish divergence; a red flag to watch
-2026-11-15,WeekendInvesting,Copper is Flashing a Bearish Signal,GLB_SP500,-1,inferred,Copper read as a warning for the AI trade and global risk
-2026-11-27,Investing With Upsurge,"Best ""Buy Low Sell High"" Strategy (Lalit Kumar Rathi)",SEC_IT,2,stated,IT named as today's sector-wide temporary hit: a contra buy in tranches
-2026-12-01,Bravos Research,The Bubble's credit warnings,GLB_SP500,-1,stated,Widening high-yield spreads and record hyperscaler CDS warn before US equities fall
-2026-12-01,Bravos Research,An Opportunity Like This Won't Come Again,US_TREASURY,1,inferred,Long Treasuries rally when PMI rolls over and central banks ease
+ledger_id,date,date_precision,channel,speaker,video,url,item,item_kind,stance,confidence,horizon_months,evidence,source_note,added
+CS-0001,2022-07-01,year,Bravos Research,,No SP500 Bottom Has Occurred Without THIS Signal,,GLB_SP500,board,-1,stated,,Major S&P 500 lows came with HY spreads near 10%; a 4-5% spread is not a bottom,bravos-research-channel.md,2026-12-29
+CS-0002,2023-07-01,year,Bravos Research,,Credit Markets are Flashing the Same Warning…,,GLB_SP500,board,-1,stated,,Credit leads stocks: widening spreads warn before equities fall,bravos-research-channel.md,2026-12-29
+CS-0003,2023-07-01,year,Bravos Research,,Extreme Stock Market Concentration…,,GLB_SP500,board,-1,inferred,,Index highs on weak breadth seen only in 1999-2000,bravos-research-channel.md,2026-12-29
+CS-0004,2024-06-15,month,ET Money,,3 metrics every investor must know,,NIFTY50,board,0,stated,,Nifty P/E 23.3 against a 10-year median of 23.4: fairly valued,et-money-channel.md,2026-12-29
+CS-0005,2024-06-15,month,ET Money,,3 metrics every investor must know,,SEC_MIDCAP150,board,-1,stated,,Midcap 150 P/E 42 against a 5-year median of 27 (+56%): expensive,et-money-channel.md,2026-12-29
+CS-0006,2024-07-01,year,ET Money,,Are small caps going to CRASH?,,SEC_SMALLCAP250,board,-1,stated,,Smallcap 250 P/E at a 177% premium to large caps against a usual 6%; small-cap froth,et-money-channel.md,2026-12-29
+CS-0007,2025-05-15,month,ET Money,,How to Stay Ahead in the Market By Identifying Winning Sectors,,SEC_IT,board,1,stated,,IT P/B premium of 93.2% against a 104.3% median: cheap,identifying-winning-sectors.md,2026-12-13
+CS-0008,2025-05-15,month,ET Money,,How to Stay Ahead in the Market By Identifying Winning Sectors,,SEC_PHARMA,board,-1,stated,,Pharma P/B premium to the Nifty 500 of 36.6% against an 18.8% median: expensive,identifying-winning-sectors.md,2026-12-13
+CS-0009,2026-01-15,month,ET Money,,Segment valuation premiums (Jan 2026),,NIFTY50,board,0,stated,,Large caps the least expensive segment (premium up to 38%),et-money-channel.md,2026-12-13
+CS-0010,2026-01-15,month,ET Money,,Segment valuation premiums (Jan 2026),,SEC_MIDCAP150,board,-1,stated,,Midcaps the richest segment: P/B premium to median 26-78%,et-money-channel.md,2026-12-13
+CS-0011,2026-01-15,month,ET Money,,Segment valuation premiums (Jan 2026),,SEC_SMALLCAP250,board,-1,stated,,Small-cap froth markers: P/E 177% premium to large caps against a usual 6%,et-money-channel.md,2026-12-13
+CS-0012,2026-07-01,year,WeekendInvesting,,Is Nifty Stuck in 2026? What History Tells Us…,,NIFTY50,board,1,inferred,,Every long wait for a new Nifty high was followed by a strong rally,weekendinvesting-alok-jain-channel.md,2026-12-29
+CS-0013,2026-07-01,year,Yadnya,,US Market Crash Coming? A Data-Backed Reality Check,,GLB_SP500,board,0,stated,,"CAPE ~41 but forward P/E ~20 vs a 19 average; the risk is an earnings miss, not the multiple",yadnya-parimal-ade-channels.md,2026-12-29
+CS-0014,2026-07-01,year,Yadnya,,Nifty Valuation Hits 6-Year Low – But Is the Market Really Cheap?,,NIFTY50,board,0,stated,,The low P/B is partly a series break and bank book growth: not as cheap as it looks,yadnya-parimal-ade-channels.md,2026-12-29
+CS-0015,2026-07-01,year,Yadnya,,Investing in Cyclicals: Lessons from NALCO,,SEC_METAL,board,-1,inferred,,Low P/E at peak earnings is a trap in metals (aluminium far above the cost curve),yadnya-parimal-ade-channels.md,2026-12-29
+CS-0016,2026-07-15,month,Investing With Upsurge,Gautam Baid,Best Sectors to Invest in 2026?,https://www.youtube.com/watch?v=dRZ7CF4C5SE,SEC_IT,board,-1,stated,,AI deflation cut terminal values; leading IT names are value traps heading to single-digit P/Es,upsurge-contra-investing.md,2026-12-29
+CS-0017,2026-11-15,month,WeekendInvesting,,Copper is Flashing a Bearish Signal,,CMD_COPPER,board,-1,stated,,Copper weakening since Aug 2026 with a bearish divergence; a red flag to watch,weekendinvesting-alok-jain-channel.md,2026-12-13
+CS-0018,2026-11-15,month,WeekendInvesting,,Copper is Flashing a Bearish Signal,,GLB_SP500,board,-1,inferred,,Copper read as a warning for the AI trade and global risk,weekendinvesting-alok-jain-channel.md,2026-12-13
+CS-0019,2026-11-27,day,Investing With Upsurge,Lalit Kumar Rathi,"Best ""Buy Low Sell High"" Strategy (Lalit Kumar Rathi)",https://www.youtube.com/watch?v=1bDaQqt0LI8,SEC_IT,board,2,stated,,IT named as today's sector-wide temporary hit: a contra buy in tranches,upsurge-contra-investing.md,2026-12-13
+CS-0020,2026-12-01,month,Bravos Research,,The Bubble's credit warnings,,GLB_SP500,board,-1,stated,,Widening high-yield spreads and record hyperscaler CDS warn before US equities fall,bravos-research-channel.md,2026-12-13
+CS-0021,2026-12-01,month,Bravos Research,,An Opportunity Like This Won't Come Again,,US_TREASURY,external,1,inferred,,Long Treasuries rally when PMI rolls over and central banks ease,bravos-research-channel.md,2026-12-13
