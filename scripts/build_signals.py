@@ -285,6 +285,14 @@ try:
     for it in items:
         if it['id'] in _why: it['why']=_why[it['id']]
 except Exception as e: print('WARN why_moved:',e)
+# ---- shadow band history (board upgrade C7, research/bands): what followed similar scores in the reading's
+# rebuilt history. Display only; the bands themselves are unchanged.
+try:
+    _od=json.load(open(os.path.join(ROOT,'research','bands','odds.json')))
+    for it in items:
+        o=_od['odds'].get(it['id'])
+        if o and o.get('n',0)>=6: it['odds']=dict(o,near=_od.get('near_points'))
+except Exception as e: print('WARN research/bands/odds.json:',e)
 
 # ---- live track record: months scored at the time (not reconstructed), and the price change since
 LIVEKEY={'GOLD':'gold_usd','NIFTY50':'nifty','BTC':'btc_usd','CMD_SILVER':'silver_usd','CMD_BRENT':'brent_usd','CMD_COPPER':'copper_usd_t'}

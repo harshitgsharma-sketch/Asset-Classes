@@ -289,6 +289,7 @@ function openDrawer(id){
     i.action?dsec('',`<div class="dact"><span>Model's action</span>${esc(i.action)}</div>`,'plain'):'',
     i.provisional?dsec('Between monthly runs',provLine(i)):'',
     i.why&&i.why.top&&i.why.top.length?dsec(`Why it moved, ${esc(monthOf(i.why.from))} → ${esc(monthOf(i.why.to))}`,whyLine(i.why)):'',
+    i.odds&&i.odds.up_pct!=null?dsec('History at similar scores (shadow)',oddsLine(i.odds)):'',
     '',   // staged-entry plans lived on the My portfolio tab, now removed
     i.score!=null?dsec('Signal',`<div class="dsig"><b>${i.conv}</b><span class="cbar" style="width:140px;height:8px"><i style="width:${i.conv}%;background:${i.side==='buy'?'var(--b2)':'var(--b6)'}"></i></span><span>${convWord(i.conv)} ${i.side} signal</span></div>
       <div class="mstats">${stat('Drivers agreeing',i.bkN?`${i.agreeN} of ${i.bkN}`:'—',i.bkN?'point the same way':'single score')}${stat('Momentum',i.d1!=null?`${i.d1>0?'+':''}${i.d1} / ${i.d3>0?'+':''}${i.d3}`:'—',i.d1!=null?'1 month / 3 months':'one month of history')}${stat('From high',DD?(DD.now>-0.0005?'At high':pct(DD.now)):'—',DD?(DD.now<=-0.0005?ddWord(DD):'10-year window'):'no price history')}${stat('Confidence',TIERNAME[i.tier],`weight ×${CW[i.tier]}`)}</div>`):'',
@@ -736,6 +737,9 @@ function whyLine(w){if(!w||!w.top||!w.top.length)return '';const sg=v=>(v>0?'+':
 function provLine(i,compact){const p=i.provisional;if(!p||p.score==null)return '';const d=p.score-i.score,moved=p.band!==i.band;
   const when=p.at?new Date(p.at).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'today';
   return `<div class="prov${moved?' moved':''}" title="Same model and inputs as the monthly run, with the price-driven indicators moved to today's prices. The official score changes on the next monthly run."><span>At today's prices</span> <b>${p.score.toFixed(1)}</b> ${chip(p.score)} <span class="tag">${d>0?'+':''}${d.toFixed(1)} vs official${compact?'':` · prices ${when}`}${moved?' · <b>band would change</b>':''}</span></div>`}
+/* Shadow (board upgrade C7): what followed similar scores in this reading's own rebuilt history. Not a forecast. */
+function oddsLine(o){const sg=v=>(v>0?'+':'')+v;
+  return `<div style="white-space:normal">${o.n} months (${o.episodes} separate stretch${o.episodes>1?'es':''}, ${esc(o.from)} to ${esc(o.to)}) scored within ${o.near} points of ${o.score}: up after 12 months <b>${o.up_pct}%</b> of the time, median <b>${sg(o.median_pct)}%</b>. All months: up ${o.base_up_pct}%, median ${sg(o.base_median_pct)}%.</div><div class="tag" style="white-space:normal">Proposed evidence zone: <b>${esc(o.zone)}</b>. History, not a forecast; shadow only, the live bands are unchanged. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/bands/README.md" target="_blank" rel="noopener">Method</a></div>`}
 /* Rupee terms: the unit an Indian buyer pays in, and how much of a move came from the rupee itself */
 const OZ=31.1035;
 const INR_UNIT={gold_usd:[10/OZ,'₹/10 g'],silver_usd:[1000/OZ,'₹/kg'],brent_usd:[1,'₹/bbl'],copper_usd_t:[1,'₹/t'],btc_usd:[1e-5,'₹ lakh']};
