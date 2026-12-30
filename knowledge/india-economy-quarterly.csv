@@ -1,0 +1,95 @@
+indicator,quarter,value,source,url,note
+gdp,FY26Q3,7.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20February%202026.pdf,
+gdp,FY26Q4,7.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20June%202026.pdf,
+gdp,FY27Q1,7.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERSept2026.pdf,
+gdp,FY27Q2,7.9,MoSPI GDP release 30-Nov-2026 (board input log),models/nifty-inputs-monthly.csv,Q3 FY27 GDP is due end-Feb 2027
+cpi,FY26Q3,0.76,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20February%202026.pdf,"Avg of Oct 0.25 (Oct-25 review), Nov 0.71 (MoSPI), Dec 1.33 (Feb-26 review)"
+cpi,FY26Q4,3.12,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20April%202026.pdf,"Avg of Jan 2.75, Feb 3.21, Mar 3.4 (new 2024 base from Jan)"
+cpi,FY27Q1,3.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MER_July_2026.pdf,Quarter average
+cpi,FY27Q2,4.94,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,Quarter average
+cpi,FY27Q3,6.13,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,Avg of Oct 6.09 and Nov 6.17 (MoSPI 14-Dec)
+iip,FY26Q3,4.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+iip,FY26Q4,3.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+iip,FY27Q1,6.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+iip,FY27Q2,7.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,Jul-Aug only
+core,FY26Q3,3.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+core,FY26Q4,3.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+core,FY27Q1,3.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+core,FY27Q2,6.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+core,FY27Q3,10.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only
+credit,FY26Q3,11.5,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,"Dec-2025, approximate"
+credit,FY26Q4,17.1,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20April%202026.pdf,31-Mar-2026
+credit,FY27Q1,16.6,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,"Jun-2026, approximate"
+credit,FY27Q2,21.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,30-Sep-2026
+credit,FY27Q3,19.3,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,15-Nov-2026 (RBI weekly statistics)
+exports,FY26Q3,3.2,Commerce ministry monthly trade releases (check),https://commerce.gov.in/trade-statistics/,"Avg of Oct -11.8, Nov +19.4, Dec +1.9 (2025); not from the review, check"
+exports,FY26Q4,-2.5,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/File_MER%20March%202026%20%281%29.pdf,"Avg of Jan +0.6 (Feb-26), Feb -0.8 (Mar-26), Mar -7.4 (Apr-26)"
+exports,FY27Q1,15.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20June%202026.pdf,"Avg of Apr 13.8 (May-26), May 18.0 (Jun-26), Jun 15.5 (Jul-26)"
+exports,FY27Q2,22.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,"Avg of Jul 19.6 (Aug-26), Aug 26.1 (Sep-26), Sep 23.1 (Oct-26)"
+exports,FY27Q3,45.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only
+gst,FY26Q3,3.8,GST monthly releases (check),https://tutorial.gst.gov.in/downloads/news/,"Avg of Oct 4.6, Nov 0.7, Dec 6.1 (2025); not from the review, check"
+gst,FY26Q4,8.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20February%202026.pdf,January
+gst,FY27Q1,8.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,Quarter
+gst,FY27Q2,15.1,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,Quarter
+gst,FY27Q3,22.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only
+fxcover,FY26Q3,11.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/FINAL_Monthly%20Economic%20Review%20October%202025.pdf,"7-Nov-2025, USD 687 bn"
+fxcover,FY26Q4,11.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/Monthly%20Economic%20Review%20April%202026.pdf,"10-Apr-2026, USD 700.9 bn"
+fxcover,FY27Q1,11.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MER%20May%202026.pdf,"8-May-2026, ~USD 697 bn"
+fxcover,FY27Q2,10.5,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MER-Aug-2026.pdf,"14-Aug-2026, USD 716.9 bn"
+fxcover,FY27Q3,10.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,"13-Nov-2026, USD 705.3 bn"
+inr,FY26Q3,1.4,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,88.8 → 90.0
+inr,FY26Q4,3.9,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,90.0 → 93.48
+inr,FY27Q1,1.3,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,93.48 → 94.67
+inr,FY27Q2,0.9,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,94.67 → 95.5
+inr,FY27Q3,-2.8,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,95.5 → 92.85 (to 24-Dec)
+gsec,FY26Q3,6.6,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,End-Dec 2025
+gsec,FY26Q4,7.05,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,End-Mar 2026
+gsec,FY27Q1,6.85,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,End-Jun 2026
+gsec,FY27Q2,7.15,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,End-Sep 2026
+gsec,FY27Q3,7.21,Board input log (models/nifty-inputs-monthly.csv),models/nifty-inputs-monthly.csv,Mid-Dec 2026
+eway,FY26Q3,19.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+eway,FY26Q4,15.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+eway,FY27Q1,12.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+eway,FY27Q2,7.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+eway,FY27Q3,23.1,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only
+pmim,FY26Q3,56.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmim,FY26Q4,55.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmim,FY27Q1,54.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmim,FY27Q2,53.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmim,FY27Q3,55.2,"HSBC/S&P Global final PMI, Oct 54.7 and Nov 55.7",https://www.pmi.spglobal.com/Public/Release/PressReleases,Avg of Oct and Nov
+pmis,FY26Q3,58.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmis,FY26Q4,58.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmis,FY27Q1,57.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmis,FY27Q2,54.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+pmis,FY27Q3,55.9,"HSBC/S&P Global final PMI, Oct 55.8 and Nov 56.0",https://www.pmi.spglobal.com/Public/Release/PressReleases,Avg of Oct and Nov
+power,FY26Q3,-0.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+power,FY26Q4,1.8,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+power,FY27Q1,8.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+power,FY27Q2,11.1,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+power,FY27Q3,21.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only (warm weather)
+fuel,FY26Q3,4.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+fuel,FY26Q4,5.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+fuel,FY27Q1,3.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+fuel,FY27Q2,7.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+fuel,FY27Q3,11.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,"October, diesel only"
+port,FY26Q3,13.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+port,FY26Q4,4.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+port,FY27Q1,6.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+port,FY27Q2,10.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+port,FY27Q3,22.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERnov2026.pdf,October only
+aircargo,FY26Q3,7.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+aircargo,FY26Q4,8.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+aircargo,FY27Q1,11.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+aircargo,FY27Q2,11.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,Jul-Aug only
+autourban,FY26Q3,19.0,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autourban,FY26Q4,22.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autourban,FY27Q1,15.3,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autourban,FY27Q2,23.1,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autorural,FY26Q3,20.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autorural,FY26Q4,23.9,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autorural,FY27Q1,14.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+autorural,FY27Q2,26.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+airpax,FY26Q3,1.7,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+airpax,FY26Q4,0.6,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+airpax,FY27Q1,1.2,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,
+airpax,FY27Q2,-5.4,DEA Monthly Economic Review,https://dea.gov.in/files/monthly_economic_report_documents/MERoct26.pdf,Jul-Aug only
