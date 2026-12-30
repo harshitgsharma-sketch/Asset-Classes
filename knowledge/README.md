@@ -34,6 +34,15 @@ Notes from videos, articles and books that inform the Entry/Exit Board models. T
 | [ET Money: valuation dashboards, asset allocation and dip-buying](et-money-channel.md) | [ET Money (YouTube channel)](https://www.youtube.com/@ETMONEY) | 2026-12-06 | valuation, bubbles, valuation speed, asset allocation, dip-buying |
 | [Contra investing: Lalit Kumar Rathi on Investing With Upsurge, and the related videos](upsurge-contra-investing.md) | [Investing With Upsurge (YouTube)](https://www.youtube.com/watch?v=1bDaQqt0LI8) + 6 related videos | 2026-12-12 | contrarian, value traps, cycles, exits, IT |
 
+### Board reviews and summaries
+
+| Note | Source | Added | Tags |
+|---|---|---|---|
+| [Market legends council on the board, 23 Nov 2026](market-legends-council-2026-11-23.md) | `market-legends` skill | 2026-11-23 | council, asset allocation, review |
+| [Watchlist analysis and short-term value list, 23 Nov 2026](watchlist-analysis-2026-11.md) | Board model readings | 2026-11-23 | stocks, watchlist, short-term value |
+| [Monthly summary: November 2026](monthly-summary-2026-11.md) | Board, generated | 2026-11-19 | monthly, summary |
+| [Monthly summary: December 2026](monthly-summary-2026-12.md) | Board, generated | 2026-12-26 | monthly, summary |
+
 Decisions on what moves into the board are logged in [board-backlog.md](board-backlog.md).
 
 ## How ideas are triaged
