@@ -147,7 +147,8 @@ def run(keys=None, verbose=True):
                          "mcap_cr": num(row.get("mcap_cr")),
                          "indicators_live": f"{s['live']}/{s['n']}",
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','x') else ' '+d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
-                         "flags": " | ".join(flags)})
+                         "flags": " | ".join(flags),
+                         "source": next((str(x) for x in (row.get("source"), macro.get("source")) if isinstance(x, str) and x.strip()), "")})
             if verbose and month == df.month.max() and (not keys or sec["key"] in keys):
                 bstr = " ".join(f"{b}={s['buckets'][b]:.1f}" for b in ("V", "F", "T") if b in s["buckets"])
                 print(f"\n=== {sec['name']} ({sec['key']}, {fam['label']}) {month}: OSCILLATOR {s['osc']:.1f} -> {sig} | {bstr} | "

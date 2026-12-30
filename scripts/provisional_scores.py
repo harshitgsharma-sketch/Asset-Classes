@@ -33,6 +33,7 @@ def rescore_filled(mod, price_map, live):
     For each indicator: new = hand value (or derived value) + (derived at live price - derived at
     the run price). So a hand-sourced level is kept and only moved by the price change."""
     raw = pd.read_csv(mod.INPUTS, dtype={'month': str})
+    raw = getattr(mod, 'apply_official', lambda d: d)(raw)     # official feeds, when switched on (A3)
     have = raw[mod.COLS].notna().sum(axis=1) >= getattr(mod, 'MIN_INPUTS', 1)
     last = raw[have].index[-1]
     orig = mod.fill_derived(raw.copy()).loc[last]

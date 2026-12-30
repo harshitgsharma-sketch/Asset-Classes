@@ -135,8 +135,19 @@ def fill_derived(df):
     fill("i40", p/gold_inr_10g)
     return df
 
+def apply_official(df):
+    """Official feeds in place of hand research (models/official_inputs.py); a no-op unless switched on
+    in models/official/official-feeds.json."""
+    import os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    try:
+        import official_inputs
+    except ImportError:
+        return df
+    return official_inputs.apply_nifty(df)
+
 def load():
-    return fill_derived(pd.read_csv(INPUTS, dtype={"month": str}))
+    return fill_derived(apply_official(pd.read_csv(INPUTS, dtype={"month": str})))
 
 def cmd_score():
     df = load()
@@ -249,7 +260,7 @@ def cmd_trend():
     return g
 
 def cmd_sens():
-    base = pd.read_csv(INPUTS, dtype={"month": str}); i = base.index[-1]; p0 = base.loc[i, "nifty"]
+    base = apply_official(pd.read_csv(INPUTS, dtype={"month": str})); i = base.index[-1]; p0 = base.loc[i, "nifty"]
     print(f"Month-end score if Nifty closes at (latest {p0:,.0f}, other inputs fixed):")
     for f in [-0.05, -0.025, 0, 0.025, 0.05]:
         df = base.copy(); lvl = p0*(1+f); df.loc[i, "nifty"] = lvl

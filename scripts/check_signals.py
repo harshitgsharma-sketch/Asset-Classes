@@ -7,6 +7,8 @@ Action stops before its commit step, when the new build looks broken:
   - any score outside 1-100
   - the same reading id appears twice (a score log read across months)
   - a model's inputs date went backwards
+  - a scored input in the latest month has no source in models/provenance/ledger.csv, or a score
+    log's latest reading has no source text (scripts/audit_provenance.py; its warnings do not stop it)
 Standard library only.
 """
 import json, os, subprocess, sys
@@ -23,6 +25,21 @@ def previous():
         return json.loads(raw)
     except Exception:
         return None
+
+
+def provenance():
+    """Publishing stops when a scored input has no source. A crash of the audit itself is reported
+    but does not stop the daily data (the Tests workflow covers the audit)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    try:
+        import audit_provenance
+        res = audit_provenance.audit()
+    except Exception as e:
+        print(f'WARN provenance audit did not run: {type(e).__name__}: {e}')
+        return []
+    print(f"provenance: {len(res['fails'])} fail(s), {len(res['warns'])} warning(s) "
+          f"(research/provenance/audit.md)")
+    return ['provenance: ' + x for x in res['fails']]
 
 
 def main():
@@ -53,6 +70,7 @@ def main():
             a, b = m.get('asof'), (new.get('models') or {}).get(k, {}).get('asof')
             if a and b and b < a:
                 errs.append(f'model {k} inputs date went back from {a} to {b}')
+    errs += provenance()
     if errs:
         print('signals.json failed the sanity check; not publishing:')
         for e in errs:

@@ -1,0 +1,4 @@
+{
+ "about": "Board upgrade A3. When enabled, the model's hand-researched inputs listed in fields are replaced by the official feeds in models/official and models/nse-history (see models/official_inputs.py). Off until the shadow comparison in research/official-feeds/shadow.md is reviewed and approved.",
+ "nifty": {"enabled": false, "fields": ["eps_ttm", "i23", "i34", "i16", "fii_net_kcr", "mf_net_kcr", "i09"]}
+}

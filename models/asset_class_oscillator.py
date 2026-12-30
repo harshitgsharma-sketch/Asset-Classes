@@ -139,7 +139,8 @@ def run(keys=None, verbose=True):
                          "own_model_oscillator": osc, "own_model_signal": osc_band(osc) if osc is not None else None,
                          "indicators_live": s["live"], "coverage": round(s["coverage"], 2),
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','x') else ' '+d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
-                         "access": a.get("access", "")})
+                         "access": a.get("access", ""),
+                         "source": "" if pd.isna(row.get("source")) else str(row.get("source"))})
             if verbose and month == df.month.max() and (not keys or a["key"] in keys):
                 print(f"\n=== {a['name']} ({a['key']}) {month}: VALUATION {s['score']:.1f} -> {val_band(s['score'])} | "
                       f"{tilt(s['score'])} | live {s['live']}, weight coverage {s['coverage']:.0%}"

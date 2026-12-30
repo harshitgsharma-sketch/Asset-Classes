@@ -148,7 +148,8 @@ def run(keys=None, verbose=True):
                    "filter": None if s["F"] is None else round(s["F"], 1), "yield_pct": y,
                    "veto": s["veto"] or "", "coverage": round(s["coverage"], 2), "indicators_live": s["live"],
                    "drivers": "; ".join(f"{d['id']} {d['value']} {d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
-                   "access": inst["access"], "tax": inst["tax"]}
+                   "access": inst["access"], "tax": inst["tax"],
+                   "source": str(row.get("source") or "") if not pd.isna(row.get("source")) else ""}
             rows.append(rec)
             if month == df.month.max():
                 latest[inst["key"]] = (inst, s, rec)
