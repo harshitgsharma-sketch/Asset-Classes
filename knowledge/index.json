@@ -359,6 +359,23 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "universa-spitznagel-tail-hedging",
+      "title": "Universa and Mark Spitznagel: Bernoulli, the volatility tax and safe havens",
+      "file": "universa-spitznagel-tail-hedging.md",
+      "source": "Desk research + our back-test on NSE, gold and FRED data",
+      "source_url": "",
+      "added": "2026-12-30",
+      "tags": [
+        "tail risk",
+        "safe haven",
+        "volatility tax",
+        "gold",
+        "G-secs",
+        "back-test"
+      ],
+      "pinned": false
     }
   ]
 }

@@ -2,11 +2,12 @@
 
 Every actionable idea from the knowledge notes, and what was decided for the Entry/Exit Board. Rules are in the [knowledge README](README.md#how-ideas-are-triaged). Newest week first.
 
-**Open candidates:** 15 · **Built:** 6 (1 flag, 3 scored, 2 display), plus 5 lab tools (display only, #74–#77, #79) · **Checked against data:** 4, plus 10 lab tests
+**Open candidates:** 16 · **Built:** 6 (1 flag, 3 scored, 2 display), plus 5 lab tools (display only, #74–#77, #79) · **Checked against data:** 5, plus 10 lab tests
 
 **Next to build, in order:**
-1. #17b, thematic NFOs by theme. Needs scheme-level launch data.
-2. #11, sector growth vs nominal GDP. Needs sector revenue aggregates.
+1. #82, covered-call crash stress line in the carry model. Display only, no new data needed.
+2. #17b, thematic NFOs by theme. Needs scheme-level launch data.
+3. #11, sector growth vs nominal GDP. Needs sector revenue aggregates.
 
 Everything else is blocked on data.
 
@@ -44,6 +45,16 @@ Not new signals: trust, readability, evidence and usefulness. Ten upgrades in fo
 | Parabolic move (70%+ above the 150-day EMA) | 2026-11-22 | `scripts/fetch_parabolic.py`, run daily by the refresh Action (started from `fetch_prices.py`), writes `data/parabolic.json`. 97 assets: gold, silver, Brent, copper, Bitcoin, Nifty 50, 13 Nifty sector indices, the Nifty 50 stocks, 19 global indices, 7 listed REITs and InvITs. Shown in each item's panel and on the Alerts tab, with a back-test card. **Does not change any score.** | Back-test on ~10 years of daily prices: 12 episodes in 7 assets (mostly Bitcoin and Indian stocks in 2020–21; never an equity index). Prices were usually *higher* afterwards: median +16% after 3 months, +60% after 6, +80% after 12; lower in 17%, 25% and 36% of cases. Silver in January 2026 was the clean hit (−38% in 6 months). Verdict: a late-stage volatility warning, not a sell signal, so it stays a flag. Revisit if it is ever combined with a valuation score above 65. |
 
 No Yahoo history for Nifty Private Bank, Midcap 150, Smallcap 250, Midcap Select, CPSE and Defence, the factor indices, CSI 300, MOEX, Tadawul and WIG20, so these have no flag yet.
+
+## Research batch, 2026-12-30: [Universa and Mark Spitznagel: Bernoulli, the volatility tax and safe havens](universa-spitznagel-tail-hedging.md)
+
+| # | Idea | Decision | Where it would go | Why / blocker |
+|---|---|---|---|---|
+| 80 | **Show compounded expected return:** next to each expected return, show the CAGR after the volatility tax (≈ average − ½ × variance) | **Board: candidate (display only)** | Asset-class model, next to the implied-return columns (`imp_*_v`); size rotation panel | 2005–26: the volatility tax was 2.4 pp/yr for the Nifty 50, 4.0 for Midcap 150, 4.8 for Smallcap 250, 1.7 for gold and 0.2 for G-secs. Smallcaps had the higher *average* return than midcaps but the lower CAGR. Blocker: a volatility figure for every asset in the model (silver, REITs, property and credit have no long monthly history here yet), and a check on whether `imp_*_v` are already compounded. |
+| 81 | **Judge diversifiers by the whole portfolio's CAGR, not by their own return or the volatility they cut** | **Checked against data: already covered** | — | `research/safe-haven/safe_haven_backtest.py`. Gold, G-secs and cash all rose in the four Nifty crashes deeper than 15% (2008, 2011, 2015–16, 2020) and cut max drawdown from −55% to about −40% at a 20% weight. But none raised CAGR through crash payoff alone: gold cut to cash's average return did what cash did (−0.33 vs −0.34 pp at 10%). Real gold added +0.63 pp at 10% only because INR gold outperformed the Nifty (14.3% vs 13.6%), and the mix beat Nifty in just 56% of 5-year windows. So gold's role rests on its own expected return, which the gold oscillator and the Nifty-to-gold ratio (#28) already score. |
+| 82 | **Covered calls keep the whole crash:** a covered call is economically a short put; it keeps the full downside less ~1–2% premium and caps the rebound | **Board: build (display only)** | Carry model info columns (beside the existing 1-SD down-month line): the worst Nifty months since 2005 (Oct 2008 −26%, Mar 2020 −23%) net of premium, and the capped return in the best rebound months | Small change from data already in `models/nse-history/nifty50_monthly.csv`. Makes the tail visible when the score says "write calls on the whole core holding". |
+| 83 | **Buy tail insurance:** a small sleeve of far out-of-the-money Nifty puts, Universa-style | **Knowledge only** | — | Universa's results depend on specialist execution and are disputed (the 2020 return was measured on "required capital"; CalPERS left in 2020). Rolling puts for years costs money, needs F&O access and is out of the board's scope (valuation-led allocation, 5-year horizon). |
+| 84 | **Size positions so that no single loss ends the game** (Bernoulli's merchant) | **Already covered** | BTC model: cap = min(band cap, loss budget ÷ stress drawdown) | No change. Could be extended to other volatile sleeves (small caps, silver) if the board ever gives position sizes. |
 
 ## Research batch, 2026-12-13: [Board lab: ten ideas tested before they were built](board-lab-research-2026-12.md)
 
