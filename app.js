@@ -493,6 +493,17 @@ function econSection(){const E=DATA.economy;if(!E||!E.trend||!E.trend.length)ret
 function viewEconomy(){const body=econSection();
   return `<div class="tabhead"><div><h1 class="tabt">Indian economy</h1><p class="tabs">How strong the Indian economy is, quarter by quarter: 10 macro and 10 micro indicators on a 0–100 health scale (100 = strong). A separate scale from the board's buy and sell bands.</p></div></div>
   <div class="tabbody">${body||'<p class="hint">No economy data in this build.</p>'}</div>`}
+/* ---------- Snapshot: the 2027 test, fixed in advance (research/preregistration-2027). ---------- */
+function preregCard(){const P=DATA.prereg;if(!P||!P.hypotheses)return '';
+  const st=v=>{const w=String(v||'').toLowerCase();return w.startsWith('pass')?['Passed','var(--b1)']:w.startsWith('fail')?['Failed','var(--b6)']:['Waiting','var(--line-2)']};
+  const F=P.freeze||{},bad=(F.unexplained||[]).length,C=P.cohort;
+  const fd=d=>{try{return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}catch(e){return d}};
+  const rows=P.hypotheses.map(h=>{const [w,c]=st(h.verdict);return `<li class="prh"><span class="prs" style="border-color:${c}">${w}</span><span><b>${esc(h.id)} · ${esc(h.name)}</b><span class="tag" style="white-space:normal;display:block">${esc(h.verdict||'')}</span></span></li>`}).join('');
+  const coh=C?`<p class="tag" style="white-space:normal;margin:10px 0 0">Interim, not a verdict: the ${esc(new Date(C.month+'-01T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'}))} cohort (${C.n} readings frozen ${esc(fd(C.frozen))}) so far shows a rank correlation of ${C.rank_corr>0?'+':''}${C.rank_corr} between score and return. A pass needs it at −0.10 or lower; a month in, it means little.</p>`:'';
+  return `<section class="card" style="margin-top:14px"><h2>The 2027 test, fixed in advance</h2>
+  <p class="hint" style="white-space:normal">The rules, engines and pass/fail lines were frozen on ${esc(fd(P.frozen))} (fingerprint <code>${esc((P.hash||'').slice(0,12))}</code>). ${bad?`<b>${bad} rule file${bad>1?'s':''} changed without a recorded amendment.</b>`:`No unrecorded changes since${F.amendments?` (${F.amendments} recorded amendment${F.amendments>1?'s':''})`:''}.`} Checked ${esc(fd(P.updated))}.</p>
+  <ul class="prl">${rows}</ul>${coh}
+  <p class="tag" style="margin:8px 0 0"><a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/preregistration-2027/scoreboard.md" target="_blank" rel="noopener">Full scoreboard</a> · <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/preregistration-2027/README.md" target="_blank" rel="noopener">The hypotheses and how they are graded</a></p></section>`}
 /* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
 const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
 function hlRow(i){const p=i.prev3,d=p&&p.score!=null?i.score-p.score:null;
@@ -516,6 +527,7 @@ function ovSnapshot(){OV_DRAW=[];
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
   </div>
   ${changesCard(i=>TABS.india.scope(i)&&i.model!=='stocks')}
+  ${preregCard()}
   <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
   <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income, real estate and the <a href="#economy">Indian economy</a> are on their own tabs.</p>`;
 }

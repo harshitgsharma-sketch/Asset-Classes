@@ -397,7 +397,17 @@ try:
     sys.path.insert(0,os.path.join(ROOT,'scripts')); import india_economy; economy=india_economy.build(ROOT)
 except Exception as e: print('WARN india economy:',e)
 
-out={'economy':economy,'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
+# ---- 2027 pre-registration: verdicts, freeze status and the latest cohort (research/preregistration-2027). Display only.
+prereg=None
+try:
+    PR=os.path.join(ROOT,'research','preregistration-2027')
+    sb=json.load(open(os.path.join(PR,'scoreboard.json'))); man=json.load(open(os.path.join(PR,'manifest.json')))
+    prereg={'updated':sb.get('updated'),'hash':man.get('combined_sha256'),'frozen':man.get('frozen'),'freeze':sb.get('freeze'),
+            'hypotheses':[{'id':h['id'],'name':h['name'],'pass':h.get('pass'),'verdict':(sb.get('verdicts') or {}).get(h['id'])} for h in man.get('hypotheses',[])],
+            'cohort':(sb.get('cohorts') or [None])[-1],'cohorts':len(sb.get('cohorts') or []),'challenger_months':len((sb.get('challenger_ledger') or {}).get('months') or [])}
+except Exception as e: print('WARN prereg:',e)
+
+out={'prereg':prereg,'economy':economy,'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
 os.makedirs(os.path.join(ROOT,'data'),exist_ok=True)
 json.dump(out,open(os.path.join(ROOT,'data','signals.json'),'w'),separators=(',',':'),allow_nan=False)
 print('signals.json:',len(items),'items;',{k:v['asof'] for k,v in meta.items()})
