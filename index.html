@@ -25,14 +25,14 @@
   --ink:#0b0b0b; --ink-2:#52514e; --ink-3:#6b6a65;
   --b1:#1c5cab; --b2:#3987e5; --b3:#9ec5f4; --b4:#d3d2cc; --b5:#f0a09f; --b6:#c93a3a;
   --s1:#6250d6; --s2:#eb6834; --s3:#1baf7a; --s4:#b07a00; --s5:#d55181;
-  --accent:#0b0b0b; --focus:#2a78d6;
+  --accent:#0b0b0b; --focus:#2a78d6; --link:#1c5cab;
 }
 @media (prefers-color-scheme: dark){
   :root{color-scheme:dark;
   --bg:#121211; --surface:#1a1a19; --surface-2:#242422; --line:#2e2e2c; --line-2:#44443f;
   --ink:#f0efec; --ink-2:#c3c2b7; --ink-3:#9d9c94;
   --b1:#5598e7; --b2:#3987e5; --b3:#1c5cab; --b4:#55554f; --b5:#a84545; --b6:#e66767;
-  --s1:#9085e9; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --accent:#f0efec;}
+  --s1:#9085e9; --s2:#d95926; --s3:#199e70; --s4:#c98500; --s5:#d55181; --accent:#f0efec; --link:#8ab8f0;}
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif;font-feature-settings:"tnum" 1,"cv11" 1}
@@ -114,13 +114,13 @@ td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
 .kbody{max-width:none;min-width:0}
 .kbody h1{font-size:22px;margin:0 0 10px;letter-spacing:-.01em}
 .kbody h3{font-size:14px;margin:16px 0 4px;color:var(--ink)}
-.kbody a{color:var(--focus)}
+.kbody a{color:var(--link)}
 .kbody blockquote{margin:12px 0;padding:8px 12px;border-left:3px solid var(--line-2);background:var(--surface-2);border-radius:4px}
 .kbody blockquote p{margin:0}
 .kbody table{display:block;overflow-x:auto;margin:8px 0}
 .kbody code{font-size:12px;background:var(--surface-2);padding:1px 4px;border-radius:3px}
 .toggle{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-2);border-radius:14px;padding:3px 10px;font-size:12px;cursor:pointer;background:var(--surface)}
-.toggle.off{opacity:.45}
+.toggle.off{opacity:.55;text-decoration:line-through}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin:6px 0}
 .pill{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid var(--line-2);color:var(--ink-2)}
 .pill.on{background:#0ca30c22;border-color:#0ca30c;color:var(--ink)}
@@ -148,6 +148,7 @@ td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:8px;background:var(--surface);padding:6px 10px;z-index:99}
 .dot:focus{outline:none}.dot:focus circle:last-of-type{stroke:var(--focus);stroke-width:3}
 @media (prefers-reduced-motion: reduce){.drawer{transition:none}}
+@media (prefers-color-scheme: dark){.sbar i{color:#0b0b0b!important}}
 th .btn{border:0;background:none;padding:0;font-size:12px;color:var(--ink-2);font-weight:600;text-decoration:underline dotted}
 .drawer .tag{white-space:normal}
 td.nw{white-space:nowrap}
@@ -193,12 +194,12 @@ nav .navx{margin-left:auto;display:flex;gap:2px}nav .navx a{font-size:12px;color
 .at .mix{height:6px;margin-top:6px}
 .hero{border-top:4px solid var(--line-2)}.herorow{display:flex;align-items:flex-end;gap:14px;margin:6px 0 2px}
 .bk{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.bk div{border-radius:6px;padding:5px 9px;display:flex;flex-direction:column;min-width:78px}
-.bk span{font-size:12px;color:var(--ink-2)}.bk b{font-size:16px}
+.bk span{font-size:12px;color:var(--ink);opacity:.86}.bk b{font-size:16px}
 .cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:6px}.heat.sm{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:4px}
 .ht{border:1px solid var(--line);border-left-width:4px;border-radius:6px;padding:7px 8px;cursor:pointer;min-width:0}
 .ht:hover{outline:2px solid var(--ink-3)}.htn{font-size:12px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hts{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.hts b{font-size:18px}.hts span{font-size:12px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hts{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.hts b{font-size:18px}.hts span{font-size:12px;color:var(--ink);opacity:.86;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .heat.sm .hts b{font-size:16px}
 .tscroll{overflow-x:auto}td.hc{text-align:right;font-variant-numeric:tabular-nums}
 table.st th .btn{white-space:nowrap}

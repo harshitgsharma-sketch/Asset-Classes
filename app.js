@@ -101,7 +101,7 @@ renderChrome();
 const tt=document.getElementById('tt');
 function showTT(e,html){tt.innerHTML=html;tt.style.display='block';const x=Math.min(e.clientX+14,innerWidth-300),y=Math.min(e.clientY+14,innerHeight-tt.offsetHeight-10);tt.style.left=x+'px';tt.style.top=y+'px'}
 function hideTT(){tt.style.display='none'}
-function chip(s){const b=bandOf(s);return `<span class="chip"><span class="sw" style="background:var(${b[3]})"></span>${b[0]}</span>`}
+function chip(s){const b=bandOf(s);return `<span class="chip"><span class="sw" aria-hidden="true" style="background:var(${b[3]})"></span>${b[0]}</span>`}
 function tierTag(t){const n={A:3,B:2,C:1}[t];return `<span class="conf" title="Confidence ${TIERS[t]}" aria-label="Confidence ${TIERNAME[t]}">${[0,1,2].map(k=>`<i class="${k<n?'':'o'}"></i>`).join('')}</span>`}
 
 function bindRows(root){root.querySelectorAll('[data-id]').forEach(el=>{el.onclick=()=>openDrawer(el.dataset.id);el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDrawer(el.dataset.id)}}})}
@@ -156,7 +156,7 @@ function viewTrends(){
   if(SERIES.length<SERIES_ALL.length&&!SERIES.some(([id])=>trendState.on[id]))SERIES.forEach(([id])=>trendState.on[id]=1);
   return `<div class="card" style="margin-bottom:14px"><h2>Oscillator history with entry/exit zones</h2>
   <p class="hint">Only gold, the Nifty 50, silver, Brent and Bitcoin have monthly history, and everything before Nov-2026 is reconstructed (about ±3 points), not live. Toggle series; hover for values.</p>
-  <div class="filters"><span id="stog">${SERIES.map(([id,c])=>`<span class="toggle ${trendState.on[id]?'':'off'}" data-id="${id}" style="margin-right:6px"><span class="sw" style="background:var(${c})"></span>${esc(byId[id].name)}</span>`).join('')}</span>
+  <div class="filters"><span id="stog">${SERIES.map(([id,c])=>`<button type="button" class="toggle ${trendState.on[id]?'':'off'}" data-sid="${id}" aria-pressed="${!!trendState.on[id]}" style="margin-right:6px"><span class="sw" aria-hidden="true" style="background:var(${c})"></span>${esc(byId[id].name)}</button>`).join('')}</span>
   <span class="seg" id="rseg"><button data-v="12">1 yr</button><button data-v="36">3 yr</button><button data-v="61">5 yr</button></span></div>
   <div id="tsvg"></div></div>`;
 }
@@ -185,7 +185,7 @@ function drawTrends(){
   ov.onmouseleave=()=>{xh.style.display='none';hideTT()};
 }
 function bindTrends(){
-  document.querySelectorAll('#stog .toggle').forEach(t=>t.onclick=()=>{trendState.on[t.dataset.id]^=1;t.classList.toggle('off');drawTrends()});
+  document.querySelectorAll('#stog .toggle').forEach(t=>t.onclick=()=>{trendState.on[t.dataset.sid]^=1;const on=!!trendState.on[t.dataset.sid];t.classList.toggle('off',!on);t.setAttribute('aria-pressed',on);drawTrends()});
   document.querySelectorAll('#rseg button').forEach(b=>{b.classList.toggle('on',+b.dataset.v===trendState.range);b.onclick=()=>{trendState.range=+b.dataset.v;bindTrends()}});
   drawTrends();
 }
@@ -402,7 +402,7 @@ function sortTable(key,cols,rows,def){const st=TSORT[key]||(TSORT[key]=def||{k:c
   return `<div class="tscroll"><table class="st" data-key="${key}"><thead><tr>${cols.map(c=>`<th scope="col"${mh(c)}${c.num?' style="text-align:right"':''}><button class="btn" data-k="${c.k}" aria-sort="${st.k===c.k?(st.dir>0?'ascending':'descending'):'none'}">${c.l}${st.k===c.k?(st.dir>0?' ▲':' ▼'):''}</button></th>`).join('')}</tr></thead><tbody>${r.map(i=>`<tr class="row" data-id="${i.id}" tabindex="0" style="display:table-row">${cols.map(c=>cellOf(c,i)).join('')}</tr>`).join('')}</tbody></table></div>`}
 function bindSort(root){root.querySelectorAll('table.st').forEach(t=>t.querySelectorAll('th .btn').forEach(b=>b.onclick=e=>{e.stopPropagation();const st=TSORT[t.dataset.key];st.dir=st.k===b.dataset.k?-st.dir:1;st.k=b.dataset.k;rerender()}))}
 const C={name:{k:'name',l:'Name',get:i=>i.name,fmt:i=>`<b>${esc(i.name)}</b>`},
-  score:{k:'score',l:'Score',num:1,get:i=>i.score,cell:i=>`<td class="hc sc" title="${bandOf(i.score)[0]}"><span class="sw" style="background:${bcol(i.score)}"></span><b>${i.score.toFixed(1)}</b></td>`},
+  score:{k:'score',l:'Score',num:1,get:i=>i.score,cell:i=>`<td class="hc sc" title="${bandOf(i.score)[0]}"><span class="sw" aria-hidden="true" style="background:${bcol(i.score)}"></span><b>${i.score.toFixed(1)}</b><span class="sr"> ${bandOf(i.score)[0]}</span></td>`},
   band:{k:'band',l:'Band',get:i=>i.score,fmt:i=>chip(i.score)},
   b:(k,l)=>({k:'b_'+k,l:l||k,num:1,get:i=>(i.buckets||{})[k],cell:i=>hc((i.buckets||{})[k])}),
   m:(k,l,num)=>({k:'m_'+k,l:l||k,num,get:i=>{const v=(i.meta||{})[k];return v===''?null:v}}),
@@ -512,7 +512,7 @@ function disagreeCard(){
     <div class="tscroll"><table class="st"><thead><tr><th>Asset class</th><th style="text-align:right">Valuation only</th><th style="text-align:right">Full model</th><th style="text-align:right">Gap</th><th class="mh">Why</th></tr></thead><tbody>
     ${rows.map(r=>`<tr${r.it?` class="row" data-id="${r.it.id}" tabindex="0" style="display:table-row"`:''}><td><b>${esc(shortName(r.a.name))}</b></td>${hc(r.a.score,`<b>${r.a.score.toFixed(0)}</b>`)}${hc(r.full,`<b>${Math.round(r.full)}</b>`)}<td style="text-align:right" class="nw"><b>${r.gap>0?'+':''}${r.gap.toFixed(0)}</b></td><td class="tag mh" style="white-space:normal">${esc(r.why)}</td></tr>`).join('')}</tbody></table></div></section>`}
 function btTable(by,H,noIQR){return `<table class="st"><thead><tr><th>Band that month</th><th style="text-align:right">Median return, next ${H} m</th><th style="text-align:right">Rose</th>${noIQR?'':'<th style="text-align:right" class="mh">Middle half</th>'}<th style="text-align:right">Months</th></tr></thead><tbody>
-  ${by.map(r=>{const b=BANDS[BIDX(r.band)];return `<tr><td class="nw"><span class="chip"><span class="sw" style="background:var(${b[3]})"></span>${r.band}</span></td>${r.n?`<td style="text-align:right"><b style="color:${r.median>=0?'var(--b1)':'var(--b6)'}">${fmtPct(r.median)}</b></td><td style="text-align:right">${pct(r.hit)}</td>${noIQR?'':`<td style="text-align:right" class="mh tag">${fmtPct(r.p25)} to ${fmtPct(r.p75)}</td>`}<td style="text-align:right">${r.n}${r.assets?` <span class="tag">· ${r.assets} asset${r.assets>1?'s':''}</span>`:''}</td>`:`<td colspan="${noIQR?3:4}" class="tag">no months in this band</td>`}</tr>`}).join('')}</tbody></table>`}
+  ${by.map(r=>{const b=BANDS[BIDX(r.band)];return `<tr><td class="nw"><span class="chip"><span class="sw" aria-hidden="true" style="background:var(${b[3]})"></span>${r.band}</span></td>${r.n?`<td style="text-align:right"><b style="color:${r.median>=0?'var(--b1)':'var(--b6)'}">${fmtPct(r.median)}</b></td><td style="text-align:right">${pct(r.hit)}</td>${noIQR?'':`<td style="text-align:right" class="mh tag">${fmtPct(r.p25)} to ${fmtPct(r.p75)}</td>`}<td style="text-align:right">${r.n}${r.assets?` <span class="tag">· ${r.assets} asset${r.assets>1?'s':''}</span>`:''}</td>`:`<td colspan="${noIQR?3:4}" class="tag">no months in this band</td>`}</tr>`}).join('')}</tbody></table>`}
 let btH='12';
 function backtestCard(){const B=DATA.backtest;if(!B||!B.by_band)return '';
   return `<section class="card" style="margin-bottom:14px"><div class="cardhead"><div><h2>Does the scale work? Price after each band</h2>
@@ -630,7 +630,7 @@ function signBars(id,rows,o={}){const el=document.getElementById(id);if(!el||el.
     if(bw>22||k%2===0)s+=`<text x="${(x+(bw-4)/2).toFixed(1)}" y="${H-6}" text-anchor="middle">${String(r[0]).slice(2)}</text>`});
   el.innerHTML=s+'</svg>'}
 const SZC={large:'var(--b1)',mid:'var(--s4)',small:'var(--s1)'};
-function splitBar(w,lbl){return `<div class="sbar" role="img" aria-label="${esc(lbl)}: large ${w[0]}%, mid ${w[1]}%, small ${w[2]}%">${['large','mid','small'].map((k,j)=>w[j]>0?`<i style="width:${w[j]}%;background:${SZC[k]}">${w[j]>=9?`${['Large','Mid','Small'][j]} ${Math.round(w[j])}%`:''}</i>`:'').join('')}</div>`}
+function splitBar(w,lbl){return `<div class="sbar" role="img" aria-label="${esc(lbl)}: large ${w[0]}%, mid ${w[1]}%, small ${w[2]}%">${['large','mid','small'].map((k,j)=>w[j]>0?`<i style="width:${w[j]}%;background:${SZC[k]}${k==='mid'?';color:#0b0b0b':''}">${w[j]>=9?`${['Large','Mid','Small'][j]} ${Math.round(w[j])}%`:''}</i>`:'').join('')}</div>`}
 /* Stocks vs bonds: earnings yield (1/PE) of each size segment against the 10-yr G-sec yield. */
 function erpCard(){
   const V=DATA.size_rotation&&DATA.size_rotation.valuation,g=byId.FI_GSEC_10Y,gy=g&&g.meta?+g.meta['Yield %']:null;
@@ -814,7 +814,7 @@ function linkFind(nm){const q=nm.trim().toLowerCase();if(!q)return null;
 function linkedBlock(i){const raw=(i.meta||{})['Linked to'];if(!raw)return '';
   const names=raw.split(/[;,]/).map(x=>x.trim()).filter(Boolean),found=names.map(n=>[n,linkFind(n)]);
   const shown=found.filter(([,x])=>x&&inBlue(x.score)),hidden=found.filter(([,x])=>x&&!inBlue(x.score)).length,plain=found.filter(([,x])=>!x).map(([n])=>n);
-  return `<div class="note" style="margin-top:8px"><b>In Indian equities:</b> ${shown.length?shown.map(([,x])=>`<a href="#" class="vlink" data-id="${esc(x.id)}"><span class="sw" style="background:${bcol(x.score)}"></span>${esc(shortName(x.name))} ${x.score.toFixed(0)}</a>`).join(' · '):'none in a blue band'}${hidden?` <span class="tag">+${hidden} not in a blue band</span>`:''}${plain.length?` <span class="tag">Also: ${esc(plain.join(', '))}</span>`:''}</div>`}
+  return `<div class="note" style="margin-top:8px"><b>In Indian equities:</b> ${shown.length?shown.map(([,x])=>`<a href="#" class="vlink" data-id="${esc(x.id)}"><span class="sw" aria-hidden="true" style="background:${bcol(x.score)}"></span>${esc(shortName(x.name))} ${x.score.toFixed(0)}<span class="sr"> ${bandOf(x.score)[0]}</span></a>`).join(' · '):'none in a blue band'}${hidden?` <span class="tag">+${hidden} not in a blue band</span>`:''}${plain.length?` <span class="tag">Also: ${esc(plain.join(', '))}</span>`:''}</div>`}
 function assetCard(i,wide){const P=i.parabolic;return `<section class="card hero" style="border-top-color:${bcol(i.score)}"><div class="cardhead"><h2>${esc(i.name)}</h2>${tierTag(i.tier)}</div>
   <div class="herorow"><div class="big">${i.score}</div><div>${chip(i.score)}<div class="tag">${esc(i.signal)}</div></div></div>${gauge(i.score,wide?420:280,true)}
   <div class="bk">${Object.entries(i.buckets||{}).filter(([k,v])=>v!=null).map(([k,v])=>`<div style="background:${tint(v,40)}"><span>${k==='Filter'?'Macro':k}</span><b>${Math.round(v)}</b></div>`).join('')}
@@ -942,7 +942,7 @@ function viewPortfolio(){
   ${plansCard()}
   <section class="card"><h2>Your mix by asset class</h2><p class="hint">Share of the weight you entered, coloured by the weighted score of what you hold there. The line below each bar is what the asset-class model suggests for that area.</p>
     ${mix.map(x=>`<div class="pmix"><div class="pmh"><b>${TABS[x.t].t}</b><span class="tag">${x.l.length} holding${x.l.length>1?'s':''}${x.sc!=null?` · score ${x.sc.toFixed(0)} ${bandOf(x.sc)[0]}`:''}</span><b>${tot?pct(x.wt/tot):'—'}</b></div>
-      <div class="ddbar" style="height:10px"><i style="width:${tot?100*x.wt/tot:0}%;background:${bcol(x.sc)}"></i></div>${tilts(x.t)?`<div class="tag" style="white-space:normal;margin-top:3px">${tilts(x.t)}</div>`:''}</div>`).join('')}</section>`}
+      <div class="ddbar" style="height:10px"><i style="width:${tot?100*x.wt/tot:0}%;background:${bcol(x.sc)}"></i></div><span class="sr">${bandOf(x.sc)[0]}</span>${tilts(x.t)?`<div class="tag" style="white-space:normal;margin-top:3px">${tilts(x.t)}</div>`:''}</div>`).join('')}</section>`}
 function bindPortfolio(m){
   m.querySelectorAll('.pw').forEach(x=>x.onchange=()=>{const v=parseFloat(x.value);if(isNaN(v)||v<=0)delete WEIGHTS[x.dataset.id];else WEIGHTS[x.dataset.id]=Math.min(100,v);saveWeights();route()});
   m.querySelectorAll('.prm').forEach(x=>x.onclick=()=>{HELD.delete(x.dataset.id);delete WEIGHTS[x.dataset.id];saveHeld();saveWeights();route()});
