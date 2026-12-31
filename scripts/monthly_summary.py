@@ -22,6 +22,17 @@ def mood_word(s):
     return 'fearful' if s < 35 else 'cautious' if s < 50 else 'confident' if s < 65 else 'greedy'
 
 
+STORY = 'https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/docs/story/09-what-it-says-today.md'
+
+
+def mood_story(s):
+    """One plain sentence for a first-time reader, before the numbers."""
+    return {'fearful': "The market feels nervous this month. That's often when bargains appear, so the cheap list below is worth a careful look.",
+            'cautious': "The market feels a little careful this month: some things are on sale, but there's no rush.",
+            'confident': 'The market feels calm and sure of itself this month, so bargains are fewer and patience matters.',
+            'greedy': "The market feels excited this month. That's often when prices run ahead of value, so the trim list below matters most."}[mood_word(s)]
+
+
 def headline(i):
     return i.get('score') is not None and (i['model'] != 'stocks' or (i.get('meta') or {}).get('Universe') == 'Nifty 50' or i.get('watch'))
 
@@ -56,6 +67,8 @@ def build(d):
     L = [f'# Monthly summary: {label}', '',
          f'Written by the board from the {core} model run. Not investment advice: the anchors are judgment-based, and the only back-tests are the in-sample checks on the Snapshot tab. [Open the board]({SITE})', '']
     L += ['## In one line', '']
+    if mood:
+        L += [mood_story(mood['score']) + f' New to the board? [Here is how to read this page]({STORY}).', '']
     one = []
     if mood:
         one.append(f"market mood **{mood['score']:.0f}/100 ({mood_word(mood['score'])})**")
