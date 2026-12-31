@@ -2,6 +2,7 @@
 
 A one-page dashboard over 13 entry/exit oscillators (about 600 readings; the site shows the live count) for an INR investor with a holding period of 5 years or less.
 Every model scores 1 (cheap, buy) to 100 (rich, sell): ≤20 Strong buy · 21–35 Buy · 36–50 Accumulate · 51–65 Hold · 66–80 Trim · >80 Exit.
+New to these words? See the [glossary](docs/glossary.md).
 
 Not investment advice. Cheap/rich anchors are judgment-based. The only back-test is an in-sample band check on the 13 readings with a 5-year score history (Snapshot tab, "Does the scale work?"); those scores were reconstructed after the fact, so it is a sanity check, not proof.
 

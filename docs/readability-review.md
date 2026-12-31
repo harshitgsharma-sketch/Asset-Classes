@@ -134,7 +134,7 @@ This chapter should be generated each month from the monthly summary, so the sto
 2. **Fix the dead `claude/` paths.** 79 references across 20 docs point to a folder that doesn't exist; they should point to `models/`. This is a find-and-replace job, but check `asset-mgmt-index.md` by hand, because it's the "read first" page.
 3. **Use one set of counts everywhere.** Engines (13), rooms (7 tabs), readings (~600). Say them once in the README and let the site compute the live reading count.
 4. **Bring the model index up to date.** `models/asset-mgmt-index.md` lists 6 models. Add Bitcoin, altcoins, commodities, fixed income, carry, factors and stocks, so it really is the map.
-5. **Add `docs/glossary.md`.** About 30 terms, each with a one-line plain meaning and a kid version where it helps. For example: *Oscillator: a score that swings between cheap and expensive, like a pendulum.* *Anchor: the price we call "very cheap" or "very expensive" for one clue.* *Provisional: today's-prices estimate, not official.* *Shadow: tested on the side, doesn't change scores yet.*
+5. **Add `docs/glossary.md`.** *(Done: [glossary](glossary.md).)* About 30 terms, each with a one-line plain meaning and a kid version where it helps. For example: *Oscillator: a score that swings between cheap and expensive, like a pendulum.* *Anchor: the price we call "very cheap" or "very expensive" for one clue.* *Provisional: today's-prices estimate, not official.* *Shadow: tested on the side, doesn't change scores yet.*
 
 ### Should do (makes the story flow)
 
