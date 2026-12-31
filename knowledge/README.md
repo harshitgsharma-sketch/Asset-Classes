@@ -74,4 +74,4 @@ Scores on the board are never changed silently: anything that moves a live score
 2. Add a row to the table above.
 3. Add an entry to `index.json` with the same `slug` (the file name without `.md`), `title`, `file`, `source`, `source_url`, `added` and `tags`. The site's Knowledge tab lists notes from this file, newest first.
 
-Changes in this folder are committed and pushed once a week by `scripts/weekly_knowledge_push.sh` (see the main README).
+Changes in this folder are committed and pushed once a week by `scripts/weekly_knowledge_push.sh` (see [how it works](../docs/how-it-works.md)).

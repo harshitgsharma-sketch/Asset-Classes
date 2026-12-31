@@ -130,7 +130,7 @@ This chapter should be generated each month from the monthly summary, so the sto
 
 ### Must do (fixes that remove confusion)
 
-1. **Rewrite the top of the README as a 30-second story.** Keep it to six lines: the question, the thermometer, the colour bands, a link to the live board, a link to this month's summary and a "Start here" link. Move everything from "How it stays current" down into a new `docs/how-it-works.md`. (There's a draft below.)
+1. **Rewrite the top of the README as a 30-second story.** *(Done; the old body is now [how it works](how-it-works.md).)* Keep it to six lines: the question, the thermometer, the colour bands, a link to the live board, a link to this month's summary and a "Start here" link. Move everything from "How it stays current" down into a new `docs/how-it-works.md`. (There's a draft below.)
 2. **Fix the dead `claude/` paths.** 79 references across 20 docs point to a folder that doesn't exist; they should point to `models/`. This is a find-and-replace job, but check `asset-mgmt-index.md` by hand, because it's the "read first" page.
 3. **Use one set of counts everywhere.** Engines (13), rooms (7 tabs), readings (~600). Say them once in the README and let the site compute the live reading count.
 4. **Bring the model index up to date.** `models/asset-mgmt-index.md` lists 6 models. Add Bitcoin, altcoins, commodities, fixed income, carry, factors and stocks, so it really is the map.
