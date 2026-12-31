@@ -378,3 +378,10 @@ try:
     subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'build_lab.py')], timeout=900)
 except Exception as e:
     print('board lab failed:', type(e).__name__, e)
+
+# Do-nothing benchmark (data/benchmark.json): public index levels for the local dashboard.
+try:
+    import subprocess, sys
+    subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'build_benchmark.py')], timeout=120)
+except Exception as e:
+    print('benchmark failed:', type(e).__name__, e)

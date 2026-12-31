@@ -376,6 +376,23 @@
         "back-test"
       ],
       "pinned": false
+    },
+    {
+      "slug": "making-money-in-the-age-of-ai",
+      "title": "Making money in the stock market in the age of AI: an independent assessment",
+      "file": "making-money-in-the-age-of-ai.md",
+      "source": "Desk research (S&P Global, Morningstar, SPIVA, press)",
+      "source_url": "",
+      "added": "2026-12-30",
+      "tags": [
+        "AI",
+        "capital cycle",
+        "concentration",
+        "alpha decay",
+        "Indian IT",
+        "scenarios"
+      ],
+      "pinned": false
     }
   ]
 }

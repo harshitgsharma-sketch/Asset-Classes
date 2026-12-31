@@ -17,6 +17,7 @@ Notes from videos, articles and books that inform the Entry/Exit Board models. T
 | [Contra and value investing: entry and exit points by sector](contra-value-entry-exit-2026-12.md) | Synthesis + our back-test on NSE sector valuations | 2026-12-12 | contrarian, value, entry, exit, back-test |
 | [Market legends: who they are and what they teach](market-legends.md) | `market-legends` skill (desk research) | 2026-12-22 | council, legends, cycles, risk, timing |
 | [Universa and Mark Spitznagel: Bernoulli, the volatility tax and safe havens](universa-spitznagel-tail-hedging.md) | Desk research + our back-test on NSE, gold and FRED data 2005–2026 | 2026-12-30 | tail risk, safe haven, volatility tax, gold, G-secs |
+| [Making money in the stock market in the age of AI](making-money-in-the-age-of-ai.md) | Desk research (S&P Global, Morningstar, SPIVA, press) | 2026-12-30 | AI, capital cycle, concentration, alpha decay, Indian IT |
 | [Board lab: ten ideas tested before they were built](board-lab-research-2026-12.md) | Our tests on NSE data 2005–2026 + finfluencer research | 2026-12-13 | calibration, analogs, outcome ranges, value traps, tax, claims |
 
 ### Video notes
