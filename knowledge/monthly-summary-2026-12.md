@@ -56,7 +56,7 @@ This month: market mood **33/100 (fearful)**; **24** readings changed band; **14
 - **Solana** (Crypto): 29.4, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **XRP** (Crypto): 29.8, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
-- **Ethereum** (Crypto): 32.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Ethereum** (Crypto): 32.9, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty Alpha Low-Volatility 30** (Indian equities): 33.5, Buy · Neutral
 
 Cheap, but timing or the macro filter argues against a lump sum.

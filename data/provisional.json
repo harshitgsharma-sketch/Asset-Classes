@@ -1,5 +1,5 @@
 {
- "prices_at": "2026-12-31T09:45:26+00:00",
+ "prices_at": "2026-12-31T09:53:51+00:00",
  "items": {
   "GOLD": {
    "month": "2026-12",
@@ -33,16 +33,16 @@
   "NIFTY50": {
    "month": "2026-12",
    "official_recomputed": 52.8,
-   "score": 52.6,
+   "score": 52.7,
    "buckets": {
-    "Valuation": 48.3,
-    "Timing": 66.0,
+    "Valuation": 48.4,
+    "Timing": 66.1,
     "Filter": 34.5
    },
    "prices": {
     "nifty": [
      25280.4,
-     25245.7
+     25265.25
     ],
     "gold_usd": [
      3646.7,
@@ -57,7 +57,7 @@
      88.89
     ]
    },
-   "indicators_moved": 12
+   "indicators_moved": 10
   },
   "BTC": {
    "month": "2026-12",
@@ -71,7 +71,7 @@
    "prices": {
     "btc_usd": [
      48975.6,
-     50823.0
+     50865.0
     ],
     "usdinr": [
      92.85,
