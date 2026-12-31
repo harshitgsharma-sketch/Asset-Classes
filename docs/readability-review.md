@@ -2,7 +2,7 @@
 
 *Review date: 31 Dec 2026. Scope: the public repo (README, `models/`, `knowledge/`, `research/`, `scripts/`, the site). `private/` was not reviewed.*
 
-> **Status (31 Dec 2026):** done: 1 (README), 2–4 (dead paths, counts, model index), 5 ([glossary](glossary.md)), 6 ([the story](story/README.md)), 7 (plain labels in [how it works](how-it-works.md)), 8 (READMEs for `data/`, `scripts/`, `research/`), 9 (flow diagram), 10 (Nifty IT worked example in [chapter 3](story/03-the-clues.md)). Still open: 11–15 (site card, trust badges, model cards, folder regrouping, monthly story line).
+> **Status (31 Dec 2026):** done: 11 (site card), 12 (trust stages in the [model index](../models/asset-mgmt-index.md#how-much-to-trust-each-engine)), 15 (plain opening line in the monthly summary), 1 (README), 2–4 (dead paths, counts, model index), 5 ([glossary](glossary.md)), 6 ([the story](story/README.md)), 7 (plain labels in [how it works](how-it-works.md)), 8 (READMEs for `data/`, `scripts/`, `research/`), 9 (flow diagram), 10 (Nifty IT worked example in [chapter 3](story/03-the-clues.md)). Still open: 13 (model cards) and 14 (folder regrouping, deliberately deferred).
 
 ---
 

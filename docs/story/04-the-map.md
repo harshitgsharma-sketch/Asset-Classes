@@ -16,7 +16,7 @@ About 600 readings, arranged in rooms. About 140 of them are headline readings, 
 | **Fixed income** | Seven kinds of bonds and deposits, from cash to long government bonds, plus low-risk "carry" ideas | 9 |
 | **Real estate** | 12 listed property and infrastructure trusts (REITs and InvITs), housing in 9 cities, and a rent-vs-buy calculator | 21 |
 
-Behind the rooms are **13 engines**, one for each family of investments. Each engine is a Python program in [`models/`](../../models/asset-mgmt-index.md) with its own clues, weights and design notes. They all use the same 1–100 scale and the same six bands, which is what makes the rooms comparable.
+Behind the rooms are **13 engines**, one for each family of investments. Each engine is a Python program in [`models/`](../../models/asset-mgmt-index.md) with its own clues, weights and design notes. They all use the same 1–100 scale and the same six bands, which is what makes the rooms comparable. The model index also says [how much to trust each engine](../../models/asset-mgmt-index.md#how-much-to-trust-each-engine).
 
 One engine, **asset classes**, sits above the others. It borrows their valuation readings to answer the big question: *if I have new money today, is it better in Indian shares, world shares, gold, bonds or property?*
 

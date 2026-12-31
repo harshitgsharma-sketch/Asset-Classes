@@ -2,6 +2,19 @@
 
 This project holds entry/exit oscillators for INR investors with a holding period of 5 years or less. All use the same engine: 1 = cheap/buy and 100 = rich/sell, with the bands ≤20 Strong buy · 21–35 Buy · 36–50 Accumulate · 51–65 Hold · 66–80 Trim · >80 Exit.
 
+## How much to trust each engine
+
+None of the 13 engines has a point-in-time back-test yet, so none is marked proven. They fall into two stages:
+
+| Stage | Engines | What it means |
+|---|---|---|
+| 🟡 **Partly tested** | Gold, Nifty 50, Bitcoin, top coins, commodities | Several years of score history rebuilt from repo inputs, and their clues have been through the [model court](../research/model-court/README.md). Few clues have earned their place so far (gold 0 of 18, Nifty 50 1 of 29). |
+| 🟠 **Indicative** | Sectors, global indices, asset classes, real assets, fixed income, carry, factors, stocks | Built in November 2026: one or two months of scores, judgment anchors, no back-test. Treat them as hints. |
+
+The bands may also matter more at the ends than in the middle: the [band evidence](../research/bands/README.md) found an edge only at 35 or below and above 65. For the plain-language version, see [chapter 8 of the story](../docs/story/08-what-we-dont-know.md).
+
+## The engines
+
 | Asset | Ask about | Playbook (follow exactly) | Engine | Inputs | Scenarios / config | Log | Design |
 |---|---|---|---|---|---|---|---|
 | Gold | gold score, update, buy/sell, trend, outlook | `models/gold-run-procedure.md` | `models/gold_oscillator.py` | `models/gold-inputs-monthly.csv` | `models/gold-scenarios.json` | `models/gold-score-log.csv` | `models/gold-valuation-model.md` |
