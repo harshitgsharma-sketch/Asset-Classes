@@ -11,6 +11,8 @@ The machinery that fetches data, builds the site's files, sends alerts and check
 | `build_lab.py` | The Lab tab, the forecast ledger and the sector playbook check |
 | `build_benchmark.py` | The do-nothing benchmark series |
 | `why_moved.py` | Splits each score change into the clues that caused it |
+| `preregister.py` | Froze the 2027 rules (SHA-256 manifest) and checks them: `check` fails on a rule change with no row in `research/preregistration-2027/AMENDMENTS.md` |
+| `scoreboard.py` | Monthly scoreboard for the 2027 test: the board's frozen calls and paper portfolio against doing nothing (daily, in the refresh Action) |
 | `score_ranges.py` | A range on each score if its anchors and weights were set a little differently (from each engine's `parts` column); called by `build_signals.py`, or run alone for `research/score-ranges/` |
 
 ## Check before publishing

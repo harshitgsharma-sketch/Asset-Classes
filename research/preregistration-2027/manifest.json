@@ -1,0 +1,90 @@
+{
+ "about": "Pre-registration of the 2027 live test (enhancement #1). Written once; never edit.",
+ "frozen": "2026-12-31",
+ "after_commit": "781d4930585c71be520211444b2d1a6ba42eb80d",
+ "files": {
+  "models/altcoin_oscillator.py": "ecb4e825298e5ea006f58f4bd153a15231baa4a8d167ff283e88f381af60fcfa",
+  "models/asset_class_oscillator.py": "96381562d6b3b430a17abcaae75196d46b3d4a38ae1b468aa8003eb07d46eef0",
+  "models/btc_oscillator.py": "843ca3a026e96fffb1794579cab5a528ccb64cb8305ec29ebe77ce51e4f3e2de",
+  "models/carry_oscillator.py": "da80c0143b1969dabaf56405d03eb702788c6c7e9b19edfae6d0b42d42a2e843",
+  "models/commodities_oscillator.py": "0fa3d15939c8d60c00b06b511e5ad1bae02fa22bc3b3c1019813cfe209b6c472",
+  "models/factor_oscillator.py": "0620e097c80119ff37f65ec743d5579433b0bee95cc2b45b5b56197f0b4bacf3",
+  "models/fixed_income_oscillator.py": "ca3abdab79a4e410b182d12886bbc61d20034ab6341a1e30fdd50d155b13e49e",
+  "models/global_oscillator.py": "aca8dfaebe4910b28c5391406e2f9ef28a22beb06a1a4237e5386d9e503d59d5",
+  "models/gold_oscillator.py": "fd148e2b0e1bf9e58473607f24b9b91c8a708e4346291c0e5b7c0b946b8494e7",
+  "models/nifty_oscillator.py": "26bd12094e6aab71f8091c0e1a8b1f6a3e44509d5076a3da4a5f9e47dad1ab6c",
+  "models/real_assets_oscillator.py": "0cd8a725b9b0e1ce5b7a65f7639b7d11543674686e03e1b9fa51e008208396ab",
+  "models/sector_oscillator.py": "86ffb46fa42475f3d75a02f6a522c7b28e3acc9163b8b6b440ca5d23f556898c",
+  "models/stock_oscillator.py": "0706661259c42d36987f99a8d0d3b211efdb0efe5ea74d8ed63b6ab1fdd53e31",
+  "models/official_inputs.py": "85db69a2f7213ada118a5994d03de58292fb4f50ba0f81b7d108957da6dc45cd",
+  "models/asset-classes-config.json": "63cab6920bec09953b54ba5a3c59d9b52ed08370fa5e0505462d7e5561a2f421",
+  "models/carry-config.json": "849e7155a7fc983aead660069374095a4f99f05946fd8b2213e50860329d389b",
+  "models/commodities-config.json": "11fea5a786f392f5560277ac9f8ea8e324f43d057983f389fe26475c72409e2c",
+  "models/fixed-income-config.json": "9825a218c3c6c77dfd21998c7b66860aef6ad7f9a03f898a716d5f34d3576d47",
+  "models/global-indices-config.json": "e4154112be07ca62bb8fef9f039eecb215a8c00066ddb67dee9f88915d7994a0",
+  "models/nifty-factors-config.json": "797eb139318c80bcdcfd4c39768c12b767e091ea872a3b387ee1dd7b752232cb",
+  "models/nifty-sectors-config.json": "7aa18be6b4a07f72c4e777048fba81c3a623e835ff8dae5902fc714b279a5b0b",
+  "models/nifty500-stocks-config.json": "987984beb0248a33923205243b372ce31a3b0d0e4b08868200be939a12d7b275",
+  "models/real-assets-config.json": "1bb3ce94185f191d91e9fd7da69357c282436181a198d11de37d1900d0efc4f2",
+  "scripts/paper_portfolio.py": "76198d9e346450766013551c803f2b1bb143e47501ea05c833eb6e0c32037e95",
+  "scripts/scoreboard.py": "d3dc14836f3e00d0674a7ff282042a144b1554e07f237e4251f10f19fb608890",
+  "scripts/research/challengers.py": "f1e22769e6ff72c151ef5c127fafc0c31f15ccbce4ac3bb21656bcbe6e9aada6",
+  "scripts/build_lab.py::ledger": "f16d64596585c4fd1511bee62a304ce0005c242be0662ceffd553e4016ec225e",
+  "scripts/build_lab.py::price_now": "e9569416e290c6f7174746ce75ddb5f08e53fc3037355dc78204519559aea918",
+  "scripts/build_lab.py::stated_odds": "0488504c76cf7afb73dc4dede51fe53caf7f5f17c776856f2d6872399b338b02"
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "name": "Scores rank what follows",
+   "claim": "Across the headline readings frozen in each 2027 monthly cohort of data/forecast-ledger.json, a lower score comes before a higher 12-month return.",
+   "measure": "Rank correlation between frozen score and 12-month return, per cohort (12 cohorts, Jan-Dec 2027), over all readings and separately over the Indian sector and size indices (one currency, one market).",
+   "pass": "Median cohort rank correlation -0.10 or lower, and negative in at least 8 of the 12 cohorts.",
+   "fail": "Median cohort rank correlation 0 or higher.",
+   "graded": "Jan-Dec 2028, as each cohort turns 12 months old."
+  },
+  {
+   "id": "H2",
+   "name": "The ends of the scale beat the other end",
+   "claim": "Readings frozen at 35 or below (Strong buy, Buy) do better over the next 12 months than readings frozen above 65 (Trim, Exit).",
+   "measure": "Median 12-month return of readings at 35 or below minus that of readings above 65, per 2027 cohort; and both against the median of all readings in the cohort (holding everything equally: the do-nothing).",
+   "pass": "The gap is positive in at least 8 of the 12 cohorts, and the pooled median gap is positive.",
+   "fail": "The pooled median gap is zero or negative.",
+   "graded": "Jan-Dec 2028."
+  },
+  {
+   "id": "H3",
+   "name": "Following the bands beats doing nothing, after costs and tax",
+   "claim": "The paper portfolio (scripts/paper_portfolio.py: Nifty 50, gold and debt sleeves sized by the bands, Rs 10,000 a month from Jan 2027) ends ahead of a 70:30 equity:debt mix rebalanced each April, with the same money on the same dates.",
+   "measure": "After-tax XIRR and worst fall (time-weighted), Jan 2027 to Dec 2029. Also shown: a Nifty 50 SIP and an 80:20 equity:gold mix.",
+   "pass": "After-tax XIRR at or above the 70:30 mix and a smaller worst fall.",
+   "fail": "After-tax XIRR more than 1 point a year below the 70:30 mix.",
+   "graded": "Shown monthly; judged after Dec 2029 (36 months)."
+  },
+  {
+   "id": "H4",
+   "name": "Stated odds are better than the base rate",
+   "claim": "The chance of a 10% fall within 12 months that the board states for each band (p_fall10_12m in the ledger) is better calibrated than one flat base rate.",
+   "measure": "Brier score of the stated odds against the Brier score of the cohort's own base rate, 2027 cohorts pooled.",
+   "pass": "Stated-odds Brier score lower than the base-rate Brier score.",
+   "fail": "Higher or equal.",
+   "graded": "Jan-Dec 2028."
+  },
+  {
+   "id": "H5",
+   "name": "The challenger contest",
+   "claim": "research/challengers/ledger.csv: a walk-forward challenger replaces its live engine only if it ranks the next 12 months better than live in both halves of 24 ledger months.",
+   "measure": "Rank correlation of ledger scores with the following 12-month return, challenger against live, per reading.",
+   "pass": "Better in both halves: proposed for promotion (owner decides).",
+   "fail": "Otherwise the live engine stays.",
+   "graded": "From Dec 2028 (24 months of ledger, 12 of them graded) onward."
+  }
+ ],
+ "not_allowed": [
+  "Changing an anchor, weight, band line or engine rule without an amendment row naming the file, the date and the reason.",
+  "Dropping, re-ordering or re-wording a hypothesis, or moving its pass or fail line.",
+  "Editing a frozen ledger entry (forecast ledger, paper portfolio live record, challenger ledger): all three are append-only.",
+  "Re-running 2027 with amended rules and reporting that instead of the frozen record. Amended rules are scored in shadow next to it."
+ ],
+ "combined_sha256": "0a30bf70d1b3bfb6ba93c80f695eb6fb766cdb72d6d8908d4361955f377280fd"
+}

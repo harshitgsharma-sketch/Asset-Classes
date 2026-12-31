@@ -4,6 +4,7 @@ Back-tests, experiments and reports. **Nothing here changes a live score** unles
 
 | Folder | The question | Status |
 |---|---|---|
+| [`preregistration-2027/`](preregistration-2027/README.md) | What exactly does the board claim for 2027, and does it beat doing nothing? | Rules frozen 31 Dec 2026 (SHA-256); monthly [scoreboard](preregistration-2027/scoreboard.md) |
 | [`model-court/`](model-court/README.md) | Did each clue actually predict what followed? | Shadow: proposes weights, changes nothing |
 | [`bands/`](bands/README.md) | Where on the 1–100 scale does history show an edge? | Shadow: shown in each reading's panel |
 | [`score-ranges/`](score-ranges/README.md) | How much would each score move if its cheap/rich lines and weights were set a little differently? | Shadow: shown in each reading's panel, refreshed daily |

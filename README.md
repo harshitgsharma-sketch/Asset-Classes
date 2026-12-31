@@ -32,6 +32,7 @@ Not blindly, and the board says so itself.
 - **Every number has a source.** If one doesn't, the board refuses to publish.
 - **It writes its guesses down.** Each month's readings are frozen and graded 1 and 3 years later.
 - **Each clue is put on trial.** Clues that failed to predict what happened next are flagged.
+- **Its 2027 test was fixed in advance.** On 31 Dec 2026 the rules were frozen with a hash, and five claims were written down with their pass and fail lines. A [monthly scoreboard](research/preregistration-2027/scoreboard.md) compares the board with doing nothing. [The pre-registration](research/preregistration-2027/README.md)
 - **But it is young.** The "cheap" and "pricey" lines are informed judgment. Score history before Nov 2026 was rebuilt after the fact. Several models are marked *indicative*: they have a short history and no back-test yet.
 
 *Not investment advice.*

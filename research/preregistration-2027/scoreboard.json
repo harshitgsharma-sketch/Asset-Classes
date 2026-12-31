@@ -1,0 +1,45 @@
+{
+ "about": "Scoreboard for the 2027 pre-registration (scripts/scoreboard.py). Display only.",
+ "updated": "2026-12-31",
+ "freeze": {
+  "changed": [],
+  "added": [],
+  "removed": [],
+  "unexplained": [],
+  "hypotheses_changed": false,
+  "amendments": 0
+ },
+ "verdicts": {
+  "H1": "waiting: 0 of 12 cohorts graded (first due Jan 2028)",
+  "H2": "waiting: 0 of 12 cohorts graded (first due Jan 2028)",
+  "H4": "waiting: 0 of 12 cohorts graded (first due Jan 2028)",
+  "H3": "waiting: the paper portfolio starts with the January 2027 scores",
+  "H5": "contest from Dec 2028 (24 ledger months)"
+ },
+ "portfolio": null,
+ "cohorts": [
+  {
+   "month": "2026-12",
+   "frozen": "2026-12-12",
+   "n": 54,
+   "graded": false,
+   "in_test": false,
+   "rank_corr": 0.231,
+   "rank_corr_sectors": 0.336,
+   "n_cheap": 12,
+   "n_rich": 9,
+   "med_cheap": 0.0197,
+   "med_rich": 0.0296,
+   "med_all": 0.008,
+   "gap": -0.0099
+  }
+ ],
+ "challenger_ledger": {
+  "rows": 14,
+  "months": [
+   "2026-11",
+   "2026-12"
+  ],
+  "readings": 14
+ }
+}
