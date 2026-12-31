@@ -1,5 +1,20 @@
 # Real-Assets Model (INR investor) — Design (v1, indicative, built 21-Nov-2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Are listed REITs and InvITs cheap, is housing in my city expensive, and should I rent or buy? |
+| **What it scores** | 12 listed trusts (REITs, SM-REITs, InvITs), housing in 9 cities, and a rent-vs-buy calculator on your own numbers. |
+| **Clues it uses** | For trusts: Valuation 55% · Filter 25% · Timing 20% (yield vs G-sec, price vs NAV, distribution growth, leverage, timing). Cities use the asset-class housing anchors. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, judgment anchors, no back-test. |
+| **Today's reading** | Real estate tab · `models/real-assets-score-log.csv`, `models/real-assets-city-log.csv` |
+| **Watch out for** | A city score is about valuation only; whether to buy a home depends on your own numbers, so use the rent-vs-buy calculator. |
+
+---
+
 **Goal:** two tools for real assets, holding period up to 5 years, same conventions as the other project models.
 1. **Listed REITs, SM-REITs and InvITs:** an entry/exit oscillator per security, **1 = cheap/buy, 100 = rich/sell**.
 2. **Residential property:** a city valuation score (identical anchors to the asset-class model's RESI_RE row) and a **rent-vs-buy calculator** on the user's own numbers.

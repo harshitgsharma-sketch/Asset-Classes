@@ -1,5 +1,20 @@
 # Bitcoin Entry/Exit Oscillator — Model Design (v1, 21-Nov-2026, indicative)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Is Bitcoin cheap or expensive, and how much of a portfolio should it be? |
+| **What it scores** | Bitcoin, as a small satellite holding. |
+| **Clues it uses** | 15 clues: Valuation 45% · Timing 35% · Filter 20% (for example price vs on-chain cost basis, the 200-week average, distance from the high and the halving cycle). If the Filter is high while the score is cheap, it says "buy, staged". |
+| **How much to trust it** | 🟡 **Partly tested.** History rebuilt from monthly closes. In the [model court](../research/model-court/btc.md), 3 of 8 tested clues earned their place (distance from the high, halving cycle, monthly RSI). |
+| **Today's reading** | Crypto tab · `models/btc-score-log.csv` |
+| **Watch out for** | Indian crypto tax: 30% plus cess, 1% TDS on every sale, no loss set-off. The board caps all crypto at 5% of a portfolio. |
+
+---
+
 ## 1. Purpose
 
 A timing and sizing model for a **small Bitcoin satellite** in the portfolio of an INR investor with a holding period of 5 years or less. Same engine and bands as the gold and Nifty models (1 = cheap/buy, 100 = rich/sell). On top of the score it does two things the other models don't need to do:

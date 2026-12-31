@@ -1,5 +1,20 @@
 # Nifty Sectoral / Size / Thematic Indices — Scoring Design (BUILT as v1, 20 Nov 2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Which Nifty sector, size and theme indices are cheap, on their own and against the Nifty 50? |
+| **What it scores** | 20 indices: sectors (IT, banks, pharma and more), size (Next 50, Midcap 150, Smallcap 250, Nifty 500) and themes. |
+| **Clues it uses** | Four buckets (Valuation, Sector cycle, Timing, Filter), weighted by family; for example, growth sectors like IT use 35 / 25 / 25 / 15. A second, *relative* score compares each index with the Nifty 50. Vetoes and a peak-earnings guard for cyclicals. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, with 7 of its 17 planned core clues. Only a price-only back-test exists. A worked example of one reading is in [story chapter 3](../docs/story/03-the-clues.md#follow-one-reading-nifty-it). |
+| **Today's reading** | Indian equities tab (Sectors view) · `models/nifty-sectors-score-log.csv` |
+| **Watch out for** | Valuation is read against the last 5 years only. Some sectors carry flags (for example AI disruption in IT) that the number alone doesn't show. |
+
+---
+
 **Status (20 Nov 2026):** v1 engine built and run for all 20 indices. Run every query with `models/nifty-sectors-run-procedure.md` and score only with `models/sector_oscillator.py` + `models/nifty-sectors-config.json` + `models/nifty-sectors-inputs-monthly.csv`; results in `models/nifty-sectors-score-log.csv`. v1 implements 7 of the 17 core indicators plus C18–C20 and part of each module — see run procedure §7 for what differs from this design. The §6 anchors are superseded in v1 by own-history percentiles from indexpe.in.
 **Editable doc:** https://claude.ai/artifact/JsKitKkpVfAGR9Fp6o39fX (design text; this file mirrors it).
 **Benchmark:** Nifty 50 keeps its own 40-indicator model (`models/nifty-model-design.md`).

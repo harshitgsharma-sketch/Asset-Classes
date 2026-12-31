@@ -1,5 +1,20 @@
 # Gold Valuation Model — Entry/Exit Oscillator (≤ 5-year horizon)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Is gold cheap or expensive for a rupee investor right now, for a hold of up to 5 years? |
+| **What it scores** | Gold in rupees. |
+| **Clues it uses** | 30 clues in three buckets: Valuation 35% · Timing 45% · Filter 20%. |
+| **How much to trust it** | 🟡 **Partly tested.** Five years of score history rebuilt from inputs (±3 points). In the [model court](../research/model-court/gold.md), 0 of 18 tested clues showed evidence so far. |
+| **Today's reading** | Commodities tab · `models/gold-score-log.csv` |
+| **Watch out for** | Scores before Nov 2026 are reconstructed. Gold and the Nifty 50 share several inputs (DXY, Brent, USD/INR), so they can move together. |
+
+---
+
 **Live spreadsheet:** https://claude.ai/artifact/X8m8jbLnEHLoEe3GFCvhQd
 **Built:** 19 Nov 2026 · **Status at build:** Oscillator 52 / 100 → HOLD (no fresh lump sums)
 **Objective:** Score gold from 1 (undervalued → buy) to 100 (overvalued → sell) to time an entry and exit within a holding period of under 5 years. Investor base currency: INR (USD/INR included as a factor).

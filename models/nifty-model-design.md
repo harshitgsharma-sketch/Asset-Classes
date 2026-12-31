@@ -1,5 +1,20 @@
 # Nifty 50 Entry/Exit Oscillator — Indicator Design (v2, BUILT)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Is the Nifty 50 cheap or expensive, for a hold of up to 5 years? |
+| **What it scores** | The Nifty 50 index. |
+| **Clues it uses** | 40 clues in three buckets: Valuation 40% · Timing 40% · Filter 20%. Two vetoes: *falling knife* (cheap but the warning signs are high, so wait) and *euphoria* (rich and stretched, so trim). |
+| **How much to trust it** | 🟡 **Partly tested.** Five years of score history rebuilt from inputs (±3 points). In the [model court](../research/model-court/nifty.md), 1 of 29 tested clues earned its place (dividend yield). |
+| **Today's reading** | Snapshot and Indian equities tabs · `models/nifty-score-log.csv` |
+| **Watch out for** | Scores before Nov 2026 are reconstructed. The sector model imports this model's Timing bucket, so run this one first. |
+
+---
+
 **Status:** Built 19 Nov 2026. 40 indicators. Every Nifty query follows `models/nifty-run-procedure.md` and is scored only with `models/nifty_oscillator.py`, using the inputs in `models/nifty-inputs-monthly.csv` and the scenarios in `models/nifty-scenarios.json`. History is in `models/nifty-score-log.csv`.
 **Reading at build (Nov-26, month in progress):** Oscillator **51.3 → HOLD** · Valuation 47.1 · Timing 62.8 · Filter 36.8 · coverage 87%. Nifty 25,200 is 7.8% below fair-value Mid (27,320).
 **Objective:** Score the Nifty 50 from 1 (cheap → buy) to 100 (rich → sell), to time entry and exit over a holding period of up to 5 years. Base currency is INR.

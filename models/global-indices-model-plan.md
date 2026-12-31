@@ -1,5 +1,20 @@
 # Global Indices (Top-20 Economies) Entry/Exit Oscillator — Design & Build Plan (v1.0, 21 Nov 2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Which of the world's big stock markets are cheap for a 5-year hold, and how should I get in? |
+| **What it scores** | 23 markets of the top-20 economies, plus the MSCI ACWI world index. The Nifty 50 is ranked like any other market. |
+| **Clues it uses** | A 5-year score (Valuation 75% · Filter 15% · Macro 10%), a separate entry-timing score, an entry plan (lump sum or tranches) and a rough expected return in rupees. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, no back-test. 10 markets have 3–6 valuation clues; the other 13 rest on a single one. |
+| **Today's reading** | International tab · `models/global-indices-score-log.csv` |
+| **Watch out for** | Scores are in local currency; the expected return converts to rupees roughly. |
+
+---
+
 > **Current state (21-Nov-2026): v1.0.** 23 markets + ACWI, Nifty 50 included. The headline is a 5-yr score plus an entry plan and an expected INR return. See §10 for the improvement roadmap and its status, and `global-indices-run-procedure.md` for how to run it. The sections below are the original design; where they differ, §10 and the run procedure are current.
 
 **Status (20 Nov 2026):** Phase 1 pilot built and run: S&P 500, Nasdaq-100, CSI 300, Nikkei 225, DAX + MSCI ACWI. Run every query with `models/global-indices-run-procedure.md` and score only with `models/global_oscillator.py` + `models/global-indices-config.json` + `models/global-indices-inputs-monthly.csv`; results go to `models/global-indices-score-log.csv`. The §9 defaults were applied at the user's instruction ("do the next steps as you deem feasible").

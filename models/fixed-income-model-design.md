@@ -1,5 +1,20 @@
 # Credit & Fixed-Income Entry/Exit Oscillator (INR investor) — Design (v1, indicative, built 21-Nov-2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Should I lock in interest rates now, and for how long? |
+| **What it scores** | Seven sleeves: 10- and 5-year G-secs, a 5-year bank FD, AAA and AA corporate bonds, 1-year short-term debt and the RBI floating-rate bond. |
+| **Clues it uses** | 30 clues: 12 shared rate-cycle clues and 18 valuation clues. Weights depend on the sleeve; for example, long bonds use Valuation 45% · Timing 40% · Filter 15%. It adds a duration call, a rate ladder and a lock-in vs roll vs float comparison. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, judgment anchors, no back-test. |
+| **Today's reading** | Fixed income tab · `models/fixed-income-score-log.csv` |
+| **Watch out for** | Here **1 means "lock in / add"** and 100 means "stay short". All fixed-rate sleeves share one rate-cycle view. |
+
+---
+
 **Goal:** answer **"when should I lock in rates, and at what duration?"** for an INR investor with a holding period of up to 5 years. It scores seven fixed-income sleeves from **1 (lock in / add) to 100 (stay short / exit)** and adds a duration call, a rate ladder with 12-m horizon returns, and a 5-yr lock-in vs roll vs float comparison.
 **Engine:** `fixed_income_oscillator.py` · **Config:** `fixed-income-config.json` · **Inputs:** `fixed-income-inputs-monthly.csv` · **Log:** `fixed-income-score-log.csv` · **Playbook:** `fixed-income-run-procedure.md` · **Chart:** `fixed-income-oscillator.png`.
 

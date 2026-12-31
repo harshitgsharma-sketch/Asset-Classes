@@ -1,5 +1,20 @@
 # Nifty Factor / Smart-Beta Indices — Rotation Model Design (v1, indicative, 21 Nov 2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Which factor indices (momentum, quality, value, low volatility, alpha) are cheap, and which should I favour over the Nifty 50? |
+| **What it scores** | 10 NSE factor indices that have index funds or ETFs. |
+| **Clues it uses** | Own-history valuation, a sector look-through (today's sector mix scored by the sector model) and timing. A second, *relative* score compares each with the Nifty 50. Momentum indices give valuation less weight (30%). |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, one month of scores, no back-test. |
+| **Today's reading** | Indian equities tab · `models/nifty-factors-score-log.csv` |
+| **Watch out for** | Factor baskets change often, so their own valuation history mixes different stocks. |
+
+---
+
 **Status:** v1 built and run for 10 NSE factor indices that have index funds or ETFs. Run every query with `models/nifty-factors-run-procedure.md` and score only with `models/factor_oscillator.py` + `models/nifty-factors-config.json` + `models/nifty-factors-inputs-monthly.csv` + `models/nifty-factors-sector-weights.csv`. Results go to `models/nifty-factors-score-log.csv`. One month of scores, no back-test: **indicative only**.
 
 > Not investment advice. Anchors are starting judgments and must be reset from back-tested data.

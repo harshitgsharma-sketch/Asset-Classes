@@ -1,5 +1,20 @@
 # Silver & Commodities Entry/Exit Oscillator — Model Design (v1, indicative)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Are silver, oil and industrial metals cheap or expensive? |
+| **What it scores** | Silver (the full model), Brent crude, copper, aluminium, zinc, iron ore and natural gas. |
+| **Clues it uses** | Silver 17 clues; Brent and copper 11 each; the other four from long monthly price history. Buckets: Valuation 35% · Timing 45% · Filter 20%. |
+| **How much to trust it** | 🟡 **Partly tested.** History rebuilt (silver from Nov 2021). In the [model court](../research/model-court/commodities.md), 2 of 44 tested clues earned their place and 10 were suggestive. |
+| **Today's reading** | Commodities tab · `models/commodities-score-log.csv` |
+| **Watch out for** | Brent and copper are tilt signals with shorter history. Commodity prices swing hard, so stage entries. |
+
+---
+
 **Built:** 21 Nov 2026 · **Status:** v1, indicative. Silver is a full model (17 indicators, 5-yr history back-filled from Nov-21, scenarios). Brent crude (11 indicators, history from Nov-22) and copper (11 indicators, current month only) are indicative tilt signals.
 **Objective:** score silver and the main commodities an INR investor can reach from 1 (cheap, tailwinds → buy) to 100 (rich, headwinds → sell) for a holding period of 5 years or less. Same engine, bands and conventions as the gold, Nifty, sector, global and asset-class models.
 

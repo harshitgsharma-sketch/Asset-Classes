@@ -1,5 +1,20 @@
 # Low-Risk Carry Model (arbitrage funds and Nifty covered calls) — Design (v1, indicative, built 21-Nov-2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Where should money wait for 1–12 months: a liquid fund, an arbitrage fund, or a covered call on the Nifty I already own? |
+| **What it scores** | Arbitrage funds and Nifty covered calls, each measured against a liquid fund after tax. |
+| **Clues it uses** | A few clues per strategy: the after-tax yield gap over a liquid fund, and how well call options are paid right now (priced from implied volatility). |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, one month of inputs, two estimated inputs, no back-test. |
+| **Today's reading** | Fixed income tab · `models/carry-score-log.csv` |
+| **Watch out for** | Here **1 means "the carry is very attractive"**. Your tax slab decides most of the answer. A covered call keeps the full Nifty downside. |
+
+---
+
 **Goal:** when most assets score Hold, tell an INR investor whether low-risk carry is worth using right now, and which kind: an **arbitrage fund** (instead of a liquid fund) or a **covered call** on an existing Nifty holding. Holding period for parked money: 1–12 months; the covered call is an overlay on the core Nifty sleeve (5-year horizon, same as the Nifty model).
 **Engine:** `carry_oscillator.py`. **Config:** `carry-config.json` (indicators, anchors, weights, tax scenarios, call strike/tenor). **Inputs:** `carry-inputs-monthly.csv`. **Log:** `carry-score-log.csv`. **Chart:** `carry-oscillator.png`. **Playbook:** `carry-run-procedure.md`.
 

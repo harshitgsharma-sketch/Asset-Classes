@@ -1,5 +1,20 @@
 # Asset-Class Valuation Model (INR investor) — Design (v1, built 21-Nov-2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | If I have new money today, which asset class is cheapest compared with its own history? |
+| **What it scores** | 15 asset classes: Indian large, mid and small caps; global and US shares; gold; silver; G-secs; AAA and AA credit; short-term debt; cash; REITs; housing; US Treasuries. |
+| **Clues it uses** | 37 clues, **valuation only**. It borrows the valuation buckets of the gold, Nifty 50, sector and global models. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, judgment anchors, no back-test. |
+| **Today's reading** | Snapshot tab (asset-class tilts) · `models/asset-classes-score-log.csv` |
+| **Watch out for** | No timing or filter: it says what's cheap, not when to buy it. For single REITs or rent-vs-buy, use the real-assets model. |
+
+---
+
 **Goal:** rate every main asset class open to someone living in India from **1 (cheap vs its own history) to 100 (rich)**, so they can be compared side by side and tilted against a strategic allocation. Holding period up to 5 years, same as the other project models.
 **Engine:** `asset_class_oscillator.py` (same scoring family as gold / Nifty / sectors / global). **Config:** `asset-classes-config.json`. **Inputs:** `asset-classes-inputs-monthly.csv`. **Log:** `asset-classes-score-log.csv`. **Playbook:** `asset-classes-run-procedure.md`.
 

@@ -1,5 +1,20 @@
 # Nifty 500 Stock Screener — Scoring Design (v1, indicative, 21 Nov 2026)
 
+## Model card
+
+*The same six questions for every engine. Words are explained in the [glossary](../docs/glossary.md); trust stages are in the [model index](asset-mgmt-index.md#how-much-to-trust-each-engine).*
+
+| | |
+|---|---|
+| **The question it answers** | Is this stock cheap, good quality and in a healthy trend? |
+| **What it scores** | About 500 stocks of the Nifty 500, plus the watchlist in `models/stock-watchlist.csv`. |
+| **Clues it uses** | Three buckets: Valuation 50% · Quality 25% · Momentum 25%. Valuation is read against the stock's sector. |
+| **How much to trust it** | 🟠 **Indicative.** Built Nov 2026, no back-test. A screener, not a verdict. |
+| **Today's reading** | Indian equities tab (Stocks view) · `models/nifty500-stocks-score-log.csv` |
+| **Watch out for** | Most fundamentals come from Yahoo Finance and sectors are auto-classified, so check a stock's numbers before acting. |
+
+---
+
 **Update 22-Nov-2026:** the target universe is now the Nifty 500. Non-Nifty-50 stocks come from Yahoo Finance via `scripts/fetch_stock_fundamentals.py` (see run procedure §6) and are auto-classified: NSE industry → sector index (IT, FMCG, Pharma, Auto, Metal, Energy, Realty, Infra, Consumption, Fin Services; banks → Private/PSU Bank; other → Nifty 500), Yahoo industry → type (banks and credit = lender, insurance = insurer).
 
 **Status (v1):** v1 engine built and run on the 50 Nifty 50 constituents (as of 30-Sep-2026) with data to 20-Nov-2026. The target universe is the Nifty 200; the engine accepts the other 150 as extra rows in the inputs CSV (see §6). Score only with `models/stock_oscillator.py` + `models/nifty500-stocks-config.json` + `models/nifty500-stocks-inputs-monthly.csv`. Results are in `models/nifty500-stocks-score-log.csv`. Playbook: `models/nifty500-stocks-run-procedure.md`.
