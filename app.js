@@ -293,6 +293,7 @@ function openDrawer(id){
   const sum=[
     i.action?dsec('',`<div class="dact"><span>Model's action</span>${esc(i.action)}</div>`,'plain'):'',
     i.provisional?dsec('Between monthly runs',provLine(i)):'',
+    i.trigger&&(i.trigger.down||i.trigger.up)?dsec('Price triggers',trigLine(i)):'',
     i.why&&i.why.top&&i.why.top.length?dsec(`Why it moved, ${esc(monthOf(i.why.from))} → ${esc(monthOf(i.why.to))}`,whyLine(i.why)):'',
     i.odds&&i.odds.up_pct!=null?dsec('History at similar scores (shadow)',oddsLine(i.odds)):'',
     i.range?dsec('Score range (shadow)',rangeLine(i)):'',
@@ -775,6 +776,10 @@ function provLine(i,compact){const p=i.provisional;if(!p||p.score==null)return '
 /* Shadow (board upgrade C7): what followed similar scores in this reading's own rebuilt history. Not a forecast. */
 function oddsLine(o){const sg=v=>(v>0?'+':'')+v;
   return `<div style="white-space:normal">${o.n} months (${o.episodes} separate stretch${o.episodes>1?'es':''}, ${esc(o.from)} to ${esc(o.to)}) scored within ${o.near} points of ${o.score}: up after 12 months <b>${o.up_pct}%</b> of the time, median <b>${sg(o.median_pct)}%</b>. All months: up ${o.base_up_pct}%, median ${sg(o.base_median_pct)}%.</div><div class="tag" style="white-space:normal">Proposed evidence zone: <b>${esc(o.zone)}</b>. History, not a forecast; shadow only, the live bands are unchanged. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/bands/README.md" target="_blank" rel="noopener">Method</a></div>`}
+/* Price triggers (enhancement #4): the price at which this reading would change band if only its own price moved. */
+function trigLine(i){const t=i.trigger,u=(PRICE_META[t.price_col]||[])[1]||'',fmt=v=>(+v).toLocaleString('en-IN',{maximumFractionDigits:v<100?2:0});
+  const side=(x,word)=>x?`<div>${word} <b>${fmt(x.price)}</b> ${esc(u)}</div><div>${chip({'Strong buy':10,Buy:28,Accumulate:43,Hold:58,Trim:73,Exit:90}[x.band])} <span class="tag">${x.move_pct>0?'+':''}${x.move_pct}% from the run price${x.from_latest_pct!=null?`, ${x.from_latest_pct>0?'+':''}${x.from_latest_pct}% from today`:''}</span></div>`:`<div>${word}</div><div><span class="tag">no band change within ${word==='Below'?t.search.down_pct:'+'+t.search.up_pct}%</span></div>`;
+  return `<div class="kv">${side(t.down,'Below')}${side(t.up,'Above')}</div><div class="tag" style="white-space:normal">Now <b>${esc(t.band)}</b> at ${fmt(t.run_price)} ${esc(u)} (monthly run). If only this price moved and every researched input stayed as set. The official band changes on the next monthly run; alerts wait 3 points past the line. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/scripts/price_triggers.py" target="_blank" rel="noopener">Method</a></div>`}
 /* Score range (enhancement #2): the score if each input's cheap/rich lines and the weights were set a little differently. */
 function rangeLine(i){const r=i.range;
   return `<div style="white-space:normal">If the judgment calls were set a little differently: <b>${r.lo.toFixed(0)}–${r.hi.toFixed(0)}</b> (8 in 10 tries). Stays <b>${esc(i.band||'')}</b> in ${r.same_band_pct}% of tries${r.borderline?` <span class="pill">borderline: ${r.bands.map(esc).join(' / ')}</span>`:''}.</div><div class="tag" style="white-space:normal">Cheap and rich lines moved up to 10% of their span, weights up to 1.5× either way, 1,000 tries. A narrow range means robust to those choices, not right. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/score-ranges/README.md" target="_blank" rel="noopener">Method</a></div>`}

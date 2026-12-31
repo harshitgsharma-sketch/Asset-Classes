@@ -13,6 +13,7 @@ The machinery that fetches data, builds the site's files, sends alerts and check
 | `why_moved.py` | Splits each score change into the clues that caused it |
 | `preregister.py` | Froze the 2027 rules (SHA-256 manifest) and checks them: `check` fails on a rule change with no row in `research/preregistration-2027/AMENDMENTS.md` |
 | `scoreboard.py` | Monthly scoreboard for the 2027 test: the board's frozen calls and paper portfolio against doing nothing (daily, in the refresh Action) |
+| `price_triggers.py` | The price at which gold, the Nifty 50, Bitcoin, silver, Brent and copper would change band if only their own price moved → `data/triggers.json` (daily) |
 | `score_ranges.py` | A range on each score if its anchors and weights were set a little differently (from each engine's `parts` column); called by `build_signals.py`, or run alone for `research/score-ranges/` |
 
 ## Check before publishing

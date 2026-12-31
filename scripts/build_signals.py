@@ -283,6 +283,14 @@ try:
         p=provisional['items'].get(it['id'])
         if p: it['provisional']=dict(p,band=band(p['score']),at=provisional.get('prices_at'))
 except Exception as e: print('WARN provisional.json:',e)
+# ---- price triggers (enhancement #4, scripts/price_triggers.py): the price at which the reading would change band if only
+# its own price moved. Shown only while the trigger file is for the reading's current month. Display only.
+try:
+    _tg=json.load(open(os.path.join(ROOT,'data','triggers.json')))['items']
+    for it in items:
+        t=_tg.get(it['id'])
+        if t and it.get('score') is not None and abs(t['score']-it['score'])<0.06: it['trigger']=t
+except Exception as e: print('WARN data/triggers.json:',e)
 
 # ---- why it moved (scripts/why_moved.py, board upgrade B4): month-over-month change split into indicator contributions
 try:
