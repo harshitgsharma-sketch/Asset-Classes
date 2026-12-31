@@ -12,7 +12,7 @@ Jump to: [The big idea](#the-big-idea) · [How a score is built](#how-a-score-is
 |---|---|---|
 | **Entry / exit** | *Entry* is when you buy, or add more. *Exit* is when you sell, or take some money out. | Getting on and off a bus. The trick is knowing the right stop. |
 | **Board** | The website: one page that shows every score together. | A school noticeboard with everyone's marks on it. |
-| **Reading** | One score for one thing (gold, Bitcoin, the Nifty 50, one company). The board has about 600. | One line on the noticeboard. |
+| **Reading** | One score for one thing (gold, Bitcoin, the Nifty 50, one company). The board has about 600: about 140 headline readings, which the top of the page counts, plus about 450 more stocks in the stock screener. | One line on the noticeboard. |
 | **Oscillator** (or **engine**, or **model**) | The program that works out the scores for one family of investments. There are 13: gold, Nifty 50, sectors, global markets, asset classes, commodities, Bitcoin, top coins, fixed income, carry, factors, stocks and real assets. | A thermometer. Each one is built to measure a different kind of thing. |
 | **Score (1–100)** | **1 means very cheap**, a good time to buy. **100 means very expensive**, a good time to sell some. | A price thermometer: cold means on sale, hot means pricey. |
 | **Band** | One of six zones on the scale: **Strong buy** (20 or less) · **Buy** (21–35) · **Accumulate** (36–50) · **Hold** (51–65) · **Trim** (66–80) · **Exit** (over 80). | Colours on a traffic light, but with six colours instead of three. |

@@ -974,7 +974,13 @@ function route(){
   let body,after=null;
   if(!tool){body=OVERVIEW[t]();after=()=>{OV_DRAW.forEach(f=>f());if(t==='india')drawSX()}}
   else{body=TOOLVIEW[tool][0]();after=TOOLVIEW[tool][1]}
-  m.innerHTML=bar+`<div class="tabbody">${body}</div>`;bindRows(m);bindSort(m);
+  let introOff=false;try{introOff=localStorage.getItem('eeb-intro-off')==='1'}catch(e){}
+  const intro=t==='snapshot'&&!tool&&!introOff?`<div class="card intro" id="intro" style="margin-bottom:14px"><b>How to read this board</b>
+    <p style="margin:6px 0">Every investment gets a score from <b>1 (cheap, on sale)</b> to <b>100 (pricey)</b>, like a price thermometer. The colours are the six bands, from Strong buy to Exit.</p>
+    <p style="margin:6px 0">Start with the cheapest and priciest lists below, then open a reading to see which clues moved it. Not investment advice.</p>
+    <p style="margin:6px 0 0"><a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/docs/story/README.md" target="_blank" rel="noopener">The story in 9 short chapters</a> · <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/docs/glossary.md" target="_blank" rel="noopener">Glossary</a> · <button type="button" id="introok">Got it, hide this</button></p></div>`:'';
+  m.innerHTML=bar+intro+`<div class="tabbody">${body}</div>`;bindRows(m);bindSort(m);
+  const ok=m.querySelector('#introok');if(ok)ok.onclick=()=>{try{localStorage.setItem('eeb-intro-off','1')}catch(e){}const c=m.querySelector('#intro');if(c)c.remove()};
   m.querySelectorAll('.vlink').forEach(x=>x.onclick=e=>{e.preventDefault();openDrawer(x.dataset.id)});
   m.querySelectorAll('.at[href]').forEach(x=>x.onclick=null);
   if(after)after();

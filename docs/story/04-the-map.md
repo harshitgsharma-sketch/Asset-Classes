@@ -4,7 +4,7 @@
 
 **What does the board measure?**
 
-About 600 readings, arranged in rooms. Each room is a tab on the [live board](https://harshitgsharma-sketch.github.io/Asset-Classes/).
+About 600 readings, arranged in rooms. About 140 of them are headline readings, which the top of the page counts; the rest are Indian stocks in the screener on the Indian equities tab. Each room is a tab on the [live board](https://harshitgsharma-sketch.github.io/Asset-Classes/).
 
 | Room (tab) | What's inside | Readings |
 |---|---|---|

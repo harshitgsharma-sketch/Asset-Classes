@@ -6,7 +6,7 @@
 
 Mangoes are expensive in March and cheap in June, and most investments have seasons like that too. The hard part is that nobody puts up a sign saying "on sale". This board tries to be that sign.
 
-It gives about 600 investments a score from **1 to 100**, like a price thermometer. They include Indian and world shares, gold, oil, Bitcoin, bonds and homes.
+It gives about 600 investments a score from **1 to 100**, like a price thermometer. They include Indian and world shares, gold, oil, Bitcoin, bonds and homes. About 140 are headline readings on the board; the rest are Indian stocks in its stock screener.
 
 | Score | Band | What it suggests |
 |---|---|---|
