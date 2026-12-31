@@ -45,6 +45,8 @@ def test_trigger_prices_change_the_band(real):
     cwd = _os.getcwd(); _os.chdir(pt.M)
     try:
         for rid, t in real.items():
+            if rid not in pt.READINGS:
+                continue
             f = pt.Scorer(rid)
             for side in ('down', 'up'):
                 x = t[side]
@@ -53,3 +55,41 @@ def test_trigger_prices_change_the_band(real):
                     assert pt.band(f(x['price'] * (1 - 0.002 * (1 if side == 'up' else -1)))) == t['band'], (rid, side)
     finally:
         _os.chdir(cwd)
+
+
+def test_index_triggers_reproduce_and_cross(real):
+    import sector_oscillator as so
+    rows = list(csv.DictReader(open(os.path.join(ROOT, 'models', 'nifty-sectors-score-log.csv'))))
+    last = max(r['month'] for r in rows)
+    pub = {'SEC_' + r['index']: float(r['absolute']) for r in rows if r['month'] == last}
+    sec = {k: v for k, v in real.items() if k.startswith('SEC_')}
+    assert len(sec) == 20
+    cwd = os.getcwd(); os.chdir(pt.M)
+    try:
+        cfg, df = so.load(); lv = pt.index_levels()
+        for k, t in sec.items():
+            assert abs(t['score'] - pub[k]) < 0.06, k
+            sc = pt.IndexScorer(k[4:], so, cfg, df, lv)
+            for side in ('down', 'up'):
+                x = t[side]
+                if x:
+                    f = x['price'] / t['run_price']
+                    assert pt.band(sc.at(f)) == x['band'] != t['band'], (k, side)
+    finally:
+        os.chdir(cwd)
+
+
+def test_index_moves_scale_price_linked_inputs():
+    import sector_oscillator as so
+    cwd = os.getcwd(); os.chdir(pt.M)
+    try:
+        cfg, df = so.load()
+        sc = pt.IndexScorer('IT', so, cfg, df, pt.index_levels())
+        r = sc.moved(1.10)
+        assert abs(float(r['pe']) - float(sc.row['pe']) * 1.10) < 1e-9
+        r1 = so.num(sc.row['ret1y'])
+        assert abs(r['ret1y'] - ((1 + r1 / 100) * 1.10 - 1) * 100) < 1e-9
+        assert r['eps5'] == sc.row['eps5'] and sc.nifty['pe'] == df[(df.month == sc.month) & (df['index'] == 'NIFTY50')].pe.iloc[0]
+        assert sc.at(1.0) < sc.at(1.2)          # richer when the price rises with earnings fixed
+    finally:
+        os.chdir(cwd)
