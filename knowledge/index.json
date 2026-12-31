@@ -382,19 +382,6 @@
       "pinned": false
     },
     {
-      "slug": "monthly-summary-2026-12",
-      "title": "Monthly summary: December 2026",
-      "file": "monthly-summary-2026-12.md",
-      "source": "Board, generated",
-      "source_url": "",
-      "added": "2026-12-26",
-      "tags": [
-        "monthly",
-        "summary"
-      ],
-      "pinned": false
-    },
-    {
       "slug": "nifty50-fundamentals",
       "title": "Nifty 50 fundamentals study: the top 15, side by side",
       "file": "nifty50-fundamentals/summary.md",
@@ -408,6 +395,19 @@
         "IT",
         "valuation bands",
         "peers"
+      ],
+      "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-12",
+      "title": "Monthly summary: December 2026",
+      "file": "monthly-summary-2026-12.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-12-26",
+      "tags": [
+        "monthly",
+        "summary"
       ],
       "pinned": false
     }
