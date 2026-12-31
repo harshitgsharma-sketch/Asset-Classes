@@ -4,7 +4,7 @@ Written by the board from the 2026-12-26 model run. Not investment advice: the a
 
 ## In one line
 
-This month: market mood **33/100 (fearful)**; **24** readings changed band; **14** in Buy or Strong buy, **6** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
+This month: market mood **34/100 (fearful)**; **23** readings changed band; **13** in Buy or Strong buy, **6** in Trim or Exit (indices, commodities, crypto, bonds and real estate).
 
 ## Asset classes
 
@@ -16,10 +16,10 @@ This month: market mood **33/100 (fearful)**; **24** readings changed band; **14
 
 | Reading | Area | Was | Now | What moved it (change × weight, last month) |
 |---|---|---|---|---|
-| Aluminium | Commodities | Hold (54.2) | **Accumulate** (37.5) | Price / 200-day MA (10-month proxy) -5.1, Price percentile in its own 10-year record (nominal) -4.9, Price / 200-week MA (46-month proxy) -3.8 |
 | WIG20 | International | Trim (68.1) | **Hold** (52.3) | Trailing PE vs own 10-yr history (z) -15.4 |
 | JSW Steel | Indian equities | Hold (50.2) | **Accumulate** (35.1) | PE / sector index PE (x) -10.8, Earnings yield - 10-yr G-sec (pp) -7.6, Debt / equity (x) +3.1 |
 | HDFC Bank | Indian equities | Accumulate (42.8) | **Hold** (56.9) | ROE, 5-yr average (%) +6.2, P/B / (5-yr ROE / 12.5%) (x) +5.8, PE / sector index PE (x) +1.4 |
+| Aluminium | Commodities | Hold (54.2) | **Accumulate** (40.1) | Price / 200-day MA (10-month proxy) -4.8, Price percentile in its own 10-year record (nominal) -3.5, Price / 200-week MA (46-month proxy) -3.4 |
 | Nifty 50 (global 5-yr lens) | International | Accumulate (47.1) | **Hold** (58.4) | CAPE vs own 10-yr history (z) +2.0, Trailing PE vs own 10-yr history (z) +1.3, Local 10-yr yield, 6-m change (bp) +0.4 |
 | Long G-sec (10-yr gilt / constant-maturity fund) | Fixed income | Accumulate (48.1) | **Hold** (57.9) | Term spread: 10-yr G-sec minus repo (pp) +3.5, Expected RBI repo change, ~6 m (bp) +3.0, Real 10-yr yield vs expected CPI (pp) +2.4 |
 | S&P/BMV IPC | International | Buy (33.6) | **Accumulate** (42.6) | Trailing PE vs own 10-yr history (z) +8.8 |
@@ -30,31 +30,31 @@ This month: market mood **33/100 (fearful)**; **24** readings changed band; **14
 | BIST 100 | International | Trim (70.2) | **Hold** (64.0) | Trailing PE vs own 10-yr history (z) -6.2 |
 | Nifty Private Bank | Indian equities | Accumulate (48.4) | **Hold** (53.8) | Primary valuation metric, own-history pctl +1.4, 5-yr re-rating: price CAGR - EPS CAGR (pp) +0.8, 1-yr return minus Nifty 50 (pp) +0.7 |
 | Nifty Alpha 50 | Indian equities | Hold (50.7) | **Accumulate** (46.4) | India VIX regime fit -3.2, 1-yr return minus Nifty 50 (pp) -2.1, Sector look-through: sector-model relative -0.8 |
-| Natural gas | Commodities | Accumulate (38.1) | **Buy** (34.0) | Price percentile in its own 10-year record (nominal) -3.7, USD/INR 12-m change +1.6, Price / 200-day MA (10-month proxy) -0.8 |
+| Nifty India Consumption | Indian equities | Accumulate (47.4) | **Hold** (51.3) | Brent 6-m change, input-cost proxy (%) +2.1, 5-yr re-rating: price CAGR - EPS CAGR (pp) +0.5, Relative PE vs Nifty 50, vs 5-yr norm (%) +0.4 |
 
-…and 9 more on the Snapshot tab.
+…and 8 more on the Snapshot tab.
 
 ## Cheapest readings (score 35 or lower)
 
-- **Iron ore** (Commodities): 22.1, Buy
+- **Iron ore** (Commodities): 21.7, Buy
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Nifty IT** (Indian equities): 27.1, Buy · Strongest buy: add + overweight
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
-- **XRP** (Crypto): 29.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 29.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 29.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **RBI Floating Rate Savings Bond 2020 (T), 7-yr** (Fixed income): 29.9, Buy · Buy floating
+- **XRP** (Crypto): 30.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Short-term debt (1-yr AAA / CDs)** (Fixed income): 30.2, Buy · Park new money here
-- **Ethereum** (Crypto): 31.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Mumbai housing** (Real estate): 31.4, Buy · Valuation only: check the rent-vs-buy calculator on your own numbers
+- **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
 
 ## Buy in stages rather than at once
 
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
-- **XRP** (Crypto): 29.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 29.5, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Ethereum** (Crypto): 31.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 29.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **XRP** (Crypto): 30.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Hang Seng China Enterprises (offshore China)** (International): 31.5, Buy · Enter in 3 tranches over ~6 m
+- **Ethereum** (Crypto): 33.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Nifty Alpha Low-Volatility 30** (Indian equities): 33.5, Buy · Neutral
 
 Cheap, but timing or the macro filter argues against a lump sum.

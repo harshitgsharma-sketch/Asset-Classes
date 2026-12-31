@@ -348,19 +348,6 @@
       "pinned": false
     },
     {
-      "slug": "monthly-summary-2026-12",
-      "title": "Monthly summary: December 2026",
-      "file": "monthly-summary-2026-12.md",
-      "source": "Board, generated",
-      "source_url": "",
-      "added": "2026-12-26",
-      "tags": [
-        "monthly",
-        "summary"
-      ],
-      "pinned": false
-    },
-    {
       "slug": "universa-spitznagel-tail-hedging",
       "title": "Universa and Mark Spitznagel: Bernoulli, the volatility tax and safe havens",
       "file": "universa-spitznagel-tail-hedging.md",
@@ -391,6 +378,19 @@
         "alpha decay",
         "Indian IT",
         "scenarios"
+      ],
+      "pinned": false
+    },
+    {
+      "slug": "monthly-summary-2026-12",
+      "title": "Monthly summary: December 2026",
+      "file": "monthly-summary-2026-12.md",
+      "source": "Board, generated",
+      "source_url": "",
+      "added": "2026-12-26",
+      "tags": [
+        "monthly",
+        "summary"
       ],
       "pinned": false
     }
