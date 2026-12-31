@@ -1667,7 +1667,7 @@
    "month": "2026-12",
    "latest": {
     "live": 32.9,
-    "walk_forward": 24.8,
+    "walk_forward": 24.7,
     "court_strict": 24.6
    },
    "graded_months": 75,
@@ -1887,7 +1887,7 @@
    "month": "2026-12",
    "latest": {
     "live": 41.8,
-    "walk_forward": 35.9,
+    "walk_forward": 35.8,
     "court_strict": 35.7
    },
    "graded_months": 75,
