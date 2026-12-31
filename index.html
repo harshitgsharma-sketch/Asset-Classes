@@ -346,7 +346,12 @@ details.more>summary:hover{color:var(--ink)}
 details.more[open]{padding:0 12px 12px}details.more[open]>summary{margin:0 -12px 10px;border-bottom:1px solid var(--line)}
 details.more .card{box-shadow:none}
 @media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:640px){.kpis.k3{grid-template-columns:1fr}}
+.kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ecg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.ecs{border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--surface);display:flex;flex-direction:column;gap:4px;min-width:0}
+.ecs-h{display:flex;justify-content:space-between;gap:6px;align-items:baseline}.ecs-h b{font-size:13px}
+.ecs-v{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.ecs-n{font-size:20px;font-weight:600}.ecs-s{margin-left:auto;font-size:12px;color:var(--ink-2)}.ecs-s b{color:var(--ink)}
+.ecs-dots{display:flex;gap:3px}.ecs-dots span{flex:1;height:8px;border-radius:2px}@media(max-width:640px){.kpis.k3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -362,13 +367,13 @@ details.more .card{box-shadow:none}
 </header>
 <nav id="nav" aria-label="Asset classes">
   <a href="#snapshot">Snapshot</a>
+  <a href="#economy">Indian economy</a>
   <a href="#india">Indian equities</a>
   <a href="#global">International</a>
   <a href="#commod">Commodities</a>
   <a href="#crypto">Crypto</a>
   <a href="#fixed">Fixed income</a>
   <a href="#realestate">Real estate</a>
-  <a href="#economy">Indian economy</a>
   <span class="navx"><a href="#knowledge">Knowledge</a><a href="#notes">Design notes</a></span>
 </nav>
 <main id="view" tabindex="-1"></main>

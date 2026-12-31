@@ -439,6 +439,38 @@ function ecoTrend(E){const T=E.trend,W=520,H=160,pad=26,bw=(W-pad*2)/T.length;
       <text x="${(x+bw/2).toFixed(1)}" y="${(y(t.overall)-4).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${t.overall.toFixed(0)}</text>
       <text x="${(x+bw/2).toFixed(1)}" y="${H-6}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${esc(t.label.split(' (')[0])}${last?' *':''}</text></g>`}).join('');
   return `<svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="Economy health score by quarter">${bars}</svg>`}
+/* Macro vs micro, one 0–100 axis, two lines (series colours --s1/--s2, named at their ends and in a legend). */
+function ecoMM(E){const T=E.trend,W=520,H=190,L=34,R=74,top=14,bot=26,n=T.length;
+  const x=j=>L+(n<2?0:j*(W-L-R)/(n-1)),y=v=>top+(100-v)/100*(H-top-bot);
+  const grid=[0,25,50,75,100].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" ${v===50?'':'stroke-dasharray="2 3"'}/><text x="${L-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--ink-2)">${v}</text>`).join('');
+  const xl=T.map((t,j)=>`<text x="${x(j)}" y="${H-8}" text-anchor="middle" font-size="11" fill="var(--ink-2)">${esc(t.label.split(' (')[0])}${j===n-1?' *':''}</text>`).join('');
+  const ln=(k,c,name)=>{const P=T.map((t,j)=>[x(j),y(t[k])]);const solid=P.slice(0,n-1),dash=P.slice(n-2);
+    const d=a=>a.map((p,j)=>(j?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+    const last=T[n-1];
+    return `<path d="${d(solid)}" fill="none" stroke="var(${c})" stroke-width="2" stroke-linejoin="round"/><path d="${d(dash)}" fill="none" stroke="var(${c})" stroke-width="2" stroke-dasharray="4 3"/>
+      ${P.map((p,j)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="var(${c})" stroke="var(--surface)" stroke-width="2"><title>${esc(T[j].label)}: ${name} ${T[j][k].toFixed(0)} (${T[j][k+'_n']} of 10 read)</title></circle><circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="12" fill="transparent"><title>${esc(T[j].label)}: ${name} ${T[j][k].toFixed(0)} (${T[j][k+'_n']} of 10 read)</title></circle>`).join('')}
+      <text x="${W-R+8}" y="${(P[n-1][1]+4).toFixed(1)}" font-size="12" font-weight="600" fill="var(--ink)">${name} ${last[k].toFixed(0)}</text>`};
+  const [a,b]=[T[n-1].macro,T[n-1].micro];
+  const lab=(k,c,name)=>ln(k,c,name);
+  let svg=lab('macro','--s1','Macro')+lab('micro','--s2','Micro');
+  if(Math.abs(y(a)-y(b))<14){svg=svg.replace(/<text x="[\d.]+" y="([\d.]+)" font-size="12" font-weight="600" fill="var\(--ink\)">Micro/,(m,yy)=>m.replace(`y="${yy}"`,`y="${(+yy+(b<a?8:-8)).toFixed(1)}"`))}
+  const aria=`Macro and micro health scores by quarter: `+T.map(t=>`${t.label.split(' (')[0]} macro ${t.macro.toFixed(0)}, micro ${t.micro.toFixed(0)}`).join('; ');
+  return `<div class="legend" aria-hidden="true"><span><span class="sw" style="background:var(--s1)"></span>Macro (economy as a whole)</span><span><span class="sw" style="background:var(--s2)"></span>Micro (activity on the ground)</span></div>
+  <svg viewBox="0 0 ${W} ${H}" width="100%" style="max-width:${W}px" role="img" aria-label="${esc(aria)}">${grid}${xl}${svg}</svg>`}
+/* One small chart per indicator: its 0–100 score by quarter, the latest reading beside it. */
+function ecoSpark(i,E){const W=200,H=54,pad=4,n=E.quarters.length,S=i.series;
+  const x=j=>pad+j*(W-2*pad)/(n-1),y=v=>pad+(100-v)/100*(H-2*pad);
+  const pts=S.map((c,j)=>c&&c.score!=null?[x(j),y(c.score),c,j]:null);
+  let d='',open=false;pts.forEach(p=>{if(!p){open=false;return}d+=(open?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)+' ';open=true});
+  const lastI=pts.map(Boolean).lastIndexOf(true),last=lastI>=0?S[lastI]:null,prev=pts.slice(0,lastI).filter(Boolean).pop();
+  const ch=last&&prev?last.score-prev[2].score:null;
+  const qn=q=>esc(E.labels[E.quarters.indexOf(q)]||q).split(' (')[0];
+  const aria=`${i.name}: score by quarter `+S.map((c,j)=>`${E.labels[j].split(' (')[0]} ${c&&c.score!=null?c.score.toFixed(0):'not read'}`).join(', ');
+  return `<div class="ecs"><div class="ecs-h"><b>${esc(i.name)}</b><span class="tag">${esc(i.unit)}</span></div>
+    <div class="ecs-v"><span class="ecs-n">${last?esc(String(last.value)):'—'}</span><span class="tag">${last?qn(last.q):''}</span><span class="ecs-s">score <b>${last?last.score.toFixed(0):'—'}</b>${ch!=null&&Math.abs(ch)>=1?` <span class="tag">${ch>0?'+':''}${ch.toFixed(0)}</span>`:''}</span></div>
+    <svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" preserveAspectRatio="none" role="img" aria-label="${esc(aria)}"><line x1="0" x2="${W}" y1="${y(50)}" y2="${y(50)}" stroke="var(--line)" stroke-dasharray="2 3" vector-effect="non-scaling-stroke"/><path d="${d}" fill="none" stroke="var(--s3)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
+    <div class="ecs-dots">${S.map((c,j)=>`<span title="${esc(E.labels[j].split(' (')[0])}: ${c&&c.score!=null?esc(String(c.value))+' → score '+c.score.toFixed(0):'not read yet'}" style="background:${c&&c.score!=null?ecoCol(c.score):'transparent'};${c&&c.score!=null?'':'border:1px dashed var(--line-2)'}"></span>`).join('')}</div></div>`}
+function ecoGrid(E,view){return `<div class="ecg">${E.indicators.filter(i=>i.view===view).map(i=>ecoSpark(i,E)).join('')}</div>`}
 function ecoTable(E,view){const L=E.labels.map(l=>l.split(' (')[0]);
   return `<div class="tscroll"><table class="st"><thead><tr><th>Indicator</th>${L.map(l=>`<th class="num">${esc(l)}</th>`).join('')}</tr></thead><tbody>${E.indicators.filter(i=>i.view===view).map(i=>`<tr><td><b>${esc(i.name)}</b> <span class="tag">${esc(i.unit)}</span><div class="tag" style="white-space:normal">${esc(i.why)} Scale: ${esc(i.scale)}.</div></td>${i.series.map(c=>c?`<td class="num" title="${esc(c.source+(c.note?' · '+c.note:''))}"><a href="${esc(c.url.startsWith('http')?c.url:'https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/'+c.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${c.value}</a><div class="tag" style="color:var(--ink);font-weight:600">${c.score.toFixed(0)}</div></td>`:'<td class="num tag">—</td>').join('')}</tr>`).join('')}</tbody></table></div>`}
 function econSection(){const E=DATA.economy;if(!E||!E.trend||!E.trend.length)return '';
@@ -449,9 +481,13 @@ function econSection(){const E=DATA.economy;if(!E||!E.trend||!E.trend.length)ret
     ${kpi('Macro (10 indicators)',n.macro,`${ecoWord(n.macro)}${mv(n.move_macro)} <span class="tag">${n.macro_n} read so far</span>`)}
     ${kpi('Micro (10 indicators)',n.micro,`${ecoWord(n.micro)}${mv(n.move_micro)} <span class="tag">${n.micro_n} read so far</span>`)}
   </div>
+  <div class="grid g2" style="margin-bottom:14px">
   <section class="card"><h2>Health score by quarter</h2><p class="hint">0 weak · 100 strong. Not a valuation score and not a buy or sell signal. * ${esc(n.label)} is in progress (mostly October data); "like for like" compares only indicators read in both quarters.</p>${ecoTrend(E)}</section>
-  <section class="card"><h2>Macro: 10 indicators of the economy as a whole</h2>${ecoTable(E,'macro')}</section>
-  <section class="card"><h2>Micro: 10 indicators of activity on the ground</h2>${ecoTable(E,'micro')}</section>
+  <section class="card"><h2>Macro and micro, side by side</h2><p class="hint">Both on the same 0–100 scale. The dashed last step is the quarter in progress.</p>${ecoMM(E)}</section></div>
+  <section class="card" style="margin-bottom:14px"><h2>Macro: 10 indicators of the economy as a whole</h2><p class="hint">Each chart is the indicator's 0–100 score by quarter (dashed line = 50); the big number is its latest reading. Squares below: one per quarter, darker = stronger, dashed = not read yet.</p>${ecoGrid(E,'macro')}</section>
+  <section class="card" style="margin-bottom:14px"><h2>Micro: 10 indicators of activity on the ground</h2>${ecoGrid(E,'micro')}</section>
+  <section class="card" style="margin-bottom:14px"><h2>Macro readings, quarter by quarter</h2>${ecoTable(E,'macro')}</section>
+  <section class="card"><h2>Micro readings, quarter by quarter</h2>${ecoTable(E,'micro')}</section>
   <p class="tag" style="white-space:normal">Each cell: the reading, and its 0–100 score below it. Hover for the source; click to open it. Mostly from the Finance Ministry's Monthly Economic Review. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/india-economy/README.md" target="_blank" rel="noopener">How it is scored</a></p>`}
 /* Indian economy tab: everything open, nothing behind a click. */
 function viewEconomy(){const body=econSection();
