@@ -146,6 +146,7 @@ def score_stock(ind, ci, pg_ttm):
     for d in drivers:
         b = d["bucket"]; bden = sum(x["w"] for x in drivers if x["bucket"] == b)
         d["pull"] = round((BUCKETS[b]/tot)*(d["w"]/bden)*(d["score"] - 50)*(THIN_SHRINK if d.get("thin") else 1), 2) if tot else 0
+        d["e"] = (BUCKETS[b]/tot)*(d["w"]/bden)*(THIN_SHRINK if d.get("thin") else 1) if tot else 0
     sig = band(osc) if osc is not None else "n/a"
     flags = []
     V, Q, M = res.get("V"), res.get("Q"), res.get("M")
@@ -208,7 +209,7 @@ def run(keys=None, verbose=True):
                          "quality": None if bk.get("Q") is None else round(bk["Q"], 1),
                          "momentum": None if bk.get("M") is None else round(bk["M"], 1),
                          "coverage": s["coverage"], "pe": num(r.get("pe")), "sector_index": ci["sector_index"],
-                         "sector_pe": spe, "flags": "; ".join(flags), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "sector_pe": spe, "flags": "; ".join(flags), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or t in keys) and month == df.month.max():
                 print(f"\n=== {ci['name']} ({t}) {month}: SCORE {s['osc']:.1f} {s['signal']} | coverage {s['coverage']}"
                       f" | PE {r.get('pe')} vs {ci['sector_index']} {spe}")

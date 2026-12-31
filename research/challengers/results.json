@@ -1,0 +1,2104 @@
+{
+ "about": "Challenger engines (enhancement #3). Shadow only; no live score changes.",
+ "rule": {
+  "min_known": 36,
+  "keep_at_or_below": -0.1,
+  "drop_at_or_above": 0.1
+ },
+ "readings": [
+  {
+   "id": "GOLD",
+   "name": "Gold",
+   "model": "gold",
+   "month": "2026-12",
+   "latest": {
+    "live": 51.1,
+    "walk_forward": 43.6,
+    "court_strict": 52.1
+   },
+   "graded_months": 49,
+   "graded_from": "2021-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": 0.241,
+     "cheap_med12": null,
+     "rich_med12": null,
+     "n_cheap": 0,
+     "n_rich": 0,
+     "edge": null
+    },
+    "walk_forward": {
+     "rho": 0.452,
+     "cheap_med12": null,
+     "rich_med12": null,
+     "n_cheap": 0,
+     "n_rich": 0,
+     "edge": null
+    }
+   },
+   "court_grade": null,
+   "court_graded_months": 0,
+   "wf_other_band_months": 8,
+   "wf_months": 108,
+   "wf_mean_move": 1.6,
+   "inputs_today": [
+    {
+     "key": "i01",
+     "name": "US 10-yr real yield (TIPS)",
+     "bucket": "Timing",
+     "rho_known": 0.716,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i02",
+     "name": "Expected Fed change next ~6m",
+     "bucket": "Timing",
+     "rho_known": -0.526,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i03",
+     "name": "Central-bank buying, last qtr",
+     "bucket": "Filter",
+     "rho_known": -0.338,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i04",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": 0.5,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i05",
+     "name": "Gold / US CPI index",
+     "bucket": "Valuation",
+     "rho_known": 0.257,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i06",
+     "name": "Gold ETF flow, last month",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i07",
+     "name": "Gold / 200-day MA",
+     "bucket": "Timing",
+     "rho_known": 0.223,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i08",
+     "name": "10-yr term premium (ACM)",
+     "bucket": "Valuation",
+     "rho_known": -0.328,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i09",
+     "name": "CFTC managed-money net long",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i10",
+     "name": "Gold per $1T US M2",
+     "bucket": "Valuation",
+     "rho_known": 0.403,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i11",
+     "name": "Gold / industry AISC",
+     "bucket": "Filter",
+     "rho_known": 0.139,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i12",
+     "name": "Dow / Gold",
+     "bucket": "Valuation",
+     "rho_known": 0.229,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i13",
+     "name": "USD/INR 12-mo change",
+     "bucket": "Timing",
+     "rho_known": 0.509,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i14",
+     "name": "Yield curve 10y-2y",
+     "bucket": "Timing",
+     "rho_known": -0.156,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i15",
+     "name": "China physical premium",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i16",
+     "name": "Gold share of CB reserves",
+     "bucket": "Filter",
+     "rho_known": 0.368,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i17",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i18",
+     "name": "Geopolitical Risk Index",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i19",
+     "name": "Gold / 200-week MA",
+     "bucket": "Filter",
+     "rho_known": 0.142,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i20",
+     "name": "US CPI YoY",
+     "bucket": "Filter",
+     "rho_known": 0.565,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i21",
+     "name": "Gold share of global fin. assets",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i22",
+     "name": "Gold volatility (GVZ)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i23",
+     "name": "GDX/GLD 3-mo change",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i24",
+     "name": "Distance from ATH",
+     "bucket": "Timing",
+     "rho_known": 0.233,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i25",
+     "name": "Z-score vs 3-yr trend",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i26",
+     "name": "Hulbert Gold Newsletter Sentiment",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i27",
+     "name": "Gold / silver",
+     "bucket": "Timing",
+     "rho_known": 0.506,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i28",
+     "name": "Gold miners Bullish % Index",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i29",
+     "name": "JM Bullion Fear & Greed",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i30",
+     "name": "Gold / Brent",
+     "bucket": "Timing",
+     "rho_known": 0.332,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "NIFTY50",
+   "name": "Nifty 50",
+   "model": "nifty",
+   "month": "2026-12",
+   "latest": {
+    "live": 52.8,
+    "walk_forward": 53.0,
+    "court_strict": 49.7
+   },
+   "graded_months": 49,
+   "graded_from": "2021-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.053,
+     "cheap_med12": null,
+     "rich_med12": null,
+     "n_cheap": 0,
+     "n_rich": 2,
+     "edge": null
+    },
+    "walk_forward": {
+     "rho": -0.127,
+     "cheap_med12": null,
+     "rich_med12": null,
+     "n_cheap": 0,
+     "n_rich": 2,
+     "edge": null
+    }
+   },
+   "court_grade": {
+    "rho": 0.421,
+    "cheap_med12": null,
+    "rich_med12": 7.7,
+    "n_cheap": 0,
+    "n_rich": 44,
+    "edge": null
+   },
+   "court_graded_months": 49,
+   "wf_other_band_months": 5,
+   "wf_months": 108,
+   "wf_mean_move": 0.4,
+   "inputs_today": [
+    {
+     "key": "i01",
+     "name": "BEER (10y G-sec / earnings yield)",
+     "bucket": "Valuation",
+     "rho_known": 0.003,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i02",
+     "name": "Nifty trailing PE",
+     "bucket": "Valuation",
+     "rho_known": -0.393,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i03",
+     "name": "Expected RBI repo change ~6m",
+     "bucket": "Timing",
+     "rho_known": 0.32,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i04",
+     "name": "Nifty / 200-day MA",
+     "bucket": "Timing",
+     "rho_known": -0.184,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i05",
+     "name": "10y G-sec 6-m change",
+     "bucket": "Timing",
+     "rho_known": 0.143,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i06",
+     "name": "12-m forward PE",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i07",
+     "name": "EPS revisions 3-m (FY+1)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i08",
+     "name": "India VIX",
+     "bucket": "Timing",
+     "rho_known": 0.004,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i09",
+     "name": "% Nifty 500 above 200-DMA",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i10",
+     "name": "FII net flow, 3 m",
+     "bucket": "Timing",
+     "rho_known": 0.163,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i11",
+     "name": "Nifty / 200-week MA",
+     "bucket": "Filter",
+     "rho_known": -0.134,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i12",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": 0.478,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i13",
+     "name": "Brent crude",
+     "bucket": "Timing",
+     "rho_known": 0.466,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i14",
+     "name": "India-US 10y spread",
+     "bucket": "Timing",
+     "rho_known": -0.468,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i15",
+     "name": "FII ownership (Nifty 500)",
+     "bucket": "Valuation",
+     "rho_known": 0.431,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i16",
+     "name": "Midcap 150 PE / Nifty PE",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i17",
+     "name": "India fwd-PE premium to MSCI EM",
+     "bucket": "Valuation",
+     "rho_known": -0.023,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i18",
+     "name": "US high-yield OAS",
+     "bucket": "Timing",
+     "rho_known": -0.592,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i19",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.205,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i20",
+     "name": "India CPI YoY",
+     "bucket": "Timing",
+     "rho_known": 0.516,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i21",
+     "name": "Market cap / GDP",
+     "bucket": "Valuation",
+     "rho_known": -0.633,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i22",
+     "name": "Shiller CAPE",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i23",
+     "name": "Nifty price-to-book",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "i24",
+     "name": "Equity MF net inflow, 3-m avg",
+     "bucket": "Timing",
+     "rho_known": -0.611,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i25",
+     "name": "System liquidity (LAF % NDTL)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i26",
+     "name": "Nifty EPS growth, TTM YoY",
+     "bucket": "Filter",
+     "rho_known": -0.426,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i27",
+     "name": "Real GDP growth YoY",
+     "bucket": "Filter",
+     "rho_known": 0.326,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i28",
+     "name": "Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": 0.219,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i29",
+     "name": "Nifty 3-yr CAGR",
+     "bucket": "Filter",
+     "rho_known": 0.218,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i30",
+     "name": "Distance from ATH",
+     "bucket": "Timing",
+     "rho_known": -0.284,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "i31",
+     "name": "Rupee REER (40-ccy)",
+     "bucket": "Valuation",
+     "rho_known": 0.082,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i32",
+     "name": "Primary issuance, 3 m",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i33",
+     "name": "MTF book YoY",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i34",
+     "name": "Nifty dividend yield",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i35",
+     "name": "Corporate profit / GDP",
+     "bucket": "Filter",
+     "rho_known": -0.515,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i36",
+     "name": "Bank credit growth YoY",
+     "bucket": "Timing",
+     "rho_known": -0.718,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i37",
+     "name": "Promoter holding chg, 4 qtrs",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i38",
+     "name": "Bank Nifty / Nifty 3-m rel.",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i39",
+     "name": "Nifty put-call ratio (OI)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i40",
+     "name": "Nifty / Gold (Rs/10 g parity)",
+     "bucket": "Valuation",
+     "rho_known": 0.316,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "BTC",
+   "name": "Bitcoin",
+   "model": "btc",
+   "month": "2026-12",
+   "latest": {
+    "live": 27.0,
+    "walk_forward": 29.2,
+    "court_strict": 24.8
+   },
+   "graded_months": 49,
+   "graded_from": "2021-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.499,
+     "cheap_med12": 76.4,
+     "rich_med12": -15.2,
+     "n_cheap": 12,
+     "n_rich": 10,
+     "edge": 91.6
+    },
+    "walk_forward": {
+     "rho": -0.512,
+     "cheap_med12": 84.0,
+     "rich_med12": -23.2,
+     "n_cheap": 13,
+     "n_rich": 11,
+     "edge": 107.3
+    }
+   },
+   "court_grade": {
+    "rho": -0.434,
+    "cheap_med12": 54.0,
+    "rich_med12": -6.3,
+    "n_cheap": 7,
+    "n_rich": 23,
+    "edge": 60.4
+   },
+   "court_graded_months": 49,
+   "wf_other_band_months": 5,
+   "wf_months": 108,
+   "wf_mean_move": 0.5,
+   "inputs_today": [
+    {
+     "key": "i01",
+     "name": "MVRV (price / realized price)",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i02",
+     "name": "Price / 200-week MA",
+     "bucket": "Valuation",
+     "rho_known": -0.768,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i03",
+     "name": "Distance from ATH",
+     "bucket": "Valuation",
+     "rho_known": -0.448,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i04",
+     "name": "Halving-cycle phase heat",
+     "bucket": "Valuation",
+     "rho_known": -0.7,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i05",
+     "name": "Puell multiple",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i06",
+     "name": "Price / 200-day MA (Mayer)",
+     "bucket": "Timing",
+     "rho_known": -0.01,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i07",
+     "name": "Perp funding, 30-d annualised",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i08",
+     "name": "US spot ETF net flow, month",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i09",
+     "name": "Crypto Fear & Greed",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i10",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.43,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i11",
+     "name": "Stablecoin supply, 3-m change",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "i12",
+     "name": "Dollar index (DXY)",
+     "bucket": "Filter",
+     "rho_known": 0.471,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i13",
+     "name": "US 10-yr real yield (TIPS)",
+     "bucket": "Filter",
+     "rho_known": 0.08,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i14",
+     "name": "Expected Fed change next ~6m",
+     "bucket": "Filter",
+     "rho_known": -0.347,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "i15",
+     "name": "US M2 YoY (liquidity proxy)",
+     "bucket": "Filter",
+     "rho_known": 0.917,
+     "walk_forward": 0.0,
+     "court_strict": 1.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_SILVER",
+   "name": "Silver",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 36.9,
+    "walk_forward": 27.2,
+    "court_strict": 23.3
+   },
+   "graded_months": 3,
+   "graded_from": "2025-10",
+   "graded_to": "2025-12",
+   "grades": null,
+   "court_grade": null,
+   "court_graded_months": 3,
+   "wf_other_band_months": 3,
+   "wf_months": 62,
+   "wf_mean_move": 1.1,
+   "inputs_today": [
+    {
+     "key": "SV1",
+     "name": "Gold / silver ratio (high = silver cheap)",
+     "bucket": "Valuation",
+     "rho_known": -0.795,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "SV2",
+     "name": "Silver / US CPI x100 (real price)",
+     "bucket": "Valuation",
+     "rho_known": 0.203,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "SV3",
+     "name": "INR price vs its 36-m average (%)",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "SV4",
+     "name": "Gold model Valuation bucket (import; monetary-metal level)",
+     "bucket": "Valuation",
+     "rho_known": 0.285,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST1",
+     "name": "US 10-yr real yield (TIPS) [= gold i01]",
+     "bucket": "Timing",
+     "rho_known": 0.609,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST2",
+     "name": "Expected Fed change next ~6m [= gold i02]",
+     "bucket": "Timing",
+     "rho_known": -0.431,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST3",
+     "name": "Dollar index (DXY) [= gold i04]",
+     "bucket": "Timing",
+     "rho_known": 0.333,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST4",
+     "name": "USD/INR 12-m change [= gold i13]",
+     "bucket": "Timing",
+     "rho_known": 0.348,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST5",
+     "name": "Silver / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": -0.293,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ST6",
+     "name": "Monthly RSI(14) of silver",
+     "bucket": "Timing",
+     "rho_known": -0.047,
+     "walk_forward": 0.5,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ST7",
+     "name": "COMEX silver non-commercial net long (% OI)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ST8",
+     "name": "Global silver ETP flow, last month",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ST9",
+     "name": "Distance from all-time high",
+     "bucket": "Timing",
+     "rho_known": -0.276,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ST10",
+     "name": "J.P. Morgan Global Manufacturing PMI (industrial demand)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "SF1",
+     "name": "Silver / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "SF2",
+     "name": "Silver market balance, current year (Silver Institute; - = deficit)",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "SF3",
+     "name": "Silver USD 12-m change",
+     "bucket": "Filter",
+     "rho_known": 0.218,
+     "walk_forward": 0.0,
+     "court_strict": 1.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_BRENT",
+   "name": "Brent",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 57.5,
+    "walk_forward": 57.5,
+    "court_strict": 60.2
+   },
+   "graded_months": 3,
+   "graded_from": "2025-10",
+   "graded_to": "2025-12",
+   "grades": null,
+   "court_grade": null,
+   "court_graded_months": 3,
+   "wf_other_band_months": 0,
+   "wf_months": 50,
+   "wf_mean_move": 0.0,
+   "inputs_today": [
+    {
+     "key": "OV1",
+     "name": "Brent / US CPI x100 (real price)",
+     "bucket": "Valuation",
+     "rho_known": -0.684,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "OV2",
+     "name": "Gold / Brent (high = oil cheap vs gold) [= gold i30]",
+     "bucket": "Valuation",
+     "rho_known": -0.59,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "OT1",
+     "name": "Brent / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": -0.455,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OT2",
+     "name": "Monthly RSI(14) of Brent",
+     "bucket": "Timing",
+     "rho_known": -0.513,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OT3",
+     "name": "Brent 1st minus 12th month spread (+ = backwardation)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OT4",
+     "name": "EIA STEO global stock change, next 2 qtrs (+ = build)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OT5",
+     "name": "Dollar index (DXY) [= gold i04]",
+     "bucket": "Timing",
+     "rho_known": -0.468,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "OT6",
+     "name": "USD/INR 12-m change [= gold i13]",
+     "bucket": "Timing",
+     "rho_known": -0.213,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "OT7",
+     "name": "J.P. Morgan Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OF1",
+     "name": "Brent / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "OF2",
+     "name": "Brent USD 12-m change",
+     "bucket": "Filter",
+     "rho_known": -0.661,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_COPPER",
+   "name": "Copper",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 55.1,
+    "walk_forward": 55.1,
+    "court_strict": 55.1
+   },
+   "graded_months": 0,
+   "graded_from": null,
+   "graded_to": null,
+   "grades": null,
+   "court_grade": null,
+   "court_graded_months": 0,
+   "wf_other_band_months": 0,
+   "wf_months": 2,
+   "wf_mean_move": 0.0,
+   "inputs_today": [
+    {
+     "key": "CV1",
+     "name": "Copper / US CPI (real price, $/t per CPI point)",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CV2",
+     "name": "Copper ($/lb) / gold ($/oz) x1000 (low = copper cheap vs gold)",
+     "bucket": "Valuation",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT1",
+     "name": "COMEX copper non-commercial net long (% OI)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT2",
+     "name": "ICSG refined balance, next year (+ = surplus)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT3",
+     "name": "Distance from all-time high",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT4",
+     "name": "Dollar index (DXY) [= gold i04]",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT5",
+     "name": "USD/INR 12-m change [= gold i13]",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT6",
+     "name": "J.P. Morgan Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CT7",
+     "name": "Copper / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CF1",
+     "name": "ICSG refined balance, current year (+ = surplus)",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "CF2",
+     "name": "Copper / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_ALUMINIUM",
+   "name": "Aluminium",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 40.1,
+    "walk_forward": 38.9,
+    "court_strict": 40.8
+   },
+   "graded_months": 253,
+   "graded_from": "2004-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.178,
+     "cheap_med12": 4.9,
+     "rich_med12": -3.6,
+     "n_cheap": 82,
+     "n_rich": 55,
+     "edge": 8.5
+    },
+    "walk_forward": {
+     "rho": -0.182,
+     "cheap_med12": 5.5,
+     "rich_med12": -2.2,
+     "n_cheap": 82,
+     "n_rich": 70,
+     "edge": 7.6
+    }
+   },
+   "court_grade": {
+    "rho": -0.317,
+    "cheap_med12": 10.9,
+    "rich_med12": -8.0,
+    "n_cheap": 66,
+    "n_rich": 25,
+    "edge": 18.9
+   },
+   "court_graded_months": 253,
+   "wf_other_band_months": 64,
+   "wf_months": 265,
+   "wf_mean_move": 3.6,
+   "inputs_today": [
+    {
+     "key": "ALV1",
+     "name": "Price percentile in its own 10-year record (nominal)",
+     "bucket": "Valuation",
+     "rho_known": -0.183,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ALV2",
+     "name": "Price vs its 10-year average (nominal, %)",
+     "bucket": "Valuation",
+     "rho_known": -0.303,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ALT1",
+     "name": "Price / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": 0.021,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ALT2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.127,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ALT3",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": 0.017,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ALT4",
+     "name": "USD/INR 12-m change",
+     "bucket": "Timing",
+     "rho_known": 0.34,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ALT5",
+     "name": "Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ALF1",
+     "name": "Price / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": -0.311,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ALF2",
+     "name": "12-m price change (%)",
+     "bucket": "Filter",
+     "rho_known": -0.057,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_ZINC",
+   "name": "Zinc",
+   "model": "commodities",
+   "month": "2026-11",
+   "latest": {
+    "live": 62.1,
+    "walk_forward": 63.8,
+    "court_strict": 57.1
+   },
+   "graded_months": 252,
+   "graded_from": "2004-12",
+   "graded_to": "2025-11",
+   "grades": {
+    "live": {
+     "rho": -0.192,
+     "cheap_med12": 21.5,
+     "rich_med12": 4.5,
+     "n_cheap": 62,
+     "n_rich": 71,
+     "edge": 17.0
+    },
+    "walk_forward": {
+     "rho": -0.36,
+     "cheap_med12": 36.3,
+     "rich_med12": -10.4,
+     "n_cheap": 34,
+     "n_rich": 75,
+     "edge": 46.7
+    }
+   },
+   "court_grade": {
+    "rho": -0.333,
+    "cheap_med12": 46.6,
+    "rich_med12": -4.7,
+    "n_cheap": 27,
+    "n_rich": 67,
+    "edge": 51.3
+   },
+   "court_graded_months": 252,
+   "wf_other_band_months": 118,
+   "wf_months": 264,
+   "wf_mean_move": 7.7,
+   "inputs_today": [
+    {
+     "key": "ZNV1",
+     "name": "Price percentile in its own 10-year record (nominal)",
+     "bucket": "Valuation",
+     "rho_known": -0.303,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ZNV2",
+     "name": "Price vs its 10-year average (nominal, %)",
+     "bucket": "Valuation",
+     "rho_known": -0.472,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ZNT1",
+     "name": "Price / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": 0.13,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ZNT2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.109,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ZNT3",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": -0.242,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ZNT4",
+     "name": "USD/INR 12-m change",
+     "bucket": "Timing",
+     "rho_known": 0.371,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "ZNT5",
+     "name": "Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "ZNF1",
+     "name": "Price / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": -0.315,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "ZNF2",
+     "name": "12-m price change (%)",
+     "bucket": "Filter",
+     "rho_known": 0.029,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_IRONORE",
+   "name": "Ironore",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 21.7,
+    "walk_forward": 19.9,
+    "court_strict": 36.8
+   },
+   "graded_months": 253,
+   "graded_from": "2004-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.12,
+     "cheap_med12": 12.5,
+     "rich_med12": 0.9,
+     "n_cheap": 74,
+     "n_rich": 88,
+     "edge": 11.6
+    },
+    "walk_forward": {
+     "rho": -0.118,
+     "cheap_med12": 10.0,
+     "rich_med12": 0.9,
+     "n_cheap": 72,
+     "n_rich": 86,
+     "edge": 9.0
+    }
+   },
+   "court_grade": null,
+   "court_graded_months": 0,
+   "wf_other_band_months": 71,
+   "wf_months": 265,
+   "wf_mean_move": 5.3,
+   "inputs_today": [
+    {
+     "key": "FEV1",
+     "name": "Price percentile in its own 10-year record (nominal)",
+     "bucket": "Valuation",
+     "rho_known": -0.091,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FEV2",
+     "name": "Price vs its 10-year average (nominal, %)",
+     "bucket": "Valuation",
+     "rho_known": -0.155,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FET1",
+     "name": "Price / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": -0.016,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FET2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": 0.056,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FET3",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": 0.128,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FET4",
+     "name": "USD/INR 12-m change",
+     "bucket": "Timing",
+     "rho_known": -0.335,
+     "walk_forward": 1.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FET5",
+     "name": "Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "FEF1",
+     "name": "Price / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": -0.032,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "FEF2",
+     "name": "12-m price change (%)",
+     "bucket": "Filter",
+     "rho_known": -0.094,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CMD_NATGAS",
+   "name": "Natgas",
+   "model": "commodities",
+   "month": "2026-12",
+   "latest": {
+    "live": 33.5,
+    "walk_forward": 32.1,
+    "court_strict": 30.1
+   },
+   "graded_months": 253,
+   "graded_from": "2004-12",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.356,
+     "cheap_med12": 8.3,
+     "rich_med12": -43.7,
+     "n_cheap": 135,
+     "n_rich": 37,
+     "edge": 52.0
+    },
+    "walk_forward": {
+     "rho": -0.356,
+     "cheap_med12": 8.3,
+     "rich_med12": -40.0,
+     "n_cheap": 135,
+     "n_rich": 38,
+     "edge": 48.3
+    }
+   },
+   "court_grade": {
+    "rho": -0.365,
+    "cheap_med12": 7.0,
+    "rich_med12": -40.0,
+    "n_cheap": 136,
+    "n_rich": 38,
+    "edge": 47.1
+   },
+   "court_graded_months": 253,
+   "wf_other_band_months": 3,
+   "wf_months": 265,
+   "wf_mean_move": 0.1,
+   "inputs_today": [
+    {
+     "key": "NGV1",
+     "name": "Price percentile in its own 10-year record (nominal)",
+     "bucket": "Valuation",
+     "rho_known": -0.442,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "NGV2",
+     "name": "Price vs its 10-year average (nominal, %)",
+     "bucket": "Valuation",
+     "rho_known": -0.426,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "NGT1",
+     "name": "Price / 200-day MA (10-month proxy)",
+     "bucket": "Timing",
+     "rho_known": -0.196,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "NGT2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.298,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "NGT3",
+     "name": "Dollar index (DXY)",
+     "bucket": "Timing",
+     "rho_known": -0.028,
+     "walk_forward": 0.5,
+     "court_strict": 0.0
+    },
+    {
+     "key": "NGT4",
+     "name": "USD/INR 12-m change",
+     "bucket": "Timing",
+     "rho_known": 0.644,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    },
+    {
+     "key": "NGT5",
+     "name": "Global Manufacturing PMI",
+     "bucket": "Timing",
+     "rho_known": null,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "NGF1",
+     "name": "Price / 200-week MA (46-month proxy)",
+     "bucket": "Filter",
+     "rho_known": -0.358,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "NGF2",
+     "name": "12-m price change (%)",
+     "bucket": "Filter",
+     "rho_known": -0.293,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    }
+   ]
+  },
+  {
+   "id": "CRY_ETH",
+   "name": "Ethereum",
+   "model": "altcoins",
+   "month": "2026-12",
+   "latest": {
+    "live": 33.2,
+    "walk_forward": 25.1,
+    "court_strict": 24.9
+   },
+   "graded_months": 75,
+   "graded_from": "2019-10",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.478,
+     "cheap_med12": 298.1,
+     "rich_med12": -37.0,
+     "n_cheap": 7,
+     "n_rich": 22,
+     "edge": 335.2
+    },
+    "walk_forward": {
+     "rho": -0.43,
+     "cheap_med12": 298.1,
+     "rich_med12": -34.0,
+     "n_cheap": 7,
+     "n_rich": 26,
+     "edge": 332.1
+    }
+   },
+   "court_grade": {
+    "rho": -0.483,
+    "cheap_med12": 103.2,
+    "rich_med12": -39.6,
+    "n_cheap": 10,
+    "n_rich": 25,
+    "edge": 142.8
+   },
+   "court_graded_months": 75,
+   "wf_other_band_months": 13,
+   "wf_months": 87,
+   "wf_mean_move": 2.4,
+   "inputs_today": [
+    {
+     "key": "V1",
+     "name": "Price percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.549,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V2",
+     "name": "Price vs its 4-year average (%)",
+     "bucket": "Valuation",
+     "rho_known": -0.598,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V3",
+     "name": "Price in BTC: percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.318,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T1",
+     "name": "Price / 10-month average (~200-DMA)",
+     "bucket": "Timing",
+     "rho_known": -0.125,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.177,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T3",
+     "name": "12-month change (%)",
+     "bucket": "Timing",
+     "rho_known": -0.333,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T4",
+     "name": "Distance from all-time high (%)",
+     "bucket": "Timing",
+     "rho_known": -0.282,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "F1",
+     "name": "Bitcoin model Filter bucket (macro, liquidity)",
+     "bucket": "Filter",
+     "rho_known": 0.284,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CRY_XRP",
+   "name": "XRP",
+   "model": "altcoins",
+   "month": "2026-12",
+   "latest": {
+    "live": 29.9,
+    "walk_forward": 21.0,
+    "court_strict": 20.6
+   },
+   "graded_months": 75,
+   "graded_from": "2019-10",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.711,
+     "cheap_med12": 152.9,
+     "rich_med12": -48.8,
+     "n_cheap": 25,
+     "n_rich": 19,
+     "edge": 201.7
+    },
+    "walk_forward": {
+     "rho": -0.744,
+     "cheap_med12": 280.4,
+     "rich_med12": -48.8,
+     "n_cheap": 29,
+     "n_rich": 17,
+     "edge": 329.2
+    }
+   },
+   "court_grade": {
+    "rho": -0.7,
+    "cheap_med12": 175.1,
+    "rich_med12": -48.8,
+    "n_cheap": 33,
+    "n_rich": 19,
+    "edge": 223.9
+   },
+   "court_graded_months": 75,
+   "wf_other_band_months": 17,
+   "wf_months": 87,
+   "wf_mean_move": 3.6,
+   "inputs_today": [
+    {
+     "key": "V1",
+     "name": "Price percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.549,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V2",
+     "name": "Price vs its 4-year average (%)",
+     "bucket": "Valuation",
+     "rho_known": -0.598,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V3",
+     "name": "Price in BTC: percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.318,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T1",
+     "name": "Price / 10-month average (~200-DMA)",
+     "bucket": "Timing",
+     "rho_known": -0.125,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.177,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T3",
+     "name": "12-month change (%)",
+     "bucket": "Timing",
+     "rho_known": -0.333,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T4",
+     "name": "Distance from all-time high (%)",
+     "bucket": "Timing",
+     "rho_known": -0.282,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "F1",
+     "name": "Bitcoin model Filter bucket (macro, liquidity)",
+     "bucket": "Filter",
+     "rho_known": 0.284,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CRY_BNB",
+   "name": "BNB",
+   "model": "altcoins",
+   "month": "2026-12",
+   "latest": {
+    "live": 41.9,
+    "walk_forward": 36.0,
+    "court_strict": 35.8
+   },
+   "graded_months": 75,
+   "graded_from": "2019-10",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.483,
+     "cheap_med12": null,
+     "rich_med12": -12.9,
+     "n_cheap": 1,
+     "n_rich": 34,
+     "edge": null
+    },
+    "walk_forward": {
+     "rho": -0.393,
+     "cheap_med12": null,
+     "rich_med12": 8.4,
+     "n_cheap": 3,
+     "n_rich": 36,
+     "edge": null
+    }
+   },
+   "court_grade": {
+    "rho": -0.506,
+    "cheap_med12": null,
+    "rich_med12": -12.3,
+    "n_cheap": 3,
+    "n_rich": 37,
+    "edge": null
+   },
+   "court_graded_months": 75,
+   "wf_other_band_months": 16,
+   "wf_months": 87,
+   "wf_mean_move": 3.3,
+   "inputs_today": [
+    {
+     "key": "V1",
+     "name": "Price percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.549,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V2",
+     "name": "Price vs its 4-year average (%)",
+     "bucket": "Valuation",
+     "rho_known": -0.598,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V3",
+     "name": "Price in BTC: percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.318,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T1",
+     "name": "Price / 10-month average (~200-DMA)",
+     "bucket": "Timing",
+     "rho_known": -0.125,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.177,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T3",
+     "name": "12-month change (%)",
+     "bucket": "Timing",
+     "rho_known": -0.333,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T4",
+     "name": "Distance from all-time high (%)",
+     "bucket": "Timing",
+     "rho_known": -0.282,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "F1",
+     "name": "Bitcoin model Filter bucket (macro, liquidity)",
+     "bucket": "Filter",
+     "rho_known": 0.284,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  },
+  {
+   "id": "CRY_SOL",
+   "name": "Solana",
+   "model": "altcoins",
+   "month": "2026-12",
+   "latest": {
+    "live": 29.6,
+    "walk_forward": 20.6,
+    "court_strict": 20.3
+   },
+   "graded_months": 46,
+   "graded_from": "2022-03",
+   "graded_to": "2025-12",
+   "grades": {
+    "live": {
+     "rho": -0.415,
+     "cheap_med12": 423.1,
+     "rich_med12": -1.2,
+     "n_cheap": 16,
+     "n_rich": 17,
+     "edge": 424.3
+    },
+    "walk_forward": {
+     "rho": -0.437,
+     "cheap_med12": 504.8,
+     "rich_med12": -1.2,
+     "n_cheap": 16,
+     "n_rich": 19,
+     "edge": 506.0
+    }
+   },
+   "court_grade": {
+    "rho": -0.382,
+    "cheap_med12": 423.1,
+    "rich_med12": -2.3,
+    "n_cheap": 18,
+    "n_rich": 18,
+    "edge": 425.4
+   },
+   "court_graded_months": 46,
+   "wf_other_band_months": 10,
+   "wf_months": 58,
+   "wf_mean_move": 3.3,
+   "inputs_today": [
+    {
+     "key": "V1",
+     "name": "Price percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.549,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V2",
+     "name": "Price vs its 4-year average (%)",
+     "bucket": "Valuation",
+     "rho_known": -0.598,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "V3",
+     "name": "Price in BTC: percentile in its own history",
+     "bucket": "Valuation",
+     "rho_known": -0.318,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T1",
+     "name": "Price / 10-month average (~200-DMA)",
+     "bucket": "Timing",
+     "rho_known": -0.125,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T2",
+     "name": "Monthly RSI(14)",
+     "bucket": "Timing",
+     "rho_known": -0.177,
+     "walk_forward": 1.0,
+     "court_strict": 0.5
+    },
+    {
+     "key": "T3",
+     "name": "12-month change (%)",
+     "bucket": "Timing",
+     "rho_known": -0.333,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "T4",
+     "name": "Distance from all-time high (%)",
+     "bucket": "Timing",
+     "rho_known": -0.282,
+     "walk_forward": 1.0,
+     "court_strict": 1.0
+    },
+    {
+     "key": "F1",
+     "name": "Bitcoin model Filter bucket (macro, liquidity)",
+     "bucket": "Filter",
+     "rho_known": 0.284,
+     "walk_forward": 0.0,
+     "court_strict": 0.0
+    }
+   ]
+  }
+ ]
+}

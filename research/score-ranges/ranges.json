@@ -1,0 +1,10679 @@
+{
+ "about": "Score ranges (enhancement #2): P10-P90 of each latest score under anchor and weight jitter. Display only.",
+ "draws": 1000,
+ "anchor_jitter": 0.1,
+ "weight_factor": 1.5,
+ "percentiles": [
+  10,
+  90
+ ],
+ "ranges": {
+  "GOLD": {
+   "lo": 48.3,
+   "hi": 53.6,
+   "width": 5.3,
+   "same_band_pct": 69,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Gold",
+   "month": "2026-12",
+   "score": 51.1,
+   "band": "Hold",
+   "inputs": 25,
+   "width_anchors": 3.0,
+   "width_weights": 4.3
+  },
+  "NIFTY50": {
+   "lo": 50.0,
+   "hi": 55.2,
+   "width": 5.1,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Nifty 50",
+   "month": "2026-12",
+   "score": 52.8,
+   "band": "Hold",
+   "inputs": 33,
+   "width_anchors": 2.4,
+   "width_weights": 4.6
+  },
+  "BTC": {
+   "lo": 23.0,
+   "hi": 32.9,
+   "width": 9.8,
+   "same_band_pct": 97,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Bitcoin",
+   "month": "2026-12",
+   "score": 27.0,
+   "band": "Buy",
+   "inputs": 14,
+   "width_anchors": 3.2,
+   "width_weights": 9.4
+  },
+  "CRY_BNB": {
+   "lo": 37.8,
+   "hi": 46.3,
+   "width": 8.5,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Altcoins",
+   "month": "2026-12",
+   "score": 41.9,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 4.4,
+   "width_weights": 7.4
+  },
+  "CRY_ETH": {
+   "lo": 29.9,
+   "hi": 36.4,
+   "width": 6.6,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Altcoins",
+   "month": "2026-12",
+   "score": 33.2,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 4.3,
+   "width_weights": 5.1
+  },
+  "CRY_SOL": {
+   "lo": 26.4,
+   "hi": 33.1,
+   "width": 6.6,
+   "same_band_pct": 98,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Altcoins",
+   "month": "2026-12",
+   "score": 29.6,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 4.3,
+   "width_weights": 5.6
+  },
+  "CRY_XRP": {
+   "lo": 26.2,
+   "hi": 34.7,
+   "width": 8.5,
+   "same_band_pct": 92,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Altcoins",
+   "month": "2026-12",
+   "score": 29.9,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 4.1,
+   "width_weights": 7.5
+  },
+  "CMD_ALUMINIUM": {
+   "lo": 35.4,
+   "hi": 45.0,
+   "width": 9.6,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 40.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 9.0
+  },
+  "CMD_BRENT": {
+   "lo": 54.2,
+   "hi": 60.2,
+   "width": 6.0,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 57.5,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 4.3,
+   "width_weights": 3.8
+  },
+  "CMD_COPPER": {
+   "lo": 52.2,
+   "hi": 57.7,
+   "width": 5.5,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 55.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 3.9
+  },
+  "CMD_IRONORE": {
+   "lo": 19.3,
+   "hi": 24.6,
+   "width": 5.4,
+   "same_band_pct": 80,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 21.7,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 3.5
+  },
+  "CMD_NATGAS": {
+   "lo": 30.7,
+   "hi": 36.0,
+   "width": 5.2,
+   "same_band_pct": 78,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 33.5,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 2.8
+  },
+  "CMD_SILVER": {
+   "lo": 34.2,
+   "hi": 40.0,
+   "width": 5.8,
+   "same_band_pct": 83,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-12",
+   "score": 36.9,
+   "band": "Accumulate",
+   "inputs": 16,
+   "width_anchors": 3.2,
+   "width_weights": 5.2
+  },
+  "CMD_ZINC": {
+   "lo": 57.2,
+   "hi": 66.2,
+   "width": 8.9,
+   "same_band_pct": 83,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Commodities",
+   "month": "2026-11",
+   "score": 62.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.7
+  },
+  "SEC_IT": {
+   "lo": 23.9,
+   "hi": 30.3,
+   "width": 6.4,
+   "same_band_pct": 100,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 27.1,
+   "band": "Buy",
+   "inputs": 11,
+   "width_anchors": 3.8,
+   "width_weights": 5.0
+  },
+  "SEC_FMCG": {
+   "lo": 37.6,
+   "hi": 44.5,
+   "width": 6.9,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 41.4,
+   "band": "Accumulate",
+   "inputs": 13,
+   "width_anchors": 3.3,
+   "width_weights": 5.7
+  },
+  "SEC_NEXT50": {
+   "lo": 36.2,
+   "hi": 43.4,
+   "width": 7.2,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 39.8,
+   "band": "Accumulate",
+   "inputs": 11,
+   "width_anchors": 4.0,
+   "width_weights": 6.3
+  },
+  "SEC_BANK": {
+   "lo": 42.5,
+   "hi": 50.3,
+   "width": 7.9,
+   "same_band_pct": 87,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 46.6,
+   "band": "Accumulate",
+   "inputs": 12,
+   "width_anchors": 3.4,
+   "width_weights": 7.3
+  },
+  "SEC_FINSERV": {
+   "lo": 43.9,
+   "hi": 51.7,
+   "width": 7.7,
+   "same_band_pct": 76,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 48.2,
+   "band": "Accumulate",
+   "inputs": 12,
+   "width_anchors": 3.5,
+   "width_weights": 7.2
+  },
+  "SEC_REALTY": {
+   "lo": 42.9,
+   "hi": 48.5,
+   "width": 5.6,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 45.6,
+   "band": "Accumulate",
+   "inputs": 11,
+   "width_anchors": 3.5,
+   "width_weights": 4.1
+  },
+  "SEC_CONSUMPTION": {
+   "lo": 48.6,
+   "hi": 53.8,
+   "width": 5.2,
+   "same_band_pct": 73,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 51.3,
+   "band": "Hold",
+   "inputs": 13,
+   "width_anchors": 3.2,
+   "width_weights": 4.2
+  },
+  "SEC_PVTBANK": {
+   "lo": 50.1,
+   "hi": 57.1,
+   "width": 7.0,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 53.8,
+   "band": "Hold",
+   "inputs": 12,
+   "width_anchors": 3.3,
+   "width_weights": 5.7
+  },
+  "SEC_MIDCAP150": {
+   "lo": 46.1,
+   "hi": 51.5,
+   "width": 5.5,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 49.0,
+   "band": "Accumulate",
+   "inputs": 12,
+   "width_anchors": 3.7,
+   "width_weights": 4.2
+  },
+  "SEC_MIDSELECT": {
+   "lo": 46.5,
+   "hi": 52.7,
+   "width": 6.2,
+   "same_band_pct": 56,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 49.6,
+   "band": "Accumulate",
+   "inputs": 11,
+   "width_anchors": 3.9,
+   "width_weights": 4.6
+  },
+  "SEC_ENERGY": {
+   "lo": 50.3,
+   "hi": 57.6,
+   "width": 7.3,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 53.8,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 3.8,
+   "width_weights": 6.9
+  },
+  "SEC_DEFENCE": {
+   "lo": 51.4,
+   "hi": 60.9,
+   "width": 9.5,
+   "same_band_pct": 95,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 56.5,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 3.3,
+   "width_weights": 8.8
+  },
+  "SEC_CPSE": {
+   "lo": 50.4,
+   "hi": 56.2,
+   "width": 5.8,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 53.5,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 3.5,
+   "width_weights": 4.6
+  },
+  "SEC_NIFTY500": {
+   "lo": 51.4,
+   "hi": 55.7,
+   "width": 4.3,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 53.5,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 3.6,
+   "width_weights": 2.4
+  },
+  "SEC_AUTO": {
+   "lo": 54.3,
+   "hi": 60.8,
+   "width": 6.4,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 57.6,
+   "band": "Hold",
+   "inputs": 12,
+   "width_anchors": 3.2,
+   "width_weights": 5.9
+  },
+  "SEC_INFRA": {
+   "lo": 47.8,
+   "hi": 53.2,
+   "width": 5.4,
+   "same_band_pct": 60,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 50.6,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 3.5,
+   "width_weights": 3.5
+  },
+  "SEC_PSUBANK": {
+   "lo": 56.4,
+   "hi": 62.5,
+   "width": 6.2,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 59.7,
+   "band": "Hold",
+   "inputs": 12,
+   "width_anchors": 3.1,
+   "width_weights": 5.5
+  },
+  "SEC_SMALLCAP250": {
+   "lo": 62.7,
+   "hi": 67.3,
+   "width": 4.6,
+   "same_band_pct": 48,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 65.0,
+   "band": "Hold",
+   "inputs": 12,
+   "width_anchors": 3.7,
+   "width_weights": 3.0
+  },
+  "SEC_METAL": {
+   "lo": 53.6,
+   "hi": 61.6,
+   "width": 8.0,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 57.8,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 3.3,
+   "width_weights": 7.5
+  },
+  "SEC_PHARMA": {
+   "lo": 71.1,
+   "hi": 81.0,
+   "width": 10.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Sectors and size",
+   "month": "2026-12",
+   "score": 77.8,
+   "band": "Trim",
+   "inputs": 11,
+   "width_anchors": 3.0,
+   "width_weights": 9.9
+  },
+  "FAC_ALPHALV30": {
+   "lo": 30.3,
+   "hi": 36.8,
+   "width": 6.5,
+   "same_band_pct": 71,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 33.5,
+   "band": "Buy",
+   "inputs": 10,
+   "width_anchors": 3.6,
+   "width_weights": 5.5
+  },
+  "FAC_VALUE20": {
+   "lo": 38.0,
+   "hi": 45.2,
+   "width": 7.1,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 41.6,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.6,
+   "width_weights": 6.3
+  },
+  "FAC_QUAL30": {
+   "lo": 34.3,
+   "hi": 40.1,
+   "width": 5.8,
+   "same_band_pct": 83,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 37.2,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.9,
+   "width_weights": 4.5
+  },
+  "FAC_MIDQUAL50": {
+   "lo": 36.9,
+   "hi": 42.9,
+   "width": 6.0,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 39.8,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.5,
+   "width_weights": 4.9
+  },
+  "FAC_LOWVOL30": {
+   "lo": 40.7,
+   "hi": 46.8,
+   "width": 6.0,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 43.5,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.4,
+   "width_weights": 5.0
+  },
+  "FAC_ALPHA50": {
+   "lo": 43.2,
+   "hi": 49.7,
+   "width": 6.5,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 46.4,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.7,
+   "width_weights": 5.1
+  },
+  "FAC_MIDMOM50": {
+   "lo": 43.1,
+   "hi": 50.3,
+   "width": 7.3,
+   "same_band_pct": 89,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 46.7,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 3.8,
+   "width_weights": 6.3
+  },
+  "FAC_VALUE50": {
+   "lo": 52.6,
+   "hi": 59.5,
+   "width": 6.9,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 55.9,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 3.3,
+   "width_weights": 5.5
+  },
+  "FAC_MOM30": {
+   "lo": 47.7,
+   "hi": 53.2,
+   "width": 5.5,
+   "same_band_pct": 60,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 50.7,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 3.7,
+   "width_weights": 3.9
+  },
+  "FAC_EQWT50": {
+   "lo": 56.5,
+   "hi": 62.4,
+   "width": 5.9,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Factors",
+   "month": "2026-12",
+   "score": 59.3,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 3.6,
+   "width_weights": 4.6
+  },
+  "GLB_JCI": {
+   "lo": 27.7,
+   "hi": 33.6,
+   "width": 5.8,
+   "same_band_pct": 97,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 29.3,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 3.7,
+   "width_weights": 4.6
+  },
+  "GLB_HSCEI": {
+   "lo": 27.8,
+   "hi": 34.8,
+   "width": 7.0,
+   "same_band_pct": 91,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 31.5,
+   "band": "Buy",
+   "inputs": 11,
+   "width_anchors": 6.0,
+   "width_weights": 3.2
+  },
+  "GLB_MOEX": {
+   "lo": 27.2,
+   "hi": 33.5,
+   "width": 6.3,
+   "same_band_pct": 98,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 30.0,
+   "band": "Buy",
+   "inputs": 6,
+   "width_anchors": 5.4,
+   "width_weights": 3.4
+  },
+  "GLB_IPC": {
+   "lo": 39.8,
+   "hi": 45.0,
+   "width": 5.2,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 42.6,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 5.2,
+   "width_weights": 1.1
+  },
+  "GLB_TASI": {
+   "lo": 37.1,
+   "hi": 43.3,
+   "width": 6.2,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 40.2,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 5.3,
+   "width_weights": 2.8
+  },
+  "GLB_CSI300": {
+   "lo": 42.0,
+   "hi": 47.1,
+   "width": 5.1,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 44.4,
+   "band": "Accumulate",
+   "inputs": 17,
+   "width_anchors": 3.6,
+   "width_weights": 3.6
+  },
+  "GLB_RUT": {
+   "lo": 32.5,
+   "hi": 39.9,
+   "width": 7.4,
+   "same_band_pct": 66,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 36.3,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 6.3,
+   "width_weights": 4.7
+  },
+  "GLB_KOSPI": {
+   "lo": 44.3,
+   "hi": 60.5,
+   "width": 16.2,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 52.8,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 4.4,
+   "width_weights": 16.8
+  },
+  "GLB_IBOV": {
+   "lo": 31.4,
+   "hi": 39.3,
+   "width": 7.9,
+   "same_band_pct": 54,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 35.5,
+   "band": "Accumulate",
+   "inputs": 10,
+   "width_anchors": 6.0,
+   "width_weights": 5.1
+  },
+  "GLB_AEX": {
+   "lo": 52.0,
+   "hi": 57.1,
+   "width": 5.1,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 54.6,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.7,
+   "width_weights": 0.7
+  },
+  "GLB_NIFTY50": {
+   "lo": 55.8,
+   "hi": 61.3,
+   "width": 5.6,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 58.4,
+   "band": "Hold",
+   "inputs": 12,
+   "width_anchors": 5.1,
+   "width_weights": 2.2
+  },
+  "GLB_ACWI": {
+   "lo": 52.4,
+   "hi": 61.8,
+   "width": 9.4,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 57.1,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 7.7,
+   "width_weights": 5.0
+  },
+  "GLB_SP500": {
+   "lo": 54.9,
+   "hi": 61.6,
+   "width": 6.7,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 58.1,
+   "band": "Hold",
+   "inputs": 19,
+   "width_anchors": 4.0,
+   "width_weights": 5.7
+  },
+  "GLB_CAC40": {
+   "lo": 39.8,
+   "hi": 46.9,
+   "width": 7.1,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 43.3,
+   "band": "Accumulate",
+   "inputs": 11,
+   "width_anchors": 5.6,
+   "width_weights": 4.2
+  },
+  "GLB_NDX": {
+   "lo": 52.0,
+   "hi": 59.2,
+   "width": 7.2,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 55.4,
+   "band": "Hold",
+   "inputs": 14,
+   "width_anchors": 5.1,
+   "width_weights": 5.2
+  },
+  "GLB_NIKKEI": {
+   "lo": 57.9,
+   "hi": 63.0,
+   "width": 5.1,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 60.5,
+   "band": "Hold",
+   "inputs": 17,
+   "width_anchors": 3.7,
+   "width_weights": 2.9
+  },
+  "GLB_ASX200": {
+   "lo": 57.9,
+   "hi": 65.5,
+   "width": 7.7,
+   "same_band_pct": 86,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 61.5,
+   "band": "Hold",
+   "inputs": 10,
+   "width_anchors": 6.0,
+   "width_weights": 4.7
+  },
+  "GLB_TSX": {
+   "lo": 77.5,
+   "hi": 84.7,
+   "width": 7.2,
+   "same_band_pct": 64,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 81.9,
+   "band": "Exit",
+   "inputs": 11,
+   "width_anchors": 5.2,
+   "width_weights": 5.0
+  },
+  "GLB_FTSE100": {
+   "lo": 59.8,
+   "hi": 67.4,
+   "width": 7.6,
+   "same_band_pct": 68,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 63.6,
+   "band": "Hold",
+   "inputs": 11,
+   "width_anchors": 5.7,
+   "width_weights": 5.3
+  },
+  "GLB_WIG20": {
+   "lo": 49.6,
+   "hi": 54.9,
+   "width": 5.2,
+   "same_band_pct": 87,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 52.3,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.9,
+   "width_weights": 2.2
+  },
+  "GLB_BIST100": {
+   "lo": 60.7,
+   "hi": 67.9,
+   "width": 7.2,
+   "same_band_pct": 61,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 64.0,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 6.0,
+   "width_weights": 4.7
+  },
+  "GLB_FTSEMIB": {
+   "lo": 64.2,
+   "hi": 69.9,
+   "width": 5.7,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 66.8,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 5.7,
+   "width_weights": 0.6
+  },
+  "GLB_IBEX35": {
+   "lo": 63.2,
+   "hi": 69.2,
+   "width": 5.9,
+   "same_band_pct": 64,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 66.1,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 5.8,
+   "width_weights": 0.9
+  },
+  "GLB_DAX": {
+   "lo": 68.3,
+   "hi": 74.0,
+   "width": 5.7,
+   "same_band_pct": 100,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Global indices",
+   "month": "2026-12",
+   "score": 71.0,
+   "band": "Trim",
+   "inputs": 17,
+   "width_anchors": 4.2,
+   "width_weights": 3.5
+  },
+  "FI_SHORT_1Y": {
+   "lo": 25.6,
+   "hi": 36.6,
+   "width": 11.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 30.2,
+   "band": "Buy",
+   "inputs": 13,
+   "width_anchors": 5.3,
+   "width_weights": 9.1
+  },
+  "FI_FRSB": {
+   "lo": 27.2,
+   "hi": 33.0,
+   "width": 5.8,
+   "same_band_pct": 99,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 29.9,
+   "band": "Buy",
+   "inputs": 13,
+   "width_anchors": 4.9,
+   "width_weights": 2.6
+  },
+  "FI_GSEC_5Y": {
+   "lo": 49.5,
+   "hi": 57.1,
+   "width": 7.6,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 53.6,
+   "band": "Hold",
+   "inputs": 14,
+   "width_anchors": 3.3,
+   "width_weights": 6.8
+  },
+  "FI_GSEC_10Y": {
+   "lo": 54.7,
+   "hi": 60.8,
+   "width": 6.1,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 57.9,
+   "band": "Hold",
+   "inputs": 15,
+   "width_anchors": 3.2,
+   "width_weights": 5.0
+  },
+  "FI_CREDIT_AA_3Y": {
+   "lo": 53.1,
+   "hi": 59.7,
+   "width": 6.7,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 56.5,
+   "band": "Hold",
+   "inputs": 14,
+   "width_anchors": 4.1,
+   "width_weights": 4.6
+  },
+  "FI_CORP_AAA_5Y": {
+   "lo": 55.1,
+   "hi": 61.1,
+   "width": 6.0,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 58.2,
+   "band": "Hold",
+   "inputs": 14,
+   "width_anchors": 4.0,
+   "width_weights": 4.2
+  },
+  "FI_BANK_FD_5Y": {
+   "lo": 57.0,
+   "hi": 62.6,
+   "width": 5.6,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Fixed income",
+   "month": "2026-12",
+   "score": 60.0,
+   "band": "Hold",
+   "inputs": 14,
+   "width_anchors": 3.4,
+   "width_weights": 4.2
+  },
+  "CRY_ARBITRAGE": {
+   "lo": 44.3,
+   "hi": 50.6,
+   "width": 6.3,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Carry",
+   "month": "2026-12",
+   "score": 47.2,
+   "band": "Accumulate",
+   "inputs": 5,
+   "width_anchors": 5.1,
+   "width_weights": 3.0
+  },
+  "CRY_COVERED_CALL": {
+   "lo": 59.2,
+   "hi": 67.6,
+   "width": 8.4,
+   "same_band_pct": 69,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Carry",
+   "month": "2026-12",
+   "score": 63.2,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 6.1,
+   "width_weights": 6.2
+  },
+  "RE_BIRET": {
+   "lo": 36.9,
+   "hi": 43.9,
+   "width": 7.0,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 40.3,
+   "band": "Accumulate",
+   "inputs": 6,
+   "width_anchors": 4.5,
+   "width_weights": 5.9
+  },
+  "RE_PS_TITANIA": {
+   "lo": 37.6,
+   "hi": 45.6,
+   "width": 7.9,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 41.5,
+   "band": "Accumulate",
+   "inputs": 3,
+   "width_anchors": 7.1,
+   "width_weights": 4.5
+  },
+  "RE_EMBASSY": {
+   "lo": 41.3,
+   "hi": 49.5,
+   "width": 8.2,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 45.0,
+   "band": "Accumulate",
+   "inputs": 6,
+   "width_anchors": 4.5,
+   "width_weights": 6.7
+  },
+  "RE_PS_PLATINA": {
+   "lo": 43.3,
+   "hi": 49.5,
+   "width": 6.2,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 46.0,
+   "band": "Accumulate",
+   "inputs": 4,
+   "width_anchors": 4.8,
+   "width_weights": 4.3
+  },
+  "RE_NXST": {
+   "lo": 44.1,
+   "hi": 53.7,
+   "width": 9.6,
+   "same_band_pct": 65,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 49.0,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 5.2,
+   "width_weights": 7.7
+  },
+  "RE_PGINVIT": {
+   "lo": 45.8,
+   "hi": 54.2,
+   "width": 8.4,
+   "same_band_pct": 49,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 49.8,
+   "band": "Accumulate",
+   "inputs": 6,
+   "width_anchors": 5.2,
+   "width_weights": 6.9
+  },
+  "RE_IRBINVIT": {
+   "lo": 45.8,
+   "hi": 56.2,
+   "width": 10.3,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 50.5,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 5.6,
+   "width_weights": 8.6
+  },
+  "RE_KRT": {
+   "lo": 49.5,
+   "hi": 58.3,
+   "width": 8.8,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 54.1,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 5.1,
+   "width_weights": 7.7
+  },
+  "RE_CAPINVIT": {
+   "lo": 53.0,
+   "hi": 61.8,
+   "width": 8.8,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 57.4,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.7,
+   "width_weights": 7.3
+  },
+  "RE_MINDSPACE": {
+   "lo": 56.8,
+   "hi": 67.4,
+   "width": 10.6,
+   "same_band_pct": 74,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 63.1,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 3.9,
+   "width_weights": 9.8
+  },
+  "RE_INDIGRID": {
+   "lo": 61.0,
+   "hi": 67.8,
+   "width": 6.8,
+   "same_band_pct": 60,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 64.5,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.7,
+   "width_weights": 5.1
+  },
+  "RE_BAGMANE": {
+   "lo": 65.3,
+   "hi": 75.3,
+   "width": 10.0,
+   "same_band_pct": 91,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Real assets",
+   "month": "2026-12",
+   "score": 70.7,
+   "band": "Trim",
+   "inputs": 5,
+   "width_anchors": 5.7,
+   "width_weights": 9.1
+  },
+  "AC_SHORT_DEBT": {
+   "lo": 11.6,
+   "hi": 20.4,
+   "width": 8.8,
+   "same_band_pct": 88,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 15.1,
+   "band": "Strong buy",
+   "inputs": 2,
+   "width_anchors": 7.5,
+   "width_weights": 5.4
+  },
+  "AC_US_TREASURY": {
+   "lo": 15.4,
+   "hi": 26.4,
+   "width": 11.1,
+   "same_band_pct": 48,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": true,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 18.9,
+   "band": "Strong buy",
+   "inputs": 3,
+   "width_anchors": 5.7,
+   "width_weights": 10.1
+  },
+  "AC_GSEC_LONG": {
+   "lo": 43.9,
+   "hi": 50.7,
+   "width": 6.8,
+   "same_band_pct": 85,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 47.4,
+   "band": "Accumulate",
+   "inputs": 4,
+   "width_anchors": 6.0,
+   "width_weights": 3.4
+  },
+  "AC_SILVER": {
+   "lo": 24.6,
+   "hi": 33.5,
+   "width": 8.9,
+   "same_band_pct": 96,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 29.1,
+   "band": "Buy",
+   "inputs": 3,
+   "width_anchors": 8.0,
+   "width_weights": 4.3
+  },
+  "AC_CREDIT_AA": {
+   "lo": 43.1,
+   "hi": 51.0,
+   "width": 7.9,
+   "same_band_pct": 84,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 47.1,
+   "band": "Accumulate",
+   "inputs": 2,
+   "width_anchors": 7.7,
+   "width_weights": 0.9
+  },
+  "AC_CORP_AAA": {
+   "lo": 46.5,
+   "hi": 54.3,
+   "width": 7.8,
+   "same_band_pct": 53,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 50.4,
+   "band": "Hold",
+   "inputs": 2,
+   "width_anchors": 7.5,
+   "width_weights": 0.8
+  },
+  "AC_RESI_RE": {
+   "lo": 41.5,
+   "hi": 48.3,
+   "width": 6.9,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 44.9,
+   "band": "Accumulate",
+   "inputs": 3,
+   "width_anchors": 6.7,
+   "width_weights": 3.0
+  },
+  "AC_CASH": {
+   "lo": 45.7,
+   "hi": 54.0,
+   "width": 8.3,
+   "same_band_pct": 51,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 50.1,
+   "band": "Hold",
+   "inputs": 2,
+   "width_anchors": 8.1,
+   "width_weights": 1.0
+  },
+  "AC_MIDCAP": {
+   "lo": 47.7,
+   "hi": 56.0,
+   "width": 8.4,
+   "same_band_pct": 70,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 51.8,
+   "band": "Hold",
+   "inputs": 3,
+   "width_anchors": 6.9,
+   "width_weights": 5.0
+  },
+  "AC_NIFTY50": {
+   "lo": 50.7,
+   "hi": 58.9,
+   "width": 8.2,
+   "same_band_pct": 94,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 54.8,
+   "band": "Hold",
+   "inputs": 2,
+   "width_anchors": 7.8,
+   "width_weights": 3.3
+  },
+  "AC_GOLD": {
+   "lo": 48.1,
+   "hi": 56.9,
+   "width": 8.8,
+   "same_band_pct": 77,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 52.3,
+   "band": "Hold",
+   "inputs": 2,
+   "width_anchors": 9.1,
+   "width_weights": 1.2
+  },
+  "AC_GLOBAL_EQ": {
+   "lo": 59.1,
+   "hi": 68.7,
+   "width": 9.6,
+   "same_band_pct": 60,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 63.9,
+   "band": "Hold",
+   "inputs": 2,
+   "width_anchors": 8.7,
+   "width_weights": 4.2
+  },
+  "AC_SMALLCAP": {
+   "lo": 65.7,
+   "hi": 73.2,
+   "width": 7.5,
+   "same_band_pct": 94,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 69.5,
+   "band": "Trim",
+   "inputs": 3,
+   "width_anchors": 6.8,
+   "width_weights": 3.0
+  },
+  "AC_US_EQ": {
+   "lo": 64.2,
+   "hi": 71.8,
+   "width": 7.6,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 67.9,
+   "band": "Trim",
+   "inputs": 3,
+   "width_anchors": 7.0,
+   "width_weights": 2.5
+  },
+  "AC_REIT": {
+   "lo": 82.0,
+   "hi": 92.0,
+   "width": 10.0,
+   "same_band_pct": 97,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Asset classes",
+   "month": "2026-12",
+   "score": 86.6,
+   "band": "Exit",
+   "inputs": 2,
+   "width_anchors": 9.9,
+   "width_weights": 2.1
+  },
+  "STK_NATIONALUM": {
+   "lo": 12.0,
+   "hi": 18.9,
+   "width": 7.0,
+   "same_band_pct": 95,
+   "bands": [
+    "Strong buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 14.0,
+   "band": "Strong buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 6.7
+  },
+  "STK_J&KBANK": {
+   "lo": 11.2,
+   "hi": 17.1,
+   "width": 5.8,
+   "same_band_pct": 99,
+   "bands": [
+    "Strong buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 12.7,
+   "band": "Strong buy",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 4.9
+  },
+  "STK_EMMVEE": {
+   "lo": 16.9,
+   "hi": 22.3,
+   "width": 5.4,
+   "same_band_pct": 57,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 18.8,
+   "band": "Strong buy",
+   "inputs": 7,
+   "width_anchors": 4.1,
+   "width_weights": 4.2
+  },
+  "STK_PFC": {
+   "lo": 13.6,
+   "hi": 21.6,
+   "width": 8.1,
+   "same_band_pct": 81,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 15.7,
+   "band": "Strong buy",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 7.4
+  },
+  "STK_LICHSGFIN": {
+   "lo": 16.1,
+   "hi": 23.2,
+   "width": 7.1,
+   "same_band_pct": 56,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 18.2,
+   "band": "Strong buy",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 6.6
+  },
+  "STK_IDEA": {
+   "lo": 18.9,
+   "hi": 26.0,
+   "width": 7.1,
+   "same_band_pct": 79,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 21.1,
+   "band": "Buy",
+   "inputs": 5,
+   "width_anchors": 3.7,
+   "width_weights": 6.2
+  },
+  "STK_RECLTD": {
+   "lo": 16.0,
+   "hi": 24.6,
+   "width": 8.6,
+   "same_band_pct": 50,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 18.4,
+   "band": "Strong buy",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 8.9
+  },
+  "STK_CANFINHOME": {
+   "lo": 18.7,
+   "hi": 27.1,
+   "width": 8.4,
+   "same_band_pct": 80,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 21.8,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 7.6
+  },
+  "STK_MAHABANK": {
+   "lo": 19.9,
+   "hi": 26.7,
+   "width": 6.8,
+   "same_band_pct": 90,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 22.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 6.0
+  },
+  "STK_CHENNPETRO": {
+   "lo": 19.3,
+   "hi": 28.0,
+   "width": 8.7,
+   "same_band_pct": 85,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 22.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 8.3
+  },
+  "STK_LICI": {
+   "lo": 17.1,
+   "hi": 26.2,
+   "width": 9.1,
+   "same_band_pct": 35,
+   "bands": [
+    "Strong buy",
+    "Buy"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 19.8,
+   "band": "Strong buy",
+   "inputs": 8,
+   "width_anchors": 3.4,
+   "width_weights": 8.7
+  },
+  "STK_HINDALCO": {
+   "lo": 27.9,
+   "hi": 36.8,
+   "width": 8.9,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 8.2
+  },
+  "STK_GESHIP": {
+   "lo": 20.7,
+   "hi": 28.8,
+   "width": 8.1,
+   "same_band_pct": 93,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 23.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 7.9
+  },
+  "STK_NMDC": {
+   "lo": 20.2,
+   "hi": 28.4,
+   "width": 8.2,
+   "same_band_pct": 91,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 23.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 7.9
+  },
+  "STK_COALINDIA": {
+   "lo": 21.4,
+   "hi": 27.8,
+   "width": 6.4,
+   "same_band_pct": 96,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 23.5,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 5.7
+  },
+  "STK_CHAMBLFERT": {
+   "lo": 20.3,
+   "hi": 31.1,
+   "width": 10.8,
+   "same_band_pct": 90,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 24.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 10.3
+  },
+  "STK_UNIONBANK": {
+   "lo": 21.0,
+   "hi": 26.7,
+   "width": 5.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 22.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 4.3
+  },
+  "STK_FORCEMOT": {
+   "lo": 22.3,
+   "hi": 30.3,
+   "width": 8.0,
+   "same_band_pct": 98,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 25.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.0
+  },
+  "STK_VEDL": {
+   "lo": 22.1,
+   "hi": 33.7,
+   "width": 11.7,
+   "same_band_pct": 90,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 26.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 11.9
+  },
+  "STK_BLS": {
+   "lo": 23.0,
+   "hi": 34.2,
+   "width": 11.2,
+   "same_band_pct": 91,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 27.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 10.0
+  },
+  "STK_BPCL": {
+   "lo": 24.1,
+   "hi": 35.6,
+   "width": 11.5,
+   "same_band_pct": 86,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 28.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 11.4
+  },
+  "STK_BANKINDIA": {
+   "lo": 22.7,
+   "hi": 30.8,
+   "width": 8.1,
+   "same_band_pct": 98,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 26.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.4
+  },
+  "STK_AJANTPHARM": {
+   "lo": 23.4,
+   "hi": 32.9,
+   "width": 9.5,
+   "same_band_pct": 96,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 26.8,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.8
+  },
+  "STK_APTUS": {
+   "lo": 22.6,
+   "hi": 33.4,
+   "width": 10.8,
+   "same_band_pct": 94,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 27.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 10.6
+  },
+  "STK_IOC": {
+   "lo": 24.3,
+   "hi": 35.0,
+   "width": 10.7,
+   "same_band_pct": 90,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 28.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 10.8
+  },
+  "STK_CMPDI": {
+   "lo": 29.2,
+   "hi": 40.0,
+   "width": 10.8,
+   "same_band_pct": 53,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.9,
+   "band": "Buy",
+   "inputs": 5,
+   "width_anchors": 5.7,
+   "width_weights": 9.3
+  },
+  "STK_ONGC": {
+   "lo": 24.4,
+   "hi": 34.8,
+   "width": 10.5,
+   "same_band_pct": 90,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 28.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.2
+  },
+  "STK_CANBK": {
+   "lo": 23.3,
+   "hi": 33.1,
+   "width": 9.8,
+   "same_band_pct": 95,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 27.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.0
+  },
+  "STK_ZYDUSLIFE": {
+   "lo": 25.6,
+   "hi": 33.9,
+   "width": 8.3,
+   "same_band_pct": 94,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 28.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 7.6
+  },
+  "STK_HEROMOTOCO": {
+   "lo": 26.0,
+   "hi": 35.5,
+   "width": 9.5,
+   "same_band_pct": 88,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 29.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 8.6
+  },
+  "STK_INFY": {
+   "lo": 27.8,
+   "hi": 37.3,
+   "width": 9.5,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.7,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 8.7
+  },
+  "STK_NATCOPHARM": {
+   "lo": 29.0,
+   "hi": 37.7,
+   "width": 8.8,
+   "same_band_pct": 69,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.0
+  },
+  "STK_ENGINERSIN": {
+   "lo": 28.3,
+   "hi": 35.9,
+   "width": 7.7,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.4,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 7.0
+  },
+  "STK_NLCINDIA": {
+   "lo": 25.7,
+   "hi": 36.2,
+   "width": 10.5,
+   "same_band_pct": 83,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 29.8,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.7
+  },
+  "STK_TCS": {
+   "lo": 30.6,
+   "hi": 39.4,
+   "width": 8.9,
+   "same_band_pct": 52,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 7.8
+  },
+  "STK_IPCALAB": {
+   "lo": 25.5,
+   "hi": 34.4,
+   "width": 8.9,
+   "same_band_pct": 93,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 29.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 8.1
+  },
+  "STK_LUPIN": {
+   "lo": 27.8,
+   "hi": 35.5,
+   "width": 7.7,
+   "same_band_pct": 86,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 30.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 7.3
+  },
+  "STK_HINDZINC": {
+   "lo": 30.8,
+   "hi": 39.0,
+   "width": 8.2,
+   "same_band_pct": 55,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 7.4
+  },
+  "STK_SUNTV": {
+   "lo": 30.4,
+   "hi": 37.8,
+   "width": 7.4,
+   "same_band_pct": 63,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 6.1
+  },
+  "STK_ABBOTINDIA": {
+   "lo": 26.4,
+   "hi": 36.0,
+   "width": 9.6,
+   "same_band_pct": 83,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 30.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 9.1
+  },
+  "STK_CHOLAHLDNG": {
+   "lo": 27.4,
+   "hi": 38.9,
+   "width": 11.5,
+   "same_band_pct": 72,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 10.2
+  },
+  "STK_ACE": {
+   "lo": 31.7,
+   "hi": 42.5,
+   "width": 10.8,
+   "same_band_pct": 65,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.9
+  },
+  "STK_INDUSTOWER": {
+   "lo": 29.1,
+   "hi": 37.9,
+   "width": 8.8,
+   "same_band_pct": 67,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 8.8
+  },
+  "STK_PETRONET": {
+   "lo": 28.0,
+   "hi": 35.9,
+   "width": 7.9,
+   "same_band_pct": 83,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 5.1,
+   "width_weights": 6.7
+  },
+  "STK_FINCABLES": {
+   "lo": 27.7,
+   "hi": 34.5,
+   "width": 6.9,
+   "same_band_pct": 93,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 30.3,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 6.2
+  },
+  "STK_MUTHOOTFIN": {
+   "lo": 26.7,
+   "hi": 38.7,
+   "width": 11.9,
+   "same_band_pct": 70,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 12.8
+  },
+  "STK_THANGAMAYL": {
+   "lo": 28.8,
+   "hi": 36.6,
+   "width": 7.9,
+   "same_band_pct": 77,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.5,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 6.9
+  },
+  "STK_DCBBANK": {
+   "lo": 30.4,
+   "hi": 38.1,
+   "width": 7.7,
+   "same_band_pct": 62,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.3,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 6.6
+  },
+  "STK_KAJARIACER": {
+   "lo": 28.3,
+   "hi": 36.3,
+   "width": 8.0,
+   "same_band_pct": 81,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 6.8
+  },
+  "STK_IIFL": {
+   "lo": 29.7,
+   "hi": 36.7,
+   "width": 6.9,
+   "same_band_pct": 74,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.8,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 6.0
+  },
+  "STK_CAPLIPOINT": {
+   "lo": 29.2,
+   "hi": 37.1,
+   "width": 8.0,
+   "same_band_pct": 72,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 6.7
+  },
+  "STK_PNB": {
+   "lo": 28.9,
+   "hi": 37.4,
+   "width": 8.5,
+   "same_band_pct": 72,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 7.0
+  },
+  "STK_CENTRALBK": {
+   "lo": 28.4,
+   "hi": 39.3,
+   "width": 10.9,
+   "same_band_pct": 62,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.0,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 9.6
+  },
+  "STK_FIVESTAR": {
+   "lo": 25.8,
+   "hi": 36.8,
+   "width": 11.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 30.7,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 10.6
+  },
+  "STK_KARURVYSYA": {
+   "lo": 23.5,
+   "hi": 30.7,
+   "width": 7.2,
+   "same_band_pct": 99,
+   "bands": [
+    "Buy"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 26.0,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 6.8
+  },
+  "STK_SBIN": {
+   "lo": 29.8,
+   "hi": 36.6,
+   "width": 6.8,
+   "same_band_pct": 75,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.0,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 5.2
+  },
+  "STK_BSOFT": {
+   "lo": 30.4,
+   "hi": 40.7,
+   "width": 10.3,
+   "same_band_pct": 55,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 10.4
+  },
+  "STK_SWANCORP": {
+   "lo": 27.8,
+   "hi": 40.7,
+   "width": 12.9,
+   "same_band_pct": 55,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 33.5,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 3.5,
+   "width_weights": 13.6
+  },
+  "STK_WELCORP": {
+   "lo": 34.0,
+   "hi": 42.6,
+   "width": 8.5,
+   "same_band_pct": 85,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 7.3
+  },
+  "STK_PNBHOUSING": {
+   "lo": 29.1,
+   "hi": 36.2,
+   "width": 7.1,
+   "same_band_pct": 80,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 6.2
+  },
+  "STK_EMAMILTD": {
+   "lo": 30.4,
+   "hi": 39.4,
+   "width": 9.0,
+   "same_band_pct": 50,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.2,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 8.4
+  },
+  "STK_BANKBARODA": {
+   "lo": 31.9,
+   "hi": 39.5,
+   "width": 7.6,
+   "same_band_pct": 57,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 6.8
+  },
+  "STK_CREDITACC": {
+   "lo": 29.7,
+   "hi": 40.3,
+   "width": 10.6,
+   "same_band_pct": 52,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 9.4
+  },
+  "STK_INDIAMART": {
+   "lo": 30.2,
+   "hi": 40.5,
+   "width": 10.3,
+   "same_band_pct": 48,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.5,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 10.3
+  },
+  "STK_NCC": {
+   "lo": 29.1,
+   "hi": 40.9,
+   "width": 11.9,
+   "same_band_pct": 53,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 12.2
+  },
+  "STK_CIEINDIA": {
+   "lo": 30.7,
+   "hi": 39.5,
+   "width": 8.7,
+   "same_band_pct": 50,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.2,
+   "band": "Buy",
+   "inputs": 7,
+   "width_anchors": 4.3,
+   "width_weights": 8.3
+  },
+  "STK_AUROPHARMA": {
+   "lo": 32.2,
+   "hi": 41.4,
+   "width": 9.2,
+   "same_band_pct": 67,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 8.1
+  },
+  "STK_BAJAJHLDNG": {
+   "lo": 31.6,
+   "hi": 38.3,
+   "width": 6.7,
+   "same_band_pct": 51,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.9,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 5.2
+  },
+  "STK_RRKABEL": {
+   "lo": 32.7,
+   "hi": 42.3,
+   "width": 9.6,
+   "same_band_pct": 73,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 8.1
+  },
+  "STK_GICRE": {
+   "lo": 27.7,
+   "hi": 39.2,
+   "width": 11.5,
+   "same_band_pct": 65,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 32.5,
+   "band": "Buy",
+   "inputs": 8,
+   "width_anchors": 4.0,
+   "width_weights": 11.5
+  },
+  "STK_SUNPHARMA": {
+   "lo": 35.4,
+   "hi": 43.7,
+   "width": 8.3,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.1
+  },
+  "STK_GAIL": {
+   "lo": 28.1,
+   "hi": 35.5,
+   "width": 7.4,
+   "same_band_pct": 87,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.6,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 5.7
+  },
+  "STK_HUDCO": {
+   "lo": 29.3,
+   "hi": 41.6,
+   "width": 12.4,
+   "same_band_pct": 49,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 34.7,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 13.5
+  },
+  "STK_ITC": {
+   "lo": 33.7,
+   "hi": 43.7,
+   "width": 10.0,
+   "same_band_pct": 84,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 9.0
+  },
+  "STK_APOLLOTYRE": {
+   "lo": 32.6,
+   "hi": 43.0,
+   "width": 10.5,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.7
+  },
+  "STK_SCI": {
+   "lo": 28.3,
+   "hi": 36.1,
+   "width": 7.9,
+   "same_band_pct": 80,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 31.1,
+   "band": "Buy",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 7.8
+  },
+  "STK_AXISBANK": {
+   "lo": 35.5,
+   "hi": 41.3,
+   "width": 5.9,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 4.3
+  },
+  "STK_ALKEM": {
+   "lo": 32.2,
+   "hi": 41.1,
+   "width": 8.9,
+   "same_band_pct": 69,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.3
+  },
+  "STK_WIPRO": {
+   "lo": 33.8,
+   "hi": 43.3,
+   "width": 9.5,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 8.4
+  },
+  "STK_GPIL": {
+   "lo": 34.4,
+   "hi": 41.3,
+   "width": 6.9,
+   "same_band_pct": 84,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 5.5
+  },
+  "STK_IEX": {
+   "lo": 34.3,
+   "hi": 43.7,
+   "width": 9.4,
+   "same_band_pct": 86,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 9.0
+  },
+  "STK_IDBI": {
+   "lo": 31.9,
+   "hi": 43.1,
+   "width": 11.2,
+   "same_band_pct": 70,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 36.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 11.1
+  },
+  "STK_IRCTC": {
+   "lo": 32.9,
+   "hi": 43.7,
+   "width": 10.8,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 11.0
+  },
+  "STK_MRPL": {
+   "lo": 33.3,
+   "hi": 42.0,
+   "width": 8.7,
+   "same_band_pct": 77,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 36.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 8.3
+  },
+  "STK_GLAXO": {
+   "lo": 32.9,
+   "hi": 43.0,
+   "width": 10.1,
+   "same_band_pct": 76,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 9.6
+  },
+  "STK_BAJAJ-AUTO": {
+   "lo": 34.4,
+   "hi": 43.9,
+   "width": 9.5,
+   "same_band_pct": 88,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 5.0,
+   "width_weights": 8.0
+  },
+  "STK_GILLETTE": {
+   "lo": 34.0,
+   "hi": 43.8,
+   "width": 9.9,
+   "same_band_pct": 85,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 9.3
+  },
+  "STK_ZENSARTECH": {
+   "lo": 35.1,
+   "hi": 44.6,
+   "width": 9.5,
+   "same_band_pct": 90,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 8.1
+  },
+  "STK_LODHA": {
+   "lo": 31.9,
+   "hi": 40.4,
+   "width": 8.5,
+   "same_band_pct": 67,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 7.0
+  },
+  "STK_OBEROIRLTY": {
+   "lo": 32.6,
+   "hi": 41.0,
+   "width": 8.4,
+   "same_band_pct": 70,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 36.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.9,
+   "width_weights": 6.7
+  },
+  "STK_WAAREEENER": {
+   "lo": 35.9,
+   "hi": 44.2,
+   "width": 8.3,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.7,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.7,
+   "width_weights": 7.4
+  },
+  "STK_SHRIRAMFIN": {
+   "lo": 37.2,
+   "hi": 43.3,
+   "width": 6.1,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 4.4
+  },
+  "STK_ECLERX": {
+   "lo": 35.2,
+   "hi": 45.6,
+   "width": 10.4,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 10.2
+  },
+  "STK_INDIANB": {
+   "lo": 35.3,
+   "hi": 41.6,
+   "width": 6.2,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 4.9
+  },
+  "STK_COLPAL": {
+   "lo": 35.3,
+   "hi": 44.4,
+   "width": 9.1,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 9.0
+  },
+  "STK_SIGNATURE": {
+   "lo": 33.1,
+   "hi": 46.9,
+   "width": 13.8,
+   "same_band_pct": 81,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.3,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 4.7,
+   "width_weights": 14.3
+  },
+  "STK_AVANTIFEED": {
+   "lo": 34.2,
+   "hi": 44.2,
+   "width": 10.0,
+   "same_band_pct": 85,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 9.9
+  },
+  "STK_JMFINANCIL": {
+   "lo": 34.7,
+   "hi": 48.8,
+   "width": 14.1,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 41.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 13.9
+  },
+  "STK_TENNIND": {
+   "lo": 36.0,
+   "hi": 45.6,
+   "width": 9.6,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.4,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.8,
+   "width_weights": 8.8
+  },
+  "STK_DRREDDY": {
+   "lo": 36.0,
+   "hi": 43.8,
+   "width": 7.8,
+   "same_band_pct": 95,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 6.8
+  },
+  "STK_OIL": {
+   "lo": 34.4,
+   "hi": 43.2,
+   "width": 8.7,
+   "same_band_pct": 87,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 8.8
+  },
+  "STK_TMPV": {
+   "lo": 50.7,
+   "hi": 63.1,
+   "width": 12.4,
+   "same_band_pct": 88,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.2,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 5.9,
+   "width_weights": 11.1
+  },
+  "STK_EICHERMOT": {
+   "lo": 37.0,
+   "hi": 46.5,
+   "width": 9.5,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 8.0
+  },
+  "STK_KALYANKJIL": {
+   "lo": 37.9,
+   "hi": 46.4,
+   "width": 8.6,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 41.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 8.2
+  },
+  "STK_REDINGTON": {
+   "lo": 35.7,
+   "hi": 43.9,
+   "width": 8.1,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 7.1
+  },
+  "STK_ICICIBANK": {
+   "lo": 39.1,
+   "hi": 48.1,
+   "width": 9.1,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 8.1
+  },
+  "STK_ATUL": {
+   "lo": 35.8,
+   "hi": 44.0,
+   "width": 8.3,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 7.0
+  },
+  "STK_HCLTECH": {
+   "lo": 37.9,
+   "hi": 45.4,
+   "width": 7.5,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 41.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 6.3
+  },
+  "STK_EIHOTEL": {
+   "lo": 36.2,
+   "hi": 44.8,
+   "width": 8.6,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 40.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.7
+  },
+  "STK_EMCURE": {
+   "lo": 32.5,
+   "hi": 42.7,
+   "width": 10.2,
+   "same_band_pct": 74,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 37.6,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 5.0,
+   "width_weights": 8.8
+  },
+  "STK_SAIL": {
+   "lo": 35.1,
+   "hi": 42.7,
+   "width": 7.6,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 6.4
+  },
+  "STK_TMCV": {
+   "lo": 38.5,
+   "hi": 47.3,
+   "width": 8.8,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.6,
+   "band": "Accumulate",
+   "inputs": 5,
+   "width_anchors": 4.7,
+   "width_weights": 7.8
+  },
+  "STK_SHRIPISTON": {
+   "lo": 41.6,
+   "hi": 50.8,
+   "width": 9.2,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 8.6
+  },
+  "STK_AAVAS": {
+   "lo": 35.5,
+   "hi": 45.2,
+   "width": 9.6,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 39.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.5
+  },
+  "STK_IGIL": {
+   "lo": 43.8,
+   "hi": 57.7,
+   "width": 13.9,
+   "same_band_pct": 55,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.3,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 5.1,
+   "width_weights": 14.0
+  },
+  "STK_JINDALSAW": {
+   "lo": 37.7,
+   "hi": 46.4,
+   "width": 8.7,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 41.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.5
+  },
+  "STK_VTL": {
+   "lo": 33.9,
+   "hi": 43.8,
+   "width": 9.9,
+   "same_band_pct": 84,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.7
+  },
+  "STK_M&M": {
+   "lo": 37.5,
+   "hi": 46.6,
+   "width": 9.1,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 41.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 8.7
+  },
+  "STK_CGCL": {
+   "lo": 39.4,
+   "hi": 47.9,
+   "width": 8.5,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 7.9
+  },
+  "STK_IOB": {
+   "lo": 39.0,
+   "hi": 47.5,
+   "width": 8.5,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 7.7
+  },
+  "STK_M&MFIN": {
+   "lo": 38.0,
+   "hi": 48.3,
+   "width": 10.2,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 9.2
+  },
+  "STK_GRANULES": {
+   "lo": 37.4,
+   "hi": 48.3,
+   "width": 10.8,
+   "same_band_pct": 93,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.8
+  },
+  "STK_TRIDENT": {
+   "lo": 38.5,
+   "hi": 47.9,
+   "width": 9.4,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 8.2
+  },
+  "STK_HDFCBANK": {
+   "lo": 52.9,
+   "hi": 59.9,
+   "width": 7.0,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 6.0
+  },
+  "STK_ATHERENERG": {
+   "lo": 37.8,
+   "hi": 48.5,
+   "width": 10.7,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.8,
+   "band": "Accumulate",
+   "inputs": 5,
+   "width_anchors": 3.3,
+   "width_weights": 11.0
+  },
+  "STK_MRF": {
+   "lo": 39.8,
+   "hi": 48.9,
+   "width": 9.1,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.8,
+   "width_weights": 8.1
+  },
+  "STK_PREMIERENE": {
+   "lo": 40.5,
+   "hi": 47.8,
+   "width": 7.4,
+   "same_band_pct": 98,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.9,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.5,
+   "width_weights": 6.3
+  },
+  "STK_NTPC": {
+   "lo": 40.4,
+   "hi": 48.7,
+   "width": 8.3,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 6.9
+  },
+  "STK_HINDUNILVR": {
+   "lo": 42.8,
+   "hi": 52.7,
+   "width": 9.9,
+   "same_band_pct": 71,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.6
+  },
+  "STK_KPIL": {
+   "lo": 39.2,
+   "hi": 45.8,
+   "width": 6.6,
+   "same_band_pct": 100,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 4.5
+  },
+  "STK_ARE&M": {
+   "lo": 33.6,
+   "hi": 44.0,
+   "width": 10.3,
+   "same_band_pct": 82,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 38.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 10.0
+  },
+  "STK_BALKRISIND": {
+   "lo": 41.8,
+   "hi": 49.2,
+   "width": 7.4,
+   "same_band_pct": 93,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 5.4
+  },
+  "STK_GLENMARK": {
+   "lo": 39.1,
+   "hi": 48.1,
+   "width": 9.0,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.3,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.6
+  },
+  "STK_PAGEIND": {
+   "lo": 38.7,
+   "hi": 47.9,
+   "width": 9.3,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 42.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 9.3
+  },
+  "STK_HSCL": {
+   "lo": 40.6,
+   "hi": 50.2,
+   "width": 9.6,
+   "same_band_pct": 89,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 8.2
+  },
+  "STK_JKTYRE": {
+   "lo": 41.1,
+   "hi": 51.2,
+   "width": 10.0,
+   "same_band_pct": 84,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 8.9
+  },
+  "STK_PATANJALI": {
+   "lo": 39.2,
+   "hi": 49.6,
+   "width": 10.4,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 9.8
+  },
+  "STK_APLAPOLLO": {
+   "lo": 44.4,
+   "hi": 54.5,
+   "width": 10.1,
+   "same_band_pct": 55,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 9.6
+  },
+  "STK_AADHARHFC": {
+   "lo": 42.2,
+   "hi": 48.5,
+   "width": 6.3,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.3,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.1,
+   "width_weights": 4.9
+  },
+  "STK_BANDHANBNK": {
+   "lo": 39.6,
+   "hi": 47.3,
+   "width": 7.7,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 6.4
+  },
+  "STK_DLF": {
+   "lo": 39.5,
+   "hi": 48.7,
+   "width": 9.2,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 7.9
+  },
+  "STK_MANKIND": {
+   "lo": 40.4,
+   "hi": 48.6,
+   "width": 8.3,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.7
+  },
+  "STK_ESCORTS": {
+   "lo": 44.0,
+   "hi": 53.0,
+   "width": 9.0,
+   "same_band_pct": 66,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 8.2
+  },
+  "STK_ASHOKLEY": {
+   "lo": 46.5,
+   "hi": 54.2,
+   "width": 7.7,
+   "same_band_pct": 46,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 6.7
+  },
+  "STK_MCX": {
+   "lo": 38.1,
+   "hi": 51.7,
+   "width": 13.5,
+   "same_band_pct": 81,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 13.5
+  },
+  "STK_LALPATHLAB": {
+   "lo": 38.7,
+   "hi": 52.2,
+   "width": 13.5,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 12.8
+  },
+  "STK_AIAENG": {
+   "lo": 41.7,
+   "hi": 49.1,
+   "width": 7.4,
+   "same_band_pct": 94,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 6.3
+  },
+  "STK_ASIANPAINT": {
+   "lo": 43.4,
+   "hi": 52.0,
+   "width": 8.7,
+   "same_band_pct": 74,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 7.7
+  },
+  "STK_BRIGADE": {
+   "lo": 40.2,
+   "hi": 49.4,
+   "width": 9.2,
+   "same_band_pct": 92,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 8.2
+  },
+  "STK_BALRAMCHIN": {
+   "lo": 45.0,
+   "hi": 54.0,
+   "width": 8.9,
+   "same_band_pct": 54,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 8.2
+  },
+  "STK_OFSS": {
+   "lo": 38.9,
+   "hi": 50.6,
+   "width": 11.7,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 11.5
+  },
+  "STK_LTM": {
+   "lo": 42.8,
+   "hi": 52.8,
+   "width": 10.0,
+   "same_band_pct": 71,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 8.9
+  },
+  "STK_AWL": {
+   "lo": 41.0,
+   "hi": 52.7,
+   "width": 11.8,
+   "same_band_pct": 76,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 11.7
+  },
+  "STK_DIXON": {
+   "lo": 39.3,
+   "hi": 49.7,
+   "width": 10.4,
+   "same_band_pct": 91,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 9.3
+  },
+  "STK_LLOYDSME": {
+   "lo": 40.6,
+   "hi": 48.0,
+   "width": 7.5,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.4,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 4.8,
+   "width_weights": 5.5
+  },
+  "STK_MARUTI": {
+   "lo": 44.9,
+   "hi": 53.1,
+   "width": 8.3,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 7.0
+  },
+  "STK_TITAN": {
+   "lo": 41.5,
+   "hi": 52.2,
+   "width": 10.7,
+   "same_band_pct": 80,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 10.2
+  },
+  "STK_DABUR": {
+   "lo": 42.4,
+   "hi": 51.4,
+   "width": 9.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.4
+  },
+  "STK_RAILTEL": {
+   "lo": 43.0,
+   "hi": 52.1,
+   "width": 9.1,
+   "same_band_pct": 78,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 8.1
+  },
+  "STK_CUB": {
+   "lo": 44.6,
+   "hi": 52.1,
+   "width": 7.4,
+   "same_band_pct": 73,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 6.2
+  },
+  "STK_TECHNOE": {
+   "lo": 44.8,
+   "hi": 52.2,
+   "width": 7.4,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 6.4
+  },
+  "STK_HAVELLS": {
+   "lo": 42.6,
+   "hi": 51.8,
+   "width": 9.2,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.1
+  },
+  "STK_CIPLA": {
+   "lo": 44.8,
+   "hi": 52.4,
+   "width": 7.6,
+   "same_band_pct": 67,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 6.7
+  },
+  "STK_HINDCOPPER": {
+   "lo": 42.2,
+   "hi": 54.0,
+   "width": 11.8,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 11.0
+  },
+  "STK_PPLPHARMA": {
+   "lo": 40.4,
+   "hi": 53.9,
+   "width": 13.5,
+   "same_band_pct": 69,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.7,
+   "band": "Accumulate",
+   "inputs": 6,
+   "width_anchors": 4.1,
+   "width_weights": 13.2
+  },
+  "STK_LTFOODS": {
+   "lo": 44.6,
+   "hi": 53.8,
+   "width": 9.2,
+   "same_band_pct": 57,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.1
+  },
+  "STK_DEEPAKNTR": {
+   "lo": 40.9,
+   "hi": 47.4,
+   "width": 6.5,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 44.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 4.8
+  },
+  "STK_HDBFS": {
+   "lo": 42.0,
+   "hi": 48.7,
+   "width": 6.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.6,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.0,
+   "width_weights": 5.4
+  },
+  "STK_HOMEFIRST": {
+   "lo": 42.2,
+   "hi": 48.6,
+   "width": 6.4,
+   "same_band_pct": 97,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 4.9
+  },
+  "STK_MSUMI": {
+   "lo": 41.2,
+   "hi": 50.8,
+   "width": 9.5,
+   "same_band_pct": 86,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 8.3
+  },
+  "STK_BERGEPAINT": {
+   "lo": 42.3,
+   "hi": 50.8,
+   "width": 8.5,
+   "same_band_pct": 85,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 7.3
+  },
+  "STK_CASTROLIND": {
+   "lo": 43.0,
+   "hi": 53.5,
+   "width": 10.5,
+   "same_band_pct": 64,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.0,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 4.4,
+   "width_weights": 10.4
+  },
+  "STK_CONCORDBIO": {
+   "lo": 41.6,
+   "hi": 50.9,
+   "width": 9.4,
+   "same_band_pct": 85,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.2,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 8.1
+  },
+  "STK_GULFOILLUB": {
+   "lo": 40.8,
+   "hi": 47.2,
+   "width": 6.4,
+   "same_band_pct": 99,
+   "bands": [
+    "Accumulate"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 43.9,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 5.1
+  },
+  "STK_PVRINOX": {
+   "lo": 42.8,
+   "hi": 53.8,
+   "width": 11.0,
+   "same_band_pct": 63,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.4,
+   "band": "Accumulate",
+   "inputs": 8,
+   "width_anchors": 4.6,
+   "width_weights": 10.8
+  },
+  "STK_NIACL": {
+   "lo": 42.1,
+   "hi": 51.5,
+   "width": 9.3,
+   "same_band_pct": 80,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.7,
+   "band": "Accumulate",
+   "inputs": 6,
+   "width_anchors": 3.3,
+   "width_weights": 9.5
+  },
+  "STK_ANANTRAJ": {
+   "lo": 40.6,
+   "hi": 51.8,
+   "width": 11.2,
+   "same_band_pct": 80,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 10.3
+  },
+  "STK_MOTILALOFS": {
+   "lo": 45.3,
+   "hi": 56.6,
+   "width": 11.3,
+   "same_band_pct": 45,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 11.2
+  },
+  "STK_CEATLTD": {
+   "lo": 45.9,
+   "hi": 54.3,
+   "width": 8.4,
+   "same_band_pct": 45,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.4
+  },
+  "STK_KOTAKBANK": {
+   "lo": 47.1,
+   "hi": 55.9,
+   "width": 8.7,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 7.6
+  },
+  "STK_JSL": {
+   "lo": 47.7,
+   "hi": 52.7,
+   "width": 5.0,
+   "same_band_pct": 53,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 3.1
+  },
+  "STK_ENDURANCE": {
+   "lo": 44.3,
+   "hi": 52.0,
+   "width": 7.7,
+   "same_band_pct": 74,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 6.6
+  },
+  "STK_FEDERALBNK": {
+   "lo": 41.9,
+   "hi": 50.6,
+   "width": 8.8,
+   "same_band_pct": 88,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.2
+  },
+  "STK_MPHASIS": {
+   "lo": 46.2,
+   "hi": 52.7,
+   "width": 6.5,
+   "same_band_pct": 61,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 5.1
+  },
+  "STK_CHOLAFIN": {
+   "lo": 43.3,
+   "hi": 54.3,
+   "width": 11.0,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 11.2
+  },
+  "STK_PIDILITIND": {
+   "lo": 43.3,
+   "hi": 55.7,
+   "width": 12.4,
+   "same_band_pct": 57,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 11.6
+  },
+  "STK_ZFCVINDIA": {
+   "lo": 49.8,
+   "hi": 59.3,
+   "width": 9.4,
+   "same_band_pct": 89,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.7
+  },
+  "STK_SARDAEN": {
+   "lo": 47.4,
+   "hi": 53.1,
+   "width": 5.7,
+   "same_band_pct": 55,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 3.5
+  },
+  "STK_BEL": {
+   "lo": 40.4,
+   "hi": 51.9,
+   "width": 11.5,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 46.5,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 11.5
+  },
+  "STK_BIRET": {
+   "lo": 46.6,
+   "hi": 56.5,
+   "width": 9.9,
+   "same_band_pct": 66,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.5,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.4,
+   "width_weights": 8.2
+  },
+  "STK_CONCOR": {
+   "lo": 47.2,
+   "hi": 55.2,
+   "width": 8.1,
+   "same_band_pct": 64,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 6.6
+  },
+  "STK_JSWSTEEL": {
+   "lo": 30.5,
+   "hi": 39.7,
+   "width": 9.2,
+   "same_band_pct": 52,
+   "bands": [
+    "Buy",
+    "Accumulate"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 35.1,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 7.4
+  },
+  "STK_CRISIL": {
+   "lo": 43.9,
+   "hi": 56.6,
+   "width": 12.7,
+   "same_band_pct": 54,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.3,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 12.3
+  },
+  "STK_KEC": {
+   "lo": 44.8,
+   "hi": 55.7,
+   "width": 10.9,
+   "same_band_pct": 50,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 10.1
+  },
+  "STK_MGL": {
+   "lo": 46.4,
+   "hi": 51.6,
+   "width": 5.2,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 3.3
+  },
+  "STK_POLYCAB": {
+   "lo": 45.9,
+   "hi": 56.6,
+   "width": 10.7,
+   "same_band_pct": 60,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 9.6
+  },
+  "STK_UCOBANK": {
+   "lo": 45.6,
+   "hi": 54.7,
+   "width": 9.1,
+   "same_band_pct": 50,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 8.4
+  },
+  "STK_ABB": {
+   "lo": 45.3,
+   "hi": 59.4,
+   "width": 14.1,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.6,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.4,
+   "width_weights": 14.0
+  },
+  "STK_CCL": {
+   "lo": 45.1,
+   "hi": 52.1,
+   "width": 7.0,
+   "same_band_pct": 69,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 48.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 5.5
+  },
+  "STK_PARADEEP": {
+   "lo": 44.8,
+   "hi": 55.2,
+   "width": 10.5,
+   "same_band_pct": 54,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.9,
+   "width_weights": 9.3
+  },
+  "STK_POWERINDIA": {
+   "lo": 44.5,
+   "hi": 56.9,
+   "width": 12.4,
+   "same_band_pct": 54,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 12.3
+  },
+  "STK_INTELLECT": {
+   "lo": 45.2,
+   "hi": 54.2,
+   "width": 8.9,
+   "same_band_pct": 53,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.8,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.1
+  },
+  "STK_USHAMART": {
+   "lo": 46.3,
+   "hi": 53.2,
+   "width": 6.9,
+   "same_band_pct": 56,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.7,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 5.4
+  },
+  "STK_DEEPAKFERT": {
+   "lo": 42.9,
+   "hi": 51.3,
+   "width": 8.4,
+   "same_band_pct": 81,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.0
+  },
+  "STK_SAGILITY": {
+   "lo": 46.5,
+   "hi": 53.4,
+   "width": 7.0,
+   "same_band_pct": 48,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.0,
+   "band": "Accumulate",
+   "inputs": 7,
+   "width_anchors": 4.2,
+   "width_weights": 5.2
+  },
+  "STK_MANAPPURAM": {
+   "lo": 45.7,
+   "hi": 52.3,
+   "width": 6.6,
+   "same_band_pct": 64,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 5.5
+  },
+  "STK_SUZLON": {
+   "lo": 46.9,
+   "hi": 55.1,
+   "width": 8.2,
+   "same_band_pct": 64,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 8.2
+  },
+  "STK_GRSE": {
+   "lo": 45.2,
+   "hi": 56.0,
+   "width": 10.8,
+   "same_band_pct": 56,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 10.1
+  },
+  "STK_HEXT": {
+   "lo": 46.3,
+   "hi": 54.1,
+   "width": 7.8,
+   "same_band_pct": 53,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.4,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.2,
+   "width_weights": 6.5
+  },
+  "STK_NBCC": {
+   "lo": 45.1,
+   "hi": 55.5,
+   "width": 10.4,
+   "same_band_pct": 52,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.0
+  },
+  "STK_RITES": {
+   "lo": 47.6,
+   "hi": 54.5,
+   "width": 6.8,
+   "same_band_pct": 66,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 5.4
+  },
+  "STK_URBANCO": {
+   "lo": 40.8,
+   "hi": 52.8,
+   "width": 11.9,
+   "same_band_pct": 73,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 47.3,
+   "band": "Accumulate",
+   "inputs": 5,
+   "width_anchors": 3.2,
+   "width_weights": 12.4
+  },
+  "STK_BBOX": {
+   "lo": 45.5,
+   "hi": 57.6,
+   "width": 12.0,
+   "same_band_pct": 61,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 11.8
+  },
+  "STK_MINDACORP": {
+   "lo": 46.9,
+   "hi": 56.7,
+   "width": 9.8,
+   "same_band_pct": 69,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 8.5
+  },
+  "STK_BAJFINANCE": {
+   "lo": 46.9,
+   "hi": 58.4,
+   "width": 11.5,
+   "same_band_pct": 70,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 12.3
+  },
+  "STK_IRB": {
+   "lo": 46.2,
+   "hi": 56.3,
+   "width": 10.2,
+   "same_band_pct": 62,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 8.9
+  },
+  "STK_IRFC": {
+   "lo": 45.8,
+   "hi": 53.9,
+   "width": 8.0,
+   "same_band_pct": 54,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.0,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 7.6
+  },
+  "STK_KPRMILL": {
+   "lo": 44.7,
+   "hi": 54.7,
+   "width": 9.9,
+   "same_band_pct": 58,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 49.4,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 9.2
+  },
+  "STK_VBL": {
+   "lo": 47.8,
+   "hi": 59.2,
+   "width": 11.4,
+   "same_band_pct": 77,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.0,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.7,
+   "width_weights": 11.7
+  },
+  "STK_ABSLAMC": {
+   "lo": 43.9,
+   "hi": 57.9,
+   "width": 14.0,
+   "same_band_pct": 58,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 13.9
+  },
+  "STK_GODFRYPHLP": {
+   "lo": 45.3,
+   "hi": 57.3,
+   "width": 12.0,
+   "same_band_pct": 67,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 11.4
+  },
+  "STK_TARIL": {
+   "lo": 41.3,
+   "hi": 50.5,
+   "width": 9.2,
+   "same_band_pct": 88,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 45.6,
+   "band": "Accumulate",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 7.5
+  },
+  "STK_BRITANNIA": {
+   "lo": 46.9,
+   "hi": 56.4,
+   "width": 9.4,
+   "same_band_pct": 63,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 9.2
+  },
+  "STK_IREDA": {
+   "lo": 47.8,
+   "hi": 54.8,
+   "width": 6.9,
+   "same_band_pct": 72,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 5.7
+  },
+  "STK_CAMS": {
+   "lo": 46.7,
+   "hi": 57.7,
+   "width": 11.0,
+   "same_band_pct": 69,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 11.7
+  },
+  "STK_AUBANK": {
+   "lo": 49.3,
+   "hi": 56.6,
+   "width": 7.3,
+   "same_band_pct": 85,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 6.5
+  },
+  "STK_NUVOCO": {
+   "lo": 50.6,
+   "hi": 58.1,
+   "width": 7.5,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 6.6
+  },
+  "STK_BELRISE": {
+   "lo": 50.1,
+   "hi": 59.4,
+   "width": 9.3,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.5,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.2,
+   "width_weights": 8.8
+  },
+  "STK_GLAND": {
+   "lo": 46.5,
+   "hi": 57.1,
+   "width": 10.6,
+   "same_band_pct": 66,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.6
+  },
+  "STK_NEULANDLAB": {
+   "lo": 44.4,
+   "hi": 55.9,
+   "width": 11.5,
+   "same_band_pct": 52,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 50.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.5
+  },
+  "STK_SUPREMEIND": {
+   "lo": 48.3,
+   "hi": 58.5,
+   "width": 10.2,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 9.5
+  },
+  "STK_LEMONTREE": {
+   "lo": 50.4,
+   "hi": 59.5,
+   "width": 9.1,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 8.0
+  },
+  "STK_KEI": {
+   "lo": 50.7,
+   "hi": 60.4,
+   "width": 9.7,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 8.1
+  },
+  "STK_LTTS": {
+   "lo": 48.9,
+   "hi": 60.2,
+   "width": 11.3,
+   "same_band_pct": 84,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 10.5
+  },
+  "STK_ZEEL": {
+   "lo": 48.3,
+   "hi": 58.3,
+   "width": 10.1,
+   "same_band_pct": 81,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 9.4
+  },
+  "STK_APOLLOHOSP": {
+   "lo": 48.1,
+   "hi": 59.4,
+   "width": 11.3,
+   "same_band_pct": 77,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.3
+  },
+  "STK_KPITTECH": {
+   "lo": 47.5,
+   "hi": 56.5,
+   "width": 9.0,
+   "same_band_pct": 72,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 9.1
+  },
+  "STK_YESBANK": {
+   "lo": 48.2,
+   "hi": 57.8,
+   "width": 9.6,
+   "same_band_pct": 78,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.3
+  },
+  "STK_CLEAN": {
+   "lo": 49.7,
+   "hi": 58.4,
+   "width": 8.7,
+   "same_band_pct": 88,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.6
+  },
+  "STK_ELGIEQUIP": {
+   "lo": 48.0,
+   "hi": 59.8,
+   "width": 11.7,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 11.6
+  },
+  "STK_SHYAMMETL": {
+   "lo": 50.7,
+   "hi": 61.3,
+   "width": 10.7,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.6
+  },
+  "STK_NUVAMA": {
+   "lo": 48.1,
+   "hi": 59.5,
+   "width": 11.4,
+   "same_band_pct": 80,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 11.5
+  },
+  "STK_TECHM": {
+   "lo": 48.7,
+   "hi": 57.8,
+   "width": 9.1,
+   "same_band_pct": 82,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.8
+  },
+  "STK_CESC": {
+   "lo": 48.2,
+   "hi": 59.1,
+   "width": 10.9,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 10.3
+  },
+  "STK_GODREJPROP": {
+   "lo": 50.0,
+   "hi": 57.9,
+   "width": 8.0,
+   "same_band_pct": 90,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 6.8
+  },
+  "STK_JSWCEMENT": {
+   "lo": 48.5,
+   "hi": 55.8,
+   "width": 7.2,
+   "same_band_pct": 79,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.6,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.5,
+   "width_weights": 5.8
+  },
+  "STK_SUMICHEM": {
+   "lo": 50.8,
+   "hi": 59.1,
+   "width": 8.3,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 7.6
+  },
+  "STK_ADANIPORTS": {
+   "lo": 51.8,
+   "hi": 61.9,
+   "width": 10.1,
+   "same_band_pct": 94,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 9.6
+  },
+  "STK_INDHOTEL": {
+   "lo": 48.6,
+   "hi": 58.8,
+   "width": 10.3,
+   "same_band_pct": 82,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 9.4
+  },
+  "STK_MOTHERSON": {
+   "lo": 49.7,
+   "hi": 59.0,
+   "width": 9.3,
+   "same_band_pct": 88,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 8.2
+  },
+  "STK_MEESHO": {
+   "lo": 46.1,
+   "hi": 62.8,
+   "width": 16.6,
+   "same_band_pct": 71,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.8,
+   "band": "Hold",
+   "inputs": 4,
+   "width_anchors": 4.5,
+   "width_weights": 16.7
+  },
+  "STK_ZENTEC": {
+   "lo": 45.5,
+   "hi": 57.2,
+   "width": 11.8,
+   "same_band_pct": 61,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 11.8
+  },
+  "STK_AARTIIND": {
+   "lo": 47.5,
+   "hi": 57.2,
+   "width": 9.7,
+   "same_band_pct": 75,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 52.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 9.1
+  },
+  "STK_HYUNDAI": {
+   "lo": 50.2,
+   "hi": 59.5,
+   "width": 9.3,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.3,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.6,
+   "width_weights": 8.1
+  },
+  "STK_PIIND": {
+   "lo": 52.0,
+   "hi": 60.6,
+   "width": 8.6,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 7.8
+  },
+  "STK_SCHAEFFLER": {
+   "lo": 48.5,
+   "hi": 57.7,
+   "width": 9.2,
+   "same_band_pct": 82,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.3,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 8.3
+  },
+  "STK_MAZDOCK": {
+   "lo": 52.0,
+   "hi": 63.3,
+   "width": 11.3,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 10.3
+  },
+  "STK_SBICARD": {
+   "lo": 48.9,
+   "hi": 58.2,
+   "width": 9.3,
+   "same_band_pct": 84,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 8.3
+  },
+  "STK_ONESOURCE": {
+   "lo": 54.9,
+   "hi": 62.8,
+   "width": 7.9,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.4,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 4.0,
+   "width_weights": 7.0
+  },
+  "STK_PRIVISCL": {
+   "lo": 51.1,
+   "hi": 61.0,
+   "width": 9.9,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 10.0
+  },
+  "STK_HDFCAMC": {
+   "lo": 48.1,
+   "hi": 60.5,
+   "width": 12.5,
+   "same_band_pct": 78,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 12.7
+  },
+  "STK_SUNDARMFIN": {
+   "lo": 51.5,
+   "hi": 58.7,
+   "width": 7.2,
+   "same_band_pct": 96,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 6.4
+  },
+  "STK_UNITDSPR": {
+   "lo": 51.0,
+   "hi": 61.8,
+   "width": 10.8,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.9
+  },
+  "STK_MARICO": {
+   "lo": 46.5,
+   "hi": 63.1,
+   "width": 16.5,
+   "same_band_pct": 72,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 16.6
+  },
+  "STK_NESTLEIND": {
+   "lo": 50.0,
+   "hi": 61.3,
+   "width": 11.3,
+   "same_band_pct": 89,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 10.9
+  },
+  "STK_ACC": {
+   "lo": 52.4,
+   "hi": 61.0,
+   "width": 8.6,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.2
+  },
+  "STK_ANANDRATHI": {
+   "lo": 47.1,
+   "hi": 64.1,
+   "width": 17.0,
+   "same_band_pct": 73,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 17.1
+  },
+  "STK_GRAVITA": {
+   "lo": 52.9,
+   "hi": 63.4,
+   "width": 10.5,
+   "same_band_pct": 95,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 9.3
+  },
+  "STK_KSB": {
+   "lo": 53.2,
+   "hi": 63.5,
+   "width": 10.3,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.8,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.8,
+   "width_weights": 10.0
+  },
+  "STK_HBLENGINE": {
+   "lo": 50.2,
+   "hi": 61.2,
+   "width": 11.0,
+   "same_band_pct": 89,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 10.2
+  },
+  "STK_SOLARINDS": {
+   "lo": 48.6,
+   "hi": 65.1,
+   "width": 16.5,
+   "same_band_pct": 76,
+   "bands": [
+    "Accumulate",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.0,
+   "width_weights": 17.0
+  },
+  "STK_BSE": {
+   "lo": 45.6,
+   "hi": 60.7,
+   "width": 15.1,
+   "same_band_pct": 68,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 53.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 16.1
+  },
+  "STK_GVT&D": {
+   "lo": 48.0,
+   "hi": 64.2,
+   "width": 16.2,
+   "same_band_pct": 74,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.6,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 3.7,
+   "width_weights": 16.3
+  },
+  "STK_SONACOMS": {
+   "lo": 53.4,
+   "hi": 66.6,
+   "width": 13.2,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 13.5
+  },
+  "STK_TRITURBINE": {
+   "lo": 50.5,
+   "hi": 61.7,
+   "width": 11.2,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 10.7
+  },
+  "STK_IRCON": {
+   "lo": 52.2,
+   "hi": 60.9,
+   "width": 8.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 7.7
+  },
+  "STK_ADANIPOWER": {
+   "lo": 49.8,
+   "hi": 62.2,
+   "width": 12.3,
+   "same_band_pct": 87,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 12.0
+  },
+  "STK_POWERGRID": {
+   "lo": 54.1,
+   "hi": 59.7,
+   "width": 5.5,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 3.5
+  },
+  "STK_MMTC": {
+   "lo": 52.9,
+   "hi": 61.6,
+   "width": 8.8,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.3
+  },
+  "STK_TATASTEEL": {
+   "lo": 56.8,
+   "hi": 62.1,
+   "width": 5.3,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 3.4
+  },
+  "STK_NYKAA": {
+   "lo": 52.3,
+   "hi": 62.8,
+   "width": 10.5,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 11.6
+  },
+  "STK_NAM-INDIA": {
+   "lo": 48.5,
+   "hi": 62.9,
+   "width": 14.4,
+   "same_band_pct": 81,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 13.6
+  },
+  "STK_NAVA": {
+   "lo": 54.5,
+   "hi": 61.2,
+   "width": 6.7,
+   "same_band_pct": 100,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 5.4
+  },
+  "STK_COFORGE": {
+   "lo": 54.2,
+   "hi": 64.5,
+   "width": 10.3,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.0
+  },
+  "STK_BAJAJFINSV": {
+   "lo": 55.6,
+   "hi": 64.4,
+   "width": 8.8,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.9,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.6,
+   "width_weights": 7.6
+  },
+  "STK_EXIDEIND": {
+   "lo": 53.3,
+   "hi": 61.8,
+   "width": 8.5,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 6.9
+  },
+  "STK_RAMCOCEM": {
+   "lo": 56.7,
+   "hi": 64.8,
+   "width": 8.1,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.5
+  },
+  "STK_ITCHOTELS": {
+   "lo": 54.7,
+   "hi": 63.3,
+   "width": 8.7,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.4,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 4.1,
+   "width_weights": 7.6
+  },
+  "STK_JSWINFRA": {
+   "lo": 50.3,
+   "hi": 62.1,
+   "width": 11.8,
+   "same_band_pct": 89,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 56.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 10.7
+  },
+  "STK_CEMPRO": {
+   "lo": 46.0,
+   "hi": 57.7,
+   "width": 11.6,
+   "same_band_pct": 63,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 51.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 11.4
+  },
+  "STK_CYIENT": {
+   "lo": 52.9,
+   "hi": 63.1,
+   "width": 10.2,
+   "same_band_pct": 95,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.0
+  },
+  "STK_LINDEINDIA": {
+   "lo": 51.1,
+   "hi": 62.6,
+   "width": 11.5,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 11.3
+  },
+  "STK_WHIRLPOOL": {
+   "lo": 50.9,
+   "hi": 59.3,
+   "width": 8.3,
+   "same_band_pct": 95,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 55.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.1
+  },
+  "STK_MEDANTA": {
+   "lo": 50.5,
+   "hi": 62.1,
+   "width": 11.6,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.9
+  },
+  "STK_HEGAM": {
+   "lo": 68.1,
+   "hi": 75.2,
+   "width": 7.1,
+   "same_band_pct": 99,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 6.4
+  },
+  "STK_HAL": {
+   "lo": 50.0,
+   "hi": 65.7,
+   "width": 15.6,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 15.2
+  },
+  "STK_INOXINDIA": {
+   "lo": 50.5,
+   "hi": 65.3,
+   "width": 14.9,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.1,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 3.2,
+   "width_weights": 15.7
+  },
+  "STK_HONAUT": {
+   "lo": 55.5,
+   "hi": 65.9,
+   "width": 10.4,
+   "same_band_pct": 86,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.7
+  },
+  "STK_LGEINDIA": {
+   "lo": 52.7,
+   "hi": 65.3,
+   "width": 12.6,
+   "same_band_pct": 85,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.5,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 4.9,
+   "width_weights": 11.9
+  },
+  "STK_BOSCHLTD": {
+   "lo": 53.4,
+   "hi": 68.1,
+   "width": 14.7,
+   "same_band_pct": 74,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 15.1
+  },
+  "STK_OLECTRA": {
+   "lo": 52.9,
+   "hi": 61.5,
+   "width": 8.6,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 57.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 8.0
+  },
+  "STK_TDPOWERSYS": {
+   "lo": 50.8,
+   "hi": 66.1,
+   "width": 15.4,
+   "same_band_pct": 77,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 16.1
+  },
+  "STK_ACUTAAS": {
+   "lo": 52.5,
+   "hi": 65.2,
+   "width": 12.7,
+   "same_band_pct": 85,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 12.9
+  },
+  "STK_TATAELXSI": {
+   "lo": 53.8,
+   "hi": 64.6,
+   "width": 10.9,
+   "same_band_pct": 90,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 10.7
+  },
+  "STK_ANGELONE": {
+   "lo": 57.1,
+   "hi": 70.7,
+   "width": 13.6,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 13.2
+  },
+  "STK_NAUKRI": {
+   "lo": 55.9,
+   "hi": 64.8,
+   "width": 8.9,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.9,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.5,
+   "width_weights": 7.8
+  },
+  "STK_ASTRAL": {
+   "lo": 53.5,
+   "hi": 63.4,
+   "width": 9.9,
+   "same_band_pct": 95,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.5
+  },
+  "STK_IGL": {
+   "lo": 54.1,
+   "hi": 62.4,
+   "width": 8.4,
+   "same_band_pct": 98,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 6.9
+  },
+  "STK_VOGL": {
+   "lo": 56.5,
+   "hi": 63.3,
+   "width": 6.9,
+   "same_band_pct": 97,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.5,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 5.5,
+   "width_weights": 4.9
+  },
+  "STK_CPPLUS": {
+   "lo": 52.3,
+   "hi": 66.6,
+   "width": 14.3,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.1,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 14.2
+  },
+  "STK_AIIL": {
+   "lo": 54.5,
+   "hi": 64.1,
+   "width": 9.6,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.2,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.8,
+   "width_weights": 8.5
+  },
+  "STK_DATAPATTNS": {
+   "lo": 51.9,
+   "hi": 64.3,
+   "width": 12.5,
+   "same_band_pct": 88,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 12.8
+  },
+  "STK_DMART": {
+   "lo": 54.5,
+   "hi": 63.8,
+   "width": 9.3,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.7
+  },
+  "STK_NETWEB": {
+   "lo": 50.5,
+   "hi": 65.5,
+   "width": 15.1,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 15.1
+  },
+  "STK_APARINDS": {
+   "lo": 52.9,
+   "hi": 67.6,
+   "width": 14.7,
+   "same_band_pct": 74,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 14.7
+  },
+  "STK_BHARATFORG": {
+   "lo": 52.4,
+   "hi": 63.4,
+   "width": 11.1,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 10.9
+  },
+  "STK_GROWW": {
+   "lo": 52.7,
+   "hi": 66.7,
+   "width": 13.9,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.0,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 13.9
+  },
+  "STK_PERSISTENT": {
+   "lo": 54.9,
+   "hi": 66.7,
+   "width": 11.8,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.4
+  },
+  "STK_PIRAMALFIN": {
+   "lo": 54.3,
+   "hi": 62.2,
+   "width": 8.0,
+   "same_band_pct": 99,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 58.6,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 4.7,
+   "width_weights": 6.2
+  },
+  "STK_INDUSINDBK": {
+   "lo": 57.4,
+   "hi": 65.6,
+   "width": 8.2,
+   "same_band_pct": 85,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 7.1
+  },
+  "STK_HFCL": {
+   "lo": 55.4,
+   "hi": 66.3,
+   "width": 10.9,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 10.6
+  },
+  "STK_RAINBOW": {
+   "lo": 56.9,
+   "hi": 66.5,
+   "width": 9.6,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.0
+  },
+  "STK_CROMPTON": {
+   "lo": 61.8,
+   "hi": 73.1,
+   "width": 11.2,
+   "same_band_pct": 71,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.1,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 6.7,
+   "width_weights": 9.4
+  },
+  "STK_ELECON": {
+   "lo": 54.5,
+   "hi": 64.3,
+   "width": 9.8,
+   "same_band_pct": 93,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 8.8
+  },
+  "STK_TIMKEN": {
+   "lo": 57.1,
+   "hi": 67.3,
+   "width": 10.2,
+   "same_band_pct": 77,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 63.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.6
+  },
+  "STK_SHREECEM": {
+   "lo": 57.3,
+   "hi": 66.7,
+   "width": 9.4,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 8.7
+  },
+  "STK_ANTHEM": {
+   "lo": 54.1,
+   "hi": 67.7,
+   "width": 13.6,
+   "same_band_pct": 76,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.0,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 3.2,
+   "width_weights": 13.8
+  },
+  "STK_TVSMOTOR": {
+   "lo": 52.8,
+   "hi": 65.4,
+   "width": 12.6,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 12.4
+  },
+  "STK_CARTRADE": {
+   "lo": 57.2,
+   "hi": 65.9,
+   "width": 8.7,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 8.7
+  },
+  "STK_CUPID": {
+   "lo": 54.2,
+   "hi": 68.0,
+   "width": 13.9,
+   "same_band_pct": 75,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 15.2
+  },
+  "STK_RUBICON": {
+   "lo": 54.3,
+   "hi": 68.2,
+   "width": 13.9,
+   "same_band_pct": 75,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.2,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 3.5,
+   "width_weights": 13.6
+  },
+  "STK_GABRIEL": {
+   "lo": 53.9,
+   "hi": 68.3,
+   "width": 14.4,
+   "same_band_pct": 71,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 14.5
+  },
+  "STK_GODREJCP": {
+   "lo": 57.7,
+   "hi": 65.5,
+   "width": 7.7,
+   "same_band_pct": 86,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 6.3
+  },
+  "STK_THERMAX": {
+   "lo": 56.8,
+   "hi": 65.6,
+   "width": 8.8,
+   "same_band_pct": 87,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.8
+  },
+  "STK_ICICIGI": {
+   "lo": 57.9,
+   "hi": 66.5,
+   "width": 8.6,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.6,
+   "band": "Hold",
+   "inputs": 8,
+   "width_anchors": 4.1,
+   "width_weights": 8.3
+  },
+  "STK_SCHNEIDER": {
+   "lo": 54.6,
+   "hi": 68.4,
+   "width": 13.8,
+   "same_band_pct": 72,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.6,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 14.6
+  },
+  "STK_POLYMED": {
+   "lo": 59.6,
+   "hi": 68.5,
+   "width": 8.8,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.8
+  },
+  "STK_VIJAYA": {
+   "lo": 54.2,
+   "hi": 68.7,
+   "width": 14.5,
+   "same_band_pct": 70,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.2,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 14.8
+  },
+  "STK_TRENT": {
+   "lo": 63.5,
+   "hi": 76.5,
+   "width": 13.0,
+   "same_band_pct": 83,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.2,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 13.2
+  },
+  "STK_ADANIGREEN": {
+   "lo": 54.7,
+   "hi": 66.1,
+   "width": 11.4,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.4,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.4
+  },
+  "STK_IKS": {
+   "lo": 57.8,
+   "hi": 69.9,
+   "width": 12.1,
+   "same_band_pct": 56,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.8,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.2,
+   "width_weights": 12.4
+  },
+  "STK_RADICO": {
+   "lo": 52.5,
+   "hi": 64.9,
+   "width": 12.4,
+   "same_band_pct": 87,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 13.1
+  },
+  "STK_RELIANCE": {
+   "lo": 59.3,
+   "hi": 67.2,
+   "width": 7.8,
+   "same_band_pct": 72,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 63.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 6.4
+  },
+  "STK_DIVISLAB": {
+   "lo": 55.4,
+   "hi": 69.8,
+   "width": 14.5,
+   "same_band_pct": 65,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 63.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 14.2
+  },
+  "STK_CDSL": {
+   "lo": 53.6,
+   "hi": 65.1,
+   "width": 11.5,
+   "same_band_pct": 89,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 59.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.5
+  },
+  "STK_AFFLE": {
+   "lo": 55.3,
+   "hi": 64.6,
+   "width": 9.3,
+   "same_band_pct": 92,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.5,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.6
+  },
+  "STK_AMBUJACEM": {
+   "lo": 59.0,
+   "hi": 68.7,
+   "width": 9.7,
+   "same_band_pct": 63,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 63.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 8.5
+  },
+  "STK_TBOTEK": {
+   "lo": 58.8,
+   "hi": 68.9,
+   "width": 10.0,
+   "same_band_pct": 60,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.1,
+   "band": "Hold",
+   "inputs": 7,
+   "width_anchors": 4.4,
+   "width_weights": 9.9
+  },
+  "STK_SYRMA": {
+   "lo": 57.6,
+   "hi": 69.9,
+   "width": 12.3,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 12.9
+  },
+  "STK_JKCEMENT": {
+   "lo": 60.7,
+   "hi": 69.1,
+   "width": 8.4,
+   "same_band_pct": 49,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 8.3
+  },
+  "STK_TTML": {
+   "lo": 57.6,
+   "hi": 66.3,
+   "width": 8.7,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 62.5,
+   "band": "Hold",
+   "inputs": 5,
+   "width_anchors": 4.5,
+   "width_weights": 8.3
+  },
+  "STK_AEGISLOG": {
+   "lo": 57.8,
+   "hi": 71.0,
+   "width": 13.1,
+   "same_band_pct": 55,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 12.9
+  },
+  "STK_WELSPUNLIV": {
+   "lo": 61.7,
+   "hi": 73.3,
+   "width": 11.6,
+   "same_band_pct": 71,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 11.2
+  },
+  "STK_KIRLOSBROS": {
+   "lo": 56.8,
+   "hi": 64.9,
+   "width": 8.0,
+   "same_band_pct": 91,
+   "bands": [
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.8,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.0
+  },
+  "STK_CUMMINSIND": {
+   "lo": 57.5,
+   "hi": 70.8,
+   "width": 13.3,
+   "same_band_pct": 53,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 13.9
+  },
+  "STK_ADANIENT": {
+   "lo": 55.4,
+   "hi": 66.9,
+   "width": 11.5,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 10.7
+  },
+  "STK_NAVINFLUOR": {
+   "lo": 57.4,
+   "hi": 70.8,
+   "width": 13.5,
+   "same_band_pct": 54,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.0,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 14.0
+  },
+  "STK_UTIAMC": {
+   "lo": 61.5,
+   "hi": 68.3,
+   "width": 6.8,
+   "same_band_pct": 52,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 5.4
+  },
+  "STK_JBMA": {
+   "lo": 61.6,
+   "hi": 69.9,
+   "width": 8.4,
+   "same_band_pct": 58,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.4
+  },
+  "STK_GODREJIND": {
+   "lo": 61.9,
+   "hi": 69.0,
+   "width": 7.1,
+   "same_band_pct": 60,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 6.1
+  },
+  "STK_ATGL": {
+   "lo": 55.9,
+   "hi": 65.2,
+   "width": 9.2,
+   "same_band_pct": 89,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.9,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.5
+  },
+  "STK_ABCAPITAL": {
+   "lo": 64.7,
+   "hi": 72.3,
+   "width": 7.7,
+   "same_band_pct": 88,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.4
+  },
+  "STK_GMDCLTD": {
+   "lo": 65.1,
+   "hi": 73.2,
+   "width": 8.1,
+   "same_band_pct": 91,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.5,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 7.5
+  },
+  "STK_KFINTECH": {
+   "lo": 59.6,
+   "hi": 70.8,
+   "width": 11.2,
+   "same_band_pct": 54,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.0
+  },
+  "STK_AETHER": {
+   "lo": 60.4,
+   "hi": 73.6,
+   "width": 13.2,
+   "same_band_pct": 68,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.5,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 13.2
+  },
+  "STK_PHOENIXLTD": {
+   "lo": 59.4,
+   "hi": 71.4,
+   "width": 12.0,
+   "same_band_pct": 54,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 11.6
+  },
+  "STK_HONASA": {
+   "lo": 57.1,
+   "hi": 71.6,
+   "width": 14.5,
+   "same_band_pct": 46,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.2,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.4,
+   "width_weights": 14.7
+  },
+  "STK_LTF": {
+   "lo": 62.2,
+   "hi": 68.8,
+   "width": 6.6,
+   "same_band_pct": 55,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 65.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 5.5
+  },
+  "STK_CGPOWER": {
+   "lo": 53.0,
+   "hi": 67.2,
+   "width": 14.2,
+   "same_band_pct": 76,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 61.3,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 15.1
+  },
+  "STK_EMBASSY": {
+   "lo": 63.3,
+   "hi": 71.2,
+   "width": 7.9,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.9,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.6,
+   "width_weights": 6.6
+  },
+  "STK_LT": {
+   "lo": 63.8,
+   "hi": 71.8,
+   "width": 8.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 6.8
+  },
+  "STK_SANSERA": {
+   "lo": 58.9,
+   "hi": 72.2,
+   "width": 13.3,
+   "same_band_pct": 56,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.3,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.2,
+   "width_weights": 13.8
+  },
+  "STK_SWIGGY": {
+   "lo": 60.2,
+   "hi": 70.4,
+   "width": 10.2,
+   "same_band_pct": 53,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.3,
+   "band": "Trim",
+   "inputs": 5,
+   "width_anchors": 3.5,
+   "width_weights": 9.9
+  },
+  "STK_VMM": {
+   "lo": 61.5,
+   "hi": 69.4,
+   "width": 8.0,
+   "same_band_pct": 56,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.2,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.9,
+   "width_weights": 7.5
+  },
+  "STK_ICICIAMC": {
+   "lo": 56.1,
+   "hi": 75.2,
+   "width": 19.1,
+   "same_band_pct": 56,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.8,
+   "band": "Trim",
+   "inputs": 5,
+   "width_anchors": 4.6,
+   "width_weights": 18.7
+  },
+  "STK_TATACONSUM": {
+   "lo": 60.7,
+   "hi": 69.9,
+   "width": 9.2,
+   "same_band_pct": 56,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.3
+  },
+  "STK_JUBLINGREA": {
+   "lo": 63.9,
+   "hi": 70.9,
+   "width": 7.0,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 5.5
+  },
+  "STK_LAURUSLABS": {
+   "lo": 59.4,
+   "hi": 72.7,
+   "width": 13.3,
+   "same_band_pct": 58,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 13.3
+  },
+  "STK_SIEMENS": {
+   "lo": 60.6,
+   "hi": 72.4,
+   "width": 11.7,
+   "same_band_pct": 62,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.5,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.0,
+   "width_weights": 12.5
+  },
+  "STK_ASTERDM": {
+   "lo": 62.1,
+   "hi": 73.9,
+   "width": 11.8,
+   "same_band_pct": 73,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 11.8
+  },
+  "STK_SRF": {
+   "lo": 63.7,
+   "hi": 72.0,
+   "width": 8.4,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.7,
+   "width_weights": 6.8
+  },
+  "STK_TATACAP": {
+   "lo": 63.2,
+   "hi": 70.6,
+   "width": 7.4,
+   "same_band_pct": 74,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.4,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 4.1,
+   "width_weights": 6.1
+  },
+  "STK_PTCIL": {
+   "lo": 59.1,
+   "hi": 72.7,
+   "width": 13.7,
+   "same_band_pct": 61,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 13.2
+  },
+  "STK_RKFORGE": {
+   "lo": 59.9,
+   "hi": 73.3,
+   "width": 13.5,
+   "same_band_pct": 65,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 13.8
+  },
+  "STK_SAILIFE": {
+   "lo": 59.9,
+   "hi": 71.7,
+   "width": 11.8,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.3,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 12.1
+  },
+  "STK_TORNTPHARM": {
+   "lo": 59.8,
+   "hi": 72.2,
+   "width": 12.5,
+   "same_band_pct": 60,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.5,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 13.3
+  },
+  "STK_VOLTAS": {
+   "lo": 60.8,
+   "hi": 69.8,
+   "width": 9.0,
+   "same_band_pct": 54,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 8.5
+  },
+  "STK_BEML": {
+   "lo": 60.0,
+   "hi": 71.7,
+   "width": 11.7,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 11.4
+  },
+  "STK_RHIM": {
+   "lo": 61.0,
+   "hi": 71.7,
+   "width": 10.7,
+   "same_band_pct": 63,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.8,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 5.8,
+   "width_weights": 9.6
+  },
+  "STK_ENRIN": {
+   "lo": 54.5,
+   "hi": 68.3,
+   "width": 13.8,
+   "same_band_pct": 70,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 63.1,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 3.7,
+   "width_weights": 13.8
+  },
+  "STK_CARBORUNIV": {
+   "lo": 61.4,
+   "hi": 73.9,
+   "width": 12.5,
+   "same_band_pct": 71,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 12.8
+  },
+  "STK_FSL": {
+   "lo": 65.0,
+   "hi": 71.8,
+   "width": 6.8,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 5.6
+  },
+  "STK_FLUOROCHEM": {
+   "lo": 60.8,
+   "hi": 73.5,
+   "width": 12.7,
+   "same_band_pct": 67,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 13.2
+  },
+  "STK_PAYTM": {
+   "lo": 60.6,
+   "hi": 73.7,
+   "width": 13.1,
+   "same_band_pct": 65,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.1,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.4,
+   "width_weights": 13.3
+  },
+  "STK_UNOMINDA": {
+   "lo": 60.0,
+   "hi": 72.1,
+   "width": 12.0,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 11.4
+  },
+  "STK_INOXWIND": {
+   "lo": 63.5,
+   "hi": 70.8,
+   "width": 7.3,
+   "same_band_pct": 77,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.5,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.4,
+   "width_weights": 6.0
+  },
+  "STK_TEGA": {
+   "lo": 65.0,
+   "hi": 71.8,
+   "width": 6.7,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.2,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.4,
+   "width_weights": 6.3
+  },
+  "STK_ICICILIFE": {
+   "lo": 62.6,
+   "hi": 71.8,
+   "width": 9.2,
+   "same_band_pct": 74,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.9,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.3,
+   "width_weights": 8.6
+  },
+  "STK_BHEL": {
+   "lo": 57.2,
+   "hi": 69.2,
+   "width": 11.9,
+   "same_band_pct": 62,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 64.1,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 11.9
+  },
+  "STK_FIRSTCRY": {
+   "lo": 62.8,
+   "hi": 72.0,
+   "width": 9.1,
+   "same_band_pct": 75,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.6,
+   "band": "Trim",
+   "inputs": 5,
+   "width_anchors": 3.4,
+   "width_weights": 8.5
+  },
+  "STK_MTARTECH": {
+   "lo": 61.4,
+   "hi": 73.9,
+   "width": 12.5,
+   "same_band_pct": 72,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 12.6
+  },
+  "STK_ULTRACEMCO": {
+   "lo": 64.4,
+   "hi": 73.5,
+   "width": 9.1,
+   "same_band_pct": 87,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 8.5
+  },
+  "STK_UBL": {
+   "lo": 62.5,
+   "hi": 72.4,
+   "width": 9.9,
+   "same_band_pct": 75,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 9.3
+  },
+  "STK_AZAD": {
+   "lo": 61.7,
+   "hi": 73.3,
+   "width": 11.6,
+   "same_band_pct": 72,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.1,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 11.2
+  },
+  "STK_BAJAJHFL": {
+   "lo": 63.9,
+   "hi": 71.0,
+   "width": 7.1,
+   "same_band_pct": 81,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.8,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.6,
+   "width_weights": 6.3
+  },
+  "STK_GRAPHITE": {
+   "lo": 62.2,
+   "hi": 74.8,
+   "width": 12.7,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 13.2
+  },
+  "STK_OLAELEC": {
+   "lo": 66.8,
+   "hi": 73.7,
+   "width": 6.9,
+   "same_band_pct": 98,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.7,
+   "band": "Trim",
+   "inputs": 5,
+   "width_anchors": 4.1,
+   "width_weights": 5.5
+  },
+  "STK_NHPC": {
+   "lo": 65.6,
+   "hi": 72.1,
+   "width": 6.4,
+   "same_band_pct": 93,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 4.8
+  },
+  "STK_JPPOWER": {
+   "lo": 64.7,
+   "hi": 73.2,
+   "width": 8.6,
+   "same_band_pct": 88,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.5
+  },
+  "STK_SBILIFE": {
+   "lo": 64.5,
+   "hi": 72.6,
+   "width": 8.1,
+   "same_band_pct": 87,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.3,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.8,
+   "width_weights": 7.3
+  },
+  "STK_CHOICEIN": {
+   "lo": 65.1,
+   "hi": 73.8,
+   "width": 8.7,
+   "same_band_pct": 91,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 8.3
+  },
+  "STK_STARHEALTH": {
+   "lo": 61.0,
+   "hi": 72.3,
+   "width": 11.3,
+   "same_band_pct": 67,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.7,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.7,
+   "width_weights": 10.7
+  },
+  "STK_DALBHARAT": {
+   "lo": 66.5,
+   "hi": 75.2,
+   "width": 8.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 8.4
+  },
+  "STK_JWL": {
+   "lo": 63.5,
+   "hi": 72.4,
+   "width": 8.9,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.7
+  },
+  "STK_UPL": {
+   "lo": 66.6,
+   "hi": 73.2,
+   "width": 6.6,
+   "same_band_pct": 97,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.2,
+   "width_weights": 5.3
+  },
+  "STK_BATAINDIA": {
+   "lo": 63.9,
+   "hi": 70.6,
+   "width": 6.7,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 68.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 5.6
+  },
+  "STK_TATATECH": {
+   "lo": 49.0,
+   "hi": 59.3,
+   "width": 10.3,
+   "same_band_pct": 84,
+   "bands": [
+    "Accumulate",
+    "Hold"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 54.7,
+   "band": "Hold",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 10.9
+  },
+  "STK_TITAGARH": {
+   "lo": 61.2,
+   "hi": 70.5,
+   "width": 9.4,
+   "same_band_pct": 59,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.6
+  },
+  "STK_CRAFTSMAN": {
+   "lo": 64.3,
+   "hi": 75.9,
+   "width": 11.5,
+   "same_band_pct": 86,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.1,
+   "width_weights": 11.9
+  },
+  "STK_GALLANTT": {
+   "lo": 66.1,
+   "hi": 74.9,
+   "width": 8.8,
+   "same_band_pct": 94,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 7.6
+  },
+  "STK_PFOCUS": {
+   "lo": 62.7,
+   "hi": 75.8,
+   "width": 13.1,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 2.9,
+   "width_weights": 13.0
+  },
+  "STK_WOCKPHARMA": {
+   "lo": 63.2,
+   "hi": 75.7,
+   "width": 12.4,
+   "same_band_pct": 82,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.4,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.6,
+   "width_weights": 12.8
+  },
+  "STK_LENSKART": {
+   "lo": 63.5,
+   "hi": 74.3,
+   "width": 10.7,
+   "same_band_pct": 81,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.5,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 3.3,
+   "width_weights": 11.2
+  },
+  "STK_TATACHEM": {
+   "lo": 61.7,
+   "hi": 71.4,
+   "width": 9.6,
+   "same_band_pct": 68,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 67.6,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 5.4,
+   "width_weights": 8.4
+  },
+  "STK_DOMS": {
+   "lo": 62.7,
+   "hi": 74.5,
+   "width": 11.8,
+   "same_band_pct": 79,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.3,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.5,
+   "width_weights": 11.2
+  },
+  "STK_IDFCFIRSTB": {
+   "lo": 66.2,
+   "hi": 74.8,
+   "width": 8.6,
+   "same_band_pct": 95,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.5,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 8.0
+  },
+  "STK_KIRLOSENG": {
+   "lo": 63.7,
+   "hi": 75.9,
+   "width": 12.2,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.2,
+   "width_weights": 12.2
+  },
+  "STK_HDFCLIFE": {
+   "lo": 65.7,
+   "hi": 74.6,
+   "width": 9.0,
+   "same_band_pct": 93,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.2,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.3,
+   "width_weights": 8.0
+  },
+  "STK_RBLBANK": {
+   "lo": 63.3,
+   "hi": 74.7,
+   "width": 11.4,
+   "same_band_pct": 81,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 10.8
+  },
+  "STK_ASAHIINDIA": {
+   "lo": 67.3,
+   "hi": 77.6,
+   "width": 10.3,
+   "same_band_pct": 95,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 74.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 10.3
+  },
+  "STK_JSWENERGY": {
+   "lo": 63.7,
+   "hi": 72.1,
+   "width": 8.3,
+   "same_band_pct": 80,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.1
+  },
+  "STK_JUBLFOOD": {
+   "lo": 66.7,
+   "hi": 75.4,
+   "width": 8.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.4
+  },
+  "STK_ABDL": {
+   "lo": 63.7,
+   "hi": 74.4,
+   "width": 10.7,
+   "same_band_pct": 83,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.4,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.2,
+   "width_weights": 10.7
+  },
+  "STK_SOBHA": {
+   "lo": 64.3,
+   "hi": 72.8,
+   "width": 8.5,
+   "same_band_pct": 86,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 69.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.3
+  },
+  "STK_DELHIVERY": {
+   "lo": 62.9,
+   "hi": 75.1,
+   "width": 12.2,
+   "same_band_pct": 78,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.4,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 12.4
+  },
+  "STK_KAYNES": {
+   "lo": 66.6,
+   "hi": 75.8,
+   "width": 9.3,
+   "same_band_pct": 95,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 8.8
+  },
+  "STK_JYOTICNC": {
+   "lo": 63.9,
+   "hi": 74.1,
+   "width": 10.2,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.3,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.5,
+   "width_weights": 10.1
+  },
+  "STK_BLUESTARCO": {
+   "lo": 65.7,
+   "hi": 76.5,
+   "width": 10.8,
+   "same_band_pct": 92,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.3,
+   "width_weights": 10.3
+  },
+  "STK_NH": {
+   "lo": 65.2,
+   "hi": 76.7,
+   "width": 11.5,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.5
+  },
+  "STK_VAML": {
+   "lo": 77.1,
+   "hi": 87.1,
+   "width": 10.0,
+   "same_band_pct": 67,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 81.8,
+   "band": "Exit",
+   "inputs": 2,
+   "width_anchors": 9.8,
+   "width_weights": 3.3
+  },
+  "STK_TIINDIA": {
+   "lo": 65.4,
+   "hi": 74.4,
+   "width": 9.0,
+   "same_band_pct": 92,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.9,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 8.1
+  },
+  "STK_ETERNAL": {
+   "lo": 64.0,
+   "hi": 76.5,
+   "width": 12.5,
+   "same_band_pct": 84,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 71.5,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.7,
+   "width_weights": 11.8
+  },
+  "STK_BHARTIHEXA": {
+   "lo": 67.8,
+   "hi": 77.0,
+   "width": 9.3,
+   "same_band_pct": 98,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.5,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.9,
+   "width_weights": 9.1
+  },
+  "STK_VEDPOWER": {
+   "lo": 66.6,
+   "hi": 77.6,
+   "width": 11.0,
+   "same_band_pct": 94,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.5,
+   "band": "Trim",
+   "inputs": 4,
+   "width_anchors": 5.0,
+   "width_weights": 9.4
+  },
+  "STK_ACMESOLAR": {
+   "lo": 68.3,
+   "hi": 77.3,
+   "width": 9.0,
+   "same_band_pct": 98,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.8,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 4.0,
+   "width_weights": 8.8
+  },
+  "STK_STLTECH": {
+   "lo": 66.6,
+   "hi": 78.4,
+   "width": 11.8,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.7,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.0,
+   "width_weights": 11.9
+  },
+  "STK_SYMPHONY": {
+   "lo": 67.4,
+   "hi": 77.7,
+   "width": 10.2,
+   "same_band_pct": 94,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.7,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 4.5,
+   "width_weights": 9.7
+  },
+  "STK_FACT": {
+   "lo": 65.8,
+   "hi": 74.1,
+   "width": 8.2,
+   "same_band_pct": 93,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 70.6,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 5.2,
+   "width_weights": 7.2
+  },
+  "STK_ADANIENSOL": {
+   "lo": 60.2,
+   "hi": 70.9,
+   "width": 10.7,
+   "same_band_pct": 57,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 66.5,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 11.2
+  },
+  "STK_JAINREC": {
+   "lo": 67.9,
+   "hi": 77.5,
+   "width": 9.6,
+   "same_band_pct": 97,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.2,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 4.0,
+   "width_weights": 8.4
+  },
+  "STK_SYNGENE": {
+   "lo": 69.5,
+   "hi": 77.7,
+   "width": 8.2,
+   "same_band_pct": 97,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 75.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 7.3
+  },
+  "STK_ANURAS": {
+   "lo": 68.7,
+   "hi": 79.2,
+   "width": 10.5,
+   "same_band_pct": 92,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 75.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.6,
+   "width_weights": 9.8
+  },
+  "STK_TORNTPOWER": {
+   "lo": 68.1,
+   "hi": 74.9,
+   "width": 6.8,
+   "same_band_pct": 100,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 72.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.0,
+   "width_weights": 5.7
+  },
+  "STK_AEGISVOPAK": {
+   "lo": 70.7,
+   "hi": 78.9,
+   "width": 8.2,
+   "same_band_pct": 96,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 76.3,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.4,
+   "width_weights": 7.8
+  },
+  "STK_JINDALSTEL": {
+   "lo": 69.4,
+   "hi": 79.6,
+   "width": 10.3,
+   "same_band_pct": 91,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 75.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 10.1
+  },
+  "STK_PGEL": {
+   "lo": 70.3,
+   "hi": 79.6,
+   "width": 9.3,
+   "same_band_pct": 92,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 76.2,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 7.9
+  },
+  "STK_COROMANDEL": {
+   "lo": 73.7,
+   "hi": 82.1,
+   "width": 8.4,
+   "same_band_pct": 73,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 78.4,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.5,
+   "width_weights": 6.9
+  },
+  "STK_TATACOMM": {
+   "lo": 70.9,
+   "hi": 80.3,
+   "width": 9.3,
+   "same_band_pct": 88,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 77.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.3
+  },
+  "STK_COCHINSHIP": {
+   "lo": 68.9,
+   "hi": 78.6,
+   "width": 9.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 75.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.9,
+   "width_weights": 8.1
+  },
+  "STK_MAXHEALTH": {
+   "lo": 68.7,
+   "hi": 78.4,
+   "width": 9.7,
+   "same_band_pct": 96,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 74.9,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.0,
+   "width_weights": 9.8
+  },
+  "STK_360ONE": {
+   "lo": 72.0,
+   "hi": 81.3,
+   "width": 9.3,
+   "same_band_pct": 81,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 78.1,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.7
+  },
+  "STK_KIMS": {
+   "lo": 73.9,
+   "hi": 83.4,
+   "width": 9.5,
+   "same_band_pct": 36,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 80.3,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.0
+  },
+  "STK_NSLNISP": {
+   "lo": 71.2,
+   "hi": 81.0,
+   "width": 9.7,
+   "same_band_pct": 83,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 77.9,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 9.2
+  },
+  "STK_PWL": {
+   "lo": 71.3,
+   "hi": 79.7,
+   "width": 8.4,
+   "same_band_pct": 91,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 77.2,
+   "band": "Trim",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 7.9
+  },
+  "STK_POONAWALLA": {
+   "lo": 71.9,
+   "hi": 81.3,
+   "width": 9.4,
+   "same_band_pct": 80,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 78.0,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 9.2
+  },
+  "STK_BHARTIARTL": {
+   "lo": 73.8,
+   "hi": 82.1,
+   "width": 8.3,
+   "same_band_pct": 72,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 79.1,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 4.0,
+   "width_weights": 8.0
+  },
+  "STK_TATAPOWER": {
+   "lo": 73.1,
+   "hi": 78.6,
+   "width": 5.5,
+   "same_band_pct": 98,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 76.6,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.7,
+   "width_weights": 4.2
+  },
+  "STK_COHANCE": {
+   "lo": 67.2,
+   "hi": 77.5,
+   "width": 10.3,
+   "same_band_pct": 95,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 73.8,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 10.1
+  },
+  "STK_ZYDUSWELL": {
+   "lo": 70.4,
+   "hi": 79.8,
+   "width": 9.4,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 76.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 4.1,
+   "width_weights": 8.8
+  },
+  "STK_IFCI": {
+   "lo": 70.8,
+   "hi": 80.9,
+   "width": 10.1,
+   "same_band_pct": 84,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 77.4,
+   "band": "Trim",
+   "inputs": 8,
+   "width_anchors": 3.3,
+   "width_weights": 10.2
+  },
+  "STK_TEJASNET": {
+   "lo": 70.4,
+   "hi": 80.9,
+   "width": 10.4,
+   "same_band_pct": 84,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 76.4,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 5.5,
+   "width_weights": 9.5
+  },
+  "STK_DEVYANI": {
+   "lo": 68.5,
+   "hi": 79.9,
+   "width": 11.4,
+   "same_band_pct": 88,
+   "bands": [
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 75.3,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 5.0,
+   "width_weights": 11.8
+  },
+  "STK_EIDPARRY": {
+   "lo": 75.8,
+   "hi": 82.1,
+   "width": 6.3,
+   "same_band_pct": 34,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 80.2,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 5.1
+  },
+  "STK_RPOWER": {
+   "lo": 73.8,
+   "hi": 82.4,
+   "width": 8.6,
+   "same_band_pct": 67,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 80.0,
+   "band": "Trim",
+   "inputs": 6,
+   "width_anchors": 4.1,
+   "width_weights": 7.8
+  },
+  "STK_GRASIM": {
+   "lo": 74.2,
+   "hi": 84.1,
+   "width": 9.9,
+   "same_band_pct": 46,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 81.0,
+   "band": "Exit",
+   "inputs": 8,
+   "width_anchors": 3.6,
+   "width_weights": 8.7
+  },
+  "STK_FORTIS": {
+   "lo": 72.4,
+   "hi": 81.3,
+   "width": 8.8,
+   "same_band_pct": 81,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 78.3,
+   "band": "Trim",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 9.0
+  },
+  "STK_INDIGO": {
+   "lo": 55.3,
+   "hi": 65.4,
+   "width": 10.1,
+   "same_band_pct": 88,
+   "bands": [
+    "Hold",
+    "Trim"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 60.6,
+   "band": "Hold",
+   "inputs": 6,
+   "width_anchors": 4.5,
+   "width_weights": 9.3
+  },
+  "STK_SAMMAANCAP": {
+   "lo": 77.0,
+   "hi": 87.7,
+   "width": 10.7,
+   "same_band_pct": 75,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 83.7,
+   "band": "Exit",
+   "inputs": 5,
+   "width_anchors": 5.8,
+   "width_weights": 9.6
+  },
+  "STK_ITI": {
+   "lo": 74.9,
+   "hi": 83.9,
+   "width": 9.0,
+   "same_band_pct": 46,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 81.1,
+   "band": "Exit",
+   "inputs": 8,
+   "width_anchors": 3.8,
+   "width_weights": 8.2
+  },
+  "STK_TATAINVEST": {
+   "lo": 74.4,
+   "hi": 83.2,
+   "width": 8.8,
+   "same_band_pct": 41,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 80.4,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.3,
+   "width_weights": 8.4
+  },
+  "STK_BIOCON": {
+   "lo": 77.6,
+   "hi": 85.0,
+   "width": 7.4,
+   "same_band_pct": 69,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 82.9,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 7.1
+  },
+  "STK_CANHLIFE": {
+   "lo": 76.1,
+   "hi": 83.1,
+   "width": 7.1,
+   "same_band_pct": 51,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 81.6,
+   "band": "Exit",
+   "inputs": 5,
+   "width_anchors": 3.4,
+   "width_weights": 6.6
+  },
+  "STK_GMRAIRPORT": {
+   "lo": 79.2,
+   "hi": 85.6,
+   "width": 6.4,
+   "same_band_pct": 84,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 84.1,
+   "band": "Exit",
+   "inputs": 5,
+   "width_anchors": 3.7,
+   "width_weights": 5.4
+  },
+  "STK_FRACTAL": {
+   "lo": 76.1,
+   "hi": 86.7,
+   "width": 10.6,
+   "same_band_pct": 65,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 82.7,
+   "band": "Exit",
+   "inputs": 6,
+   "width_anchors": 4.9,
+   "width_weights": 10.1
+  },
+  "STK_PINELABS": {
+   "lo": 76.4,
+   "hi": 84.6,
+   "width": 8.2,
+   "same_band_pct": 63,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 82.5,
+   "band": "Exit",
+   "inputs": 7,
+   "width_anchors": 3.3,
+   "width_weights": 7.4
+  },
+  "STK_BHARATCOAL": {
+   "lo": 76.6,
+   "hi": 86.9,
+   "width": 10.3,
+   "same_band_pct": 66,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 83.4,
+   "band": "Exit",
+   "inputs": 6,
+   "width_anchors": 4.4,
+   "width_weights": 10.0
+  },
+  "STK_INDIACEM": {
+   "lo": 76.8,
+   "hi": 85.3,
+   "width": 8.5,
+   "same_band_pct": 63,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 82.7,
+   "band": "Exit",
+   "inputs": 8,
+   "width_anchors": 3.9,
+   "width_weights": 7.8
+  },
+  "STK_PRESTIGE": {
+   "lo": 74.4,
+   "hi": 83.1,
+   "width": 8.7,
+   "same_band_pct": 41,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": true,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 80.5,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.5,
+   "width_weights": 8.2
+  },
+  "STK_AMBER": {
+   "lo": 79.5,
+   "hi": 86.2,
+   "width": 6.7,
+   "same_band_pct": 86,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 84.5,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 6.0
+  },
+  "STK_PCBL": {
+   "lo": 78.5,
+   "hi": 85.0,
+   "width": 6.4,
+   "same_band_pct": 75,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 82.1,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 4.6,
+   "width_weights": 4.4
+  },
+  "STK_RVNL": {
+   "lo": 80.0,
+   "hi": 87.2,
+   "width": 7.2,
+   "same_band_pct": 90,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 85.3,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.4,
+   "width_weights": 7.1
+  },
+  "STK_SJVN": {
+   "lo": 80.0,
+   "hi": 86.3,
+   "width": 6.3,
+   "same_band_pct": 90,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 83.8,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 4.4,
+   "width_weights": 4.4
+  },
+  "STK_NTPCGREEN": {
+   "lo": 81.1,
+   "hi": 86.3,
+   "width": 5.2,
+   "same_band_pct": 97,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 85.5,
+   "band": "Exit",
+   "inputs": 7,
+   "width_anchors": 3.4,
+   "width_weights": 4.1
+  },
+  "STK_BDL": {
+   "lo": 78.1,
+   "hi": 86.8,
+   "width": 8.6,
+   "same_band_pct": 77,
+   "bands": [
+    "Trim",
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 83.8,
+   "band": "Exit",
+   "inputs": 9,
+   "width_anchors": 3.8,
+   "width_weights": 8.2
+  },
+  "STK_AFCONS": {
+   "lo": 81.5,
+   "hi": 87.4,
+   "width": 5.9,
+   "same_band_pct": 97,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 86.0,
+   "band": "Exit",
+   "inputs": 7,
+   "width_anchors": 3.5,
+   "width_weights": 4.5
+  },
+  "STK_HINDPETRO": {
+   "lo": 80.9,
+   "hi": 87.7,
+   "width": 6.8,
+   "same_band_pct": 95,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 85.5,
+   "band": "Exit",
+   "inputs": 8,
+   "width_anchors": 4.0,
+   "width_weights": 5.7
+  },
+  "STK_POLICYBZR": {
+   "lo": 82.2,
+   "hi": 89.9,
+   "width": 7.7,
+   "same_band_pct": 98,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 88.2,
+   "band": "Exit",
+   "inputs": 7,
+   "width_anchors": 3.7,
+   "width_weights": 7.7
+  },
+  "STK_ABREL": {
+   "lo": 81.0,
+   "hi": 89.2,
+   "width": 8.2,
+   "same_band_pct": 94,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 86.2,
+   "band": "Exit",
+   "inputs": 6,
+   "width_anchors": 6.3,
+   "width_weights": 6.1
+  },
+  "STK_JIOFIN": {
+   "lo": 85.5,
+   "hi": 91.7,
+   "width": 6.3,
+   "same_band_pct": 100,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 90.6,
+   "band": "Exit",
+   "inputs": 7,
+   "width_anchors": 3.8,
+   "width_weights": 5.1
+  },
+  "STK_MFSL": {
+   "lo": 87.3,
+   "hi": 92.3,
+   "width": 5.0,
+   "same_band_pct": 100,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 91.6,
+   "band": "Exit",
+   "inputs": 8,
+   "width_anchors": 3.5,
+   "width_weights": 3.9
+  },
+  "STK_CLEANMAX": {
+   "lo": 87.1,
+   "hi": 93.6,
+   "width": 6.5,
+   "same_band_pct": 100,
+   "bands": [
+    "Exit"
+   ],
+   "borderline": false,
+   "family": "Stocks",
+   "month": "2026-12",
+   "score": 92.6,
+   "band": "Exit",
+   "inputs": 6,
+   "width_anchors": 4.0,
+   "width_weights": 5.6
+  }
+ }
+}

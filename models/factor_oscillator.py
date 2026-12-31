@@ -162,6 +162,7 @@ def score_index(ind, ci):
     for d in drivers:
         b = d["bucket"]; bden = sum(x["w"] for x in drivers if x["bucket"] == b)
         d["pull"] = round((bw[b]/tot)*(d["w"]/bden)*(d["score"] - 50)*(THIN_SHRINK if d.get("thin") else 1), 2) if tot else 0
+        d["e"] = (bw[b]/tot)*(d["w"]/bden)*(THIN_SHRINK if d.get("thin") else 1) if tot else 0
     rel = rel_num/rel_den if rel_den else None
     sig = band(osc) if osc is not None else "n/a"
     flags = list(ci.get("flags", []))
@@ -218,7 +219,7 @@ def run(keys=None, verbose=True):
                          "lookthrough_abs": None if lt[0] is None else round(lt[0], 1),
                          "lookthrough_rel": None if lt[1] is None else round(lt[1], 1),
                          "sector_log_month": sec_m, "flags": "; ".join(s["flags"]),
-                         "pe": r.get("pe"), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "pe": r.get("pe"), "source": r.get("source"), "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or key in keys) and month == df.month.max():
                 print(f"\n=== {ci['name']} ({key}) {month}: ABS {s['osc']:.1f} {s['signal']} | REL {s['rel'] if s['rel'] is None else round(s['rel'],1)} "
                       f"| {s['quadrant']} | coverage {s['coverage']:.0%}, indicators {s['n_ind']}")

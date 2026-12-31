@@ -97,15 +97,16 @@ def score_row(row):
         return None
     osc = sum(BUCKETS[b]*bsc[b] for b in bsc)/sum(BUCKETS[b] for b in bsc)
     tot = sum(BUCKETS[b] for b in bsc)
-    pull = {}
+    pull, parts = {}, {}
     for d in drivers:   # pull on the oscillator: effective weight x (score - 50), sums to osc - 50 (board upgrade B4)
         b, w = d[4], d[5]
         den = sum(e[5] for e in drivers if e[4] == b); n_b = sum(1 for e in drivers if e[4] == b)
         pull[d[1]] = round(BUCKETS[b]/tot*w/den*(d[6] - 50)*(THIN_SHRINK if n_b == 1 else 1), 2)
+        parts[d[1]] = [b, round(BUCKETS[b]/tot*w/den*(THIN_SHRINK if n_b == 1 else 1), 5), round(d[6], 2)]
     sig = band(osc)
     if bsc.get("Filter", 0) >= 70 and osc <= 35:
         sig = "BUY - STAGED (macro filter high)"
-    return {"osc": osc, "b": bsc, "sig": sig, "live": live, "cov": w_live/w_all, "drivers": drivers, "pull": pull}
+    return {"osc": osc, "b": bsc, "sig": sig, "live": live, "cov": w_live/w_all, "drivers": drivers, "pull": pull, "parts": parts}
 
 
 # Provenance (board upgrade A2): every input is a month-end close from crypto-prices-monthly.csv (Yahoo, via
@@ -132,7 +133,8 @@ def cmd_score():
                          "timing": round(s["b"].get("Timing", float("nan")), 1), "filter": round(s["b"].get("Filter", float("nan")), 1),
                          "coverage": round(s["cov"], 2), "live": f"{s['live']}/{len(IND)}", "signal": s["sig"],
                          "source": (LIVE_SOURCE if m >= LIVE_FROM else RECON_SOURCE),
-                         "pulls": json.dumps(s["pull"], separators=(",", ":"))})
+                         "pulls": json.dumps(s["pull"], separators=(",", ":")),
+                         "parts": json.dumps(s["parts"], separators=(",", ":"))})
     log = pd.DataFrame(rows).sort_values(["coin", "month"]).reset_index(drop=True)
     log.to_csv(LOG, index=False)
     last = log.groupby("coin").tail(1)

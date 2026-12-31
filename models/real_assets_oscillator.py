@@ -104,6 +104,7 @@ def score_security(sec, fam, ind_cfg, bw, vals):
     osc = sum(bw[b]*buckets[b] for b in buckets)/tot
     for dd in drivers:
         dd["pull"] = round(bw[dd["bucket"]]/tot*dd["_bw"]*(dd["score"] - 50), 2)
+        dd["e"] = bw[dd["bucket"]]/tot*dd["_bw"]
     return {"osc": osc, "buckets": buckets, "drivers": drivers, "live": len(drivers), "n": len(ind_cfg)}
 
 
@@ -149,7 +150,7 @@ def run(keys=None, verbose=True):
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','x') else ' '+d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
                          "flags": " | ".join(flags),
                          "source": next((str(x) for x in (row.get("source"), macro.get("source")) if isinstance(x, str) and x.strip()), ""),
-                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and month == df.month.max() and (not keys or sec["key"] in keys):
                 bstr = " ".join(f"{b}={s['buckets'][b]:.1f}" for b in ("V", "F", "T") if b in s["buckets"])
                 print(f"\n=== {sec['name']} ({sec['key']}, {fam['label']}) {month}: OSCILLATOR {s['osc']:.1f} -> {sig} | {bstr} | "

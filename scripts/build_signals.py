@@ -299,6 +299,29 @@ try:
         o=_od['odds'].get(it['id'])
         if o and o.get('n',0)>=6: it['odds']=dict(o,near=_od.get('near_points'))
 except Exception as e: print('WARN research/bands/odds.json:',e)
+# ---- score ranges (enhancement #2, scripts/score_ranges.py): the score if the anchors and weights were set a little
+# differently. Display only.
+try:
+    import score_ranges
+    _rg=score_ranges.ranges()
+    for it in items:
+        g=_rg.get(it['id'])
+        if g and it.get('score') is not None and abs(g['score']-it['score'])<0.06:
+            it['range']={k:g[k] for k in ('lo','hi','same_band_pct','borderline','bands')}
+except Exception as e: print('WARN score_ranges:',e)
+# ---- challenger engines (enhancement #3, research/challengers): slimmer engines kept only on inputs with a record.
+# Shadow only; on the published scale (published score + the challenger's difference from the rebuilt live score).
+try:
+    _ch=json.load(open(os.path.join(ROOT,'research','challengers','results.json')))
+    for it in items:
+        c=next((x for x in _ch['readings'] if x['id']==it['id']),None)
+        if not c or it.get('score') is None: continue
+        lt=c['latest']; g=c.get('grades') or {}
+        cl=lambda v:None if v is None else round(min(100,max(1,it['score']+v-lt['live'])),1)
+        it['challenger']=dict(month=c['month'],walk_forward=cl(lt['walk_forward']),court_strict=cl(lt['court_strict']),
+            dropped=sum(x['walk_forward']==0 for x in c['inputs_today']),inputs=len(c['inputs_today']),graded=c['graded_months'],
+            rho_live=(g.get('live') or {}).get('rho'),rho_wf=(g.get('walk_forward') or {}).get('rho'))
+except Exception as e: print('WARN research/challengers/results.json:',e)
 # ---- shared risk (board upgrade D9, research/independent-bets): which readings move together, and what a USD/INR,
 # repo or Brent shock would do to this one. Display only.
 try:

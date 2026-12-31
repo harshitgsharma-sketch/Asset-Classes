@@ -124,6 +124,7 @@ def score_inst(inst, row, cfg):
     for dd in drivers:
         b = dd["bucket"]
         dd["pull"] = round(bw[b]/tot * dd["w"]/buckets[b]["wsum"] * (dd["score"] - 50), 2)
+        dd["e"] = bw[b]/tot * dd["w"]/buckets[b]["wsum"]
     veto = None
     t = buckets.get("Timing", {}).get("score")
     if osc <= 35 and t is not None and t >= 70:
@@ -150,7 +151,7 @@ def run(keys=None, verbose=True):
                    "drivers": "; ".join(f"{d['id']} {d['value']} {d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
                    "access": inst["access"], "tax": inst["tax"],
                    "source": str(row.get("source") or "") if not pd.isna(row.get("source")) else "",
-                   "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))}
+                   "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))}
             rows.append(rec)
             if month == df.month.max():
                 latest[inst["key"]] = (inst, s, rec)

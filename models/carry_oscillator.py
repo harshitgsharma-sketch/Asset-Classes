@@ -142,6 +142,7 @@ def score_strategy(s, ctx):
     if thin: sc = 50 + (sc - 50)*THIN_SHRINK
     for dd in drivers:
         dd["pull"] = round((dd["w"]/d_)*(dd["score"] - 50)*(THIN_SHRINK if thin else 1), 2)
+        dd["e"] = (dd["w"]/d_)*(THIN_SHRINK if thin else 1)
     return {"score": sc, "drivers": drivers, "coverage": d_/w_all, "live": f"{len(drivers)}/{len(s['indicators'])}"}
 
 def info(key, ctx, rets=None, otm=2.0):
@@ -196,7 +197,7 @@ def run(keys=None, verbose=True):
                          "indicators_live": res["live"], "coverage": round(res["coverage"], 2),
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','pp') else ' '+d['unit']}->{d['score']:.0f}" for d in res["drivers"]),
                          "source": row.get("source", ""),
-                         "pulls": json.dumps({d["name"]: d["pull"] for d in res["drivers"]}, separators=(",", ":"))})
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in res["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in res["drivers"]}, separators=(",", ":"))})
             if verbose and row["month"] == last and (not keys or s["key"] in keys):
                 print(f"\n=== {s['name']} ({s['key']}) {row['month']}: CARRY OSCILLATOR {res['score']:.1f} -> {band(res['score'])} | "
                       f"{action(s['key'], res['score'])} | live {res['live']}, weight coverage {res['coverage']:.0%}")

@@ -120,6 +120,7 @@ def score_asset(a, row):
     if thin: sc = 50 + (sc - 50)*THIN_SHRINK
     for dd in drivers:
         dd["pull"] = round((dd["w"]/d_)*(dd["score"] - 50)*(THIN_SHRINK if thin else 1), 2)
+        dd["e"] = (dd["w"]/d_)*(THIN_SHRINK if thin else 1)
     return {"score": sc, "drivers": drivers, "coverage": d_/w_all, "live": f"{len(drivers)}/{len(a['indicators'])}", "thin": thin}
 
 def run(keys=None, verbose=True):
@@ -141,7 +142,7 @@ def run(keys=None, verbose=True):
                          "drivers": "; ".join(f"{d['id']} {d['value']}{d['unit'] if d['unit'] in ('%','x') else ' '+d['unit']}->{d['score']:.0f}" for d in s["drivers"]),
                          "access": a.get("access", ""),
                          "source": "" if pd.isna(row.get("source")) else str(row.get("source")),
-                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and month == df.month.max() and (not keys or a["key"] in keys):
                 print(f"\n=== {a['name']} ({a['key']}) {month}: VALUATION {s['score']:.1f} -> {val_band(s['score'])} | "
                       f"{tilt(s['score'])} | live {s['live']}, weight coverage {s['coverage']:.0%}"

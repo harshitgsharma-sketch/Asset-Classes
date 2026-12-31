@@ -246,6 +246,7 @@ def score_index(ind, ci):
         b = dd["bucket"]; bden = sum(x["w"] for x in drivers if x["bucket"] == b)
         share = FIVE_YR.get(b, 0)/tot5 if tot5 else 0
         dd["pull"] = round(share*(dd["w"]/bden)*(dd["score"] - 50)*(THIN_SHRINK if dd.get("thin") else 1), 2)
+        dd["e"] = share*(dd["w"]/bden)*(THIN_SHRINK if dd.get("thin") else 1)
     rel = rel_n/rel_d if rel_d else None
     sig5 = band(five) if five is not None else "n/a"
     flags = list(ci.get("flags", []))
@@ -290,7 +291,7 @@ def run(keys=None, verbose=True):
                          "val_indicators": s["n_val"], "cycle_gap": s["cycle_gap"],
                          "coverage": round(s["coverage"], 2), "core_of_26": s["core"],
                          "exp_parts": er.get("exp_parts"), "flags": "; ".join(s["flags"]), "source": rd.get("source"),
-                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
             if verbose and (not keys or key in keys) and latest:
                 print(f"\n=== {ci['name']} ({key}) {month}: 5-YR {s['five']:.1f} {s['signal']} | TIMING {r1(s['timing'])} -> {s['plan']} | "
                       f"exp. {er.get('exp_inr_net','n/a')}% p.a. INR net | design {s['core']}")

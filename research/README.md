@@ -6,6 +6,8 @@ Back-tests, experiments and reports. **Nothing here changes a live score** unles
 |---|---|---|
 | [`model-court/`](model-court/README.md) | Did each clue actually predict what followed? | Shadow: proposes weights, changes nothing |
 | [`bands/`](bands/README.md) | Where on the 1–100 scale does history show an edge? | Shadow: shown in each reading's panel |
+| [`score-ranges/`](score-ranges/README.md) | How much would each score move if its cheap/rich lines and weights were set a little differently? | Shadow: shown in each reading's panel, refreshed daily |
+| [`challengers/`](challengers/README.md) | Would a slimmer engine, kept only on clues with a record, rank what followed better? | Shadow: back-test, panel line and a forward contest ledger |
 | [`alerts/`](alerts/replay.md) | Would the new alert rule have sent fewer false alarms? | One-off study (adopted) |
 | [`provenance/`](provenance/audit.md) | Does every input have a source, and do second sources agree? | Live: rewritten on every refresh |
 | [`official-feeds/`](official-feeds/shadow.md) | What if official feeds replaced hand research for the Nifty 50? | Shadow: switch is off |

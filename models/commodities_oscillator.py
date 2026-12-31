@@ -135,6 +135,7 @@ def score_row(c, row):
         if thin: sc = 50 + (sc - 50)*THIN_SHRINK
         bsc[b] = sc
         for d in drv:
+            d["e_b"] = (d["w"]/den)*(THIN_SHRINK if thin else 1)
             d["pull_b"] = (d["w"]/den)*(d["score"] - 50)*(THIN_SHRINK if thin else 1)
         out["drivers"] += drv
     if live < MIN_LIVE or not bsc: return None
@@ -142,6 +143,7 @@ def score_row(c, row):
     osc = sum(c["buckets"][b]*bsc[b] for b in bsc)/wsum
     for d in out["drivers"]:   # contribution to the oscillator, points vs 50 (+ = towards SELL)
         d["pull"] = round(c["buckets"][d["bucket"]]/wsum*d["pull_b"], 2)
+        d["e"] = c["buckets"][d["bucket"]]/wsum*d["e_b"]
     sig = band(osc)
     if bsc.get("Filter", 0) >= 70 and osc <= 35: sig = "BUY VETOED - wait"
     out.update({"Oscillator": osc, "buckets": bsc, "signal": sig, "live": live,
@@ -166,7 +168,7 @@ def cmd_score(keys, verbose_drivers=True):
                          "timing": round(b["Timing"], 1) if "Timing" in b else None,
                          "filter": round(b["Filter"], 1) if "Filter" in b else None,
                          "coverage": round(s["coverage"], 2), "live": f"{s['live']}/{s['n_ind']}",
-                         "signal": s["signal"], "source": str(r["source"])[:60], "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":"))})
+                         "signal": s["signal"], "source": str(r["source"])[:60], "pulls": json.dumps({d["name"]: d["pull"] for d in s["drivers"]}, separators=(",", ":")), "parts": json.dumps({d["name"]: [d.get("bucket", ""), round(d["e"], 5), round(float(d["score"]), 2)] for d in s["drivers"]}, separators=(",", ":"))})
     log = pd.DataFrame(rows).sort_values(["commodity", "month"]).reset_index(drop=True)
     log.to_csv(LOG, index=False)
     last_m = df.month.max()

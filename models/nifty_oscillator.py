@@ -119,6 +119,20 @@ def pulls(row):
         out[v[0]] = round(BUCKET_W[v[1]]/tot*WEIGHT[k]/den[v[1]]*(ind_score(k, float(x)) - 50), 2)
     return json.dumps(out, separators=(",", ":"))
 
+
+def parts(row):
+    """name -> [bucket, effective weight, indicator score]: the pieces of each pull, so research can re-weight a score
+    without re-running the engine (score ranges, challenger engines). Log only; never changes a score."""
+    den = {b: sum(WEIGHT[k] for k, v in SPEC.items() if v[1] == b and not pd.isna(row.get(f"i{k:02d}", np.nan))) for b in BUCKET_W}
+    tot = sum(BUCKET_W[b] for b in den if den[b])
+    out = {}
+    for k, v in SPEC.items():
+        x = row.get(f"i{k:02d}", np.nan)
+        if x is None or pd.isna(x) or not tot:
+            continue
+        out[v[0]] = [v[1], round(BUCKET_W[v[1]]/tot*WEIGHT[k]/den[v[1]], 5), round(ind_score(k, float(x)), 2)]
+    return json.dumps(out, separators=(",", ":"))
+
 def rsi(close, n=14):
     d = close.diff(); up = d.clip(lower=0); dn = -d.clip(upper=0)
     au = up.ewm(alpha=1/n, adjust=False).mean(); ad = dn.ewm(alpha=1/n, adjust=False).mean()
@@ -172,7 +186,7 @@ def cmd_score():
         rows.append({"month": r["month"], "nifty": r["nifty"], "oscillator": round(s["Oscillator"], 1),
                      "valuation": round(s["Valuation"], 1), "timing": round(s["Timing"], 1),
                      "filter": round(s["Filter"], 1), "coverage": round(s["Coverage"], 2),
-                     "signal": s["Signal"], "source": r["source"], "pulls": pulls(r.to_dict())})
+                     "signal": s["Signal"], "source": r["source"], "pulls": pulls(r.to_dict()), "parts": parts(r.to_dict())})
     log = pd.DataFrame(rows); log.to_csv(LOG, index=False)
     last, prev = log.iloc[-1], log.iloc[-2]
     log["year"] = log.month.str[:4]

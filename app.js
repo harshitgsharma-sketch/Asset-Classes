@@ -295,6 +295,8 @@ function openDrawer(id){
     i.provisional?dsec('Between monthly runs',provLine(i)):'',
     i.why&&i.why.top&&i.why.top.length?dsec(`Why it moved, ${esc(monthOf(i.why.from))} → ${esc(monthOf(i.why.to))}`,whyLine(i.why)):'',
     i.odds&&i.odds.up_pct!=null?dsec('History at similar scores (shadow)',oddsLine(i.odds)):'',
+    i.range?dsec('Score range (shadow)',rangeLine(i)):'',
+    i.challenger?dsec('Challenger engine (shadow)',challLine(i)):'',
     i.risk?dsec('Shared risk',riskLine(i.risk)):'',
     '',   // staged-entry plans lived on the My portfolio tab, now removed
     i.score!=null?dsec('Signal',`<div class="dsig"><b>${i.conv}</b><span class="cbar" style="width:140px;height:8px"><i style="width:${i.conv}%;background:${i.side==='buy'?'var(--b2)':'var(--b6)'}"></i></span><span>${convWord(i.conv)} ${i.side} signal</span></div>
@@ -773,6 +775,15 @@ function provLine(i,compact){const p=i.provisional;if(!p||p.score==null)return '
 /* Shadow (board upgrade C7): what followed similar scores in this reading's own rebuilt history. Not a forecast. */
 function oddsLine(o){const sg=v=>(v>0?'+':'')+v;
   return `<div style="white-space:normal">${o.n} months (${o.episodes} separate stretch${o.episodes>1?'es':''}, ${esc(o.from)} to ${esc(o.to)}) scored within ${o.near} points of ${o.score}: up after 12 months <b>${o.up_pct}%</b> of the time, median <b>${sg(o.median_pct)}%</b>. All months: up ${o.base_up_pct}%, median ${sg(o.base_median_pct)}%.</div><div class="tag" style="white-space:normal">Proposed evidence zone: <b>${esc(o.zone)}</b>. History, not a forecast; shadow only, the live bands are unchanged. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/bands/README.md" target="_blank" rel="noopener">Method</a></div>`}
+/* Score range (enhancement #2): the score if each input's cheap/rich lines and the weights were set a little differently. */
+function rangeLine(i){const r=i.range;
+  return `<div style="white-space:normal">If the judgment calls were set a little differently: <b>${r.lo.toFixed(0)}–${r.hi.toFixed(0)}</b> (8 in 10 tries). Stays <b>${esc(i.band||'')}</b> in ${r.same_band_pct}% of tries${r.borderline?` <span class="pill">borderline: ${r.bands.map(esc).join(' / ')}</span>`:''}.</div><div class="tag" style="white-space:normal">Cheap and rich lines moved up to 10% of their span, weights up to 1.5× either way, 1,000 tries. A narrow range means robust to those choices, not right. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/score-ranges/README.md" target="_blank" rel="noopener">Method</a></div>`}
+/* Challenger engine (enhancement #3): the same engine kept only on inputs whose record, as known at the time, points the right way. */
+function challLine(i){const c=i.challenger,sg=v=>(v>0?'+':'')+v.toFixed(1),cs=c.court_strict;
+  const wf=c.walk_forward!=null?`Slimmer engine (${c.inputs-c.dropped} of ${c.inputs} inputs at full or half weight): <b>${c.walk_forward.toFixed(1)}</b> ${chip(c.walk_forward)} <span class="tag">(${sg(c.walk_forward-i.score)} vs live)</span>`:'';
+  const ct=cs!=null?` · model court's pick: <b>${cs.toFixed(1)}</b> <span class="tag">(chosen with hindsight)</span>`:'';
+  const g=c.rho_live!=null&&c.rho_wf!=null?`Back-test, ${c.graded} months: the slimmer engine ranked the next 12 months ${c.rho_wf<c.rho_live-0.02?'<b>better</b> than':c.rho_wf>c.rho_live+0.02?'<b>worse</b> than':'about <b>the same</b> as'} live (rank correlation ${c.rho_wf.toFixed(2)} vs ${c.rho_live.toFixed(2)}; more negative is better). `:'Too little history to back-test yet. ';
+  return `<div style="white-space:normal">${wf}${ct}</div><div class="tag" style="white-space:normal">${g}Recorded monthly for a forward contest; no live score changes. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/challengers/README.md" target="_blank" rel="noopener">Method</a></div>`}
 /* Shared risk (board upgrade D9): readings that move with this one, and shocks to shared inputs. Report only. */
 function riskLine(r){const sg=v=>(v>0?'+':'')+v.toFixed(1);
   const g=r.group&&r.group.length?`<div style="white-space:normal">Moves with: <b>${r.group.map(esc).join(', ')}</b> <span class="tag">(monthly score changes; the ${r.n} readings with history behave like ${r.n_eff} independent bets)</span></div>`:'';
