@@ -34,6 +34,8 @@ jobs:
         run: python3 -I scripts/fetch_crypto_history.py || echo "crypto history fetch failed; keeping previous file"
       - name: Re-run all 12 oscillators
         run: bash scripts/run_models.sh
+      - name: Challenger engines (shadow; ledger row per reading from the 5th, after the monthly run)
+        run: python3 -I scripts/research/challengers.py || echo "challengers failed; keeping previous files"
       - name: Fetch latest prices (best effort)
         run: python3 -I scripts/fetch_prices.py || echo "price fetch failed; keeping previous prices"
       - name: Provisional scores at today's prices (display only)
@@ -78,7 +80,7 @@ jobs:
         run: |
           git config user.name "board-refresh-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A models data knowledge research/provenance research/creators research/paper-portfolio research/preregistration-2027
+          git add -A models data knowledge research/provenance research/creators research/paper-portfolio research/preregistration-2027 research/challengers
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Refresh board data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

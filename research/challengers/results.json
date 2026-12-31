@@ -1201,16 +1201,16 @@
    "model": "commodities",
    "month": "2026-12",
    "latest": {
-    "live": 40.1,
-    "walk_forward": 38.9,
-    "court_strict": 40.8
+    "live": 37.8,
+    "walk_forward": 36.5,
+    "court_strict": 40.1
    },
    "graded_months": 253,
    "graded_from": "2004-12",
    "graded_to": "2025-12",
    "grades": {
     "live": {
-     "rho": -0.178,
+     "rho": -0.179,
      "cheap_med12": 4.9,
      "rich_med12": -3.6,
      "n_cheap": 82,
@@ -1218,7 +1218,7 @@
      "edge": 8.5
     },
     "walk_forward": {
-     "rho": -0.182,
+     "rho": -0.183,
      "cheap_med12": 5.5,
      "rich_med12": -2.2,
      "n_cheap": 82,
@@ -1227,7 +1227,7 @@
     }
    },
    "court_grade": {
-    "rho": -0.317,
+    "rho": -0.318,
     "cheap_med12": 10.9,
     "rich_med12": -8.0,
     "n_cheap": 66,
@@ -1243,7 +1243,7 @@
      "key": "ALV1",
      "name": "Price percentile in its own 10-year record (nominal)",
      "bucket": "Valuation",
-     "rho_known": -0.183,
+     "rho_known": -0.184,
      "walk_forward": 1.0,
      "court_strict": 0.0
     },
@@ -1251,7 +1251,7 @@
      "key": "ALV2",
      "name": "Price vs its 10-year average (nominal, %)",
      "bucket": "Valuation",
-     "rho_known": -0.303,
+     "rho_known": -0.304,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1259,7 +1259,7 @@
      "key": "ALT1",
      "name": "Price / 200-day MA (10-month proxy)",
      "bucket": "Timing",
-     "rho_known": 0.021,
+     "rho_known": 0.02,
      "walk_forward": 0.5,
      "court_strict": 0.0
     },
@@ -1267,7 +1267,7 @@
      "key": "ALT2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.127,
+     "rho_known": -0.128,
      "walk_forward": 1.0,
      "court_strict": 0.0
     },
@@ -1275,7 +1275,7 @@
      "key": "ALT3",
      "name": "Dollar index (DXY)",
      "bucket": "Timing",
-     "rho_known": 0.017,
+     "rho_known": 0.025,
      "walk_forward": 0.5,
      "court_strict": 0.0
     },
@@ -1283,7 +1283,7 @@
      "key": "ALT4",
      "name": "USD/INR 12-m change",
      "bucket": "Timing",
-     "rho_known": 0.34,
+     "rho_known": 0.337,
      "walk_forward": 0.0,
      "court_strict": 0.0
     },
@@ -1299,7 +1299,7 @@
      "key": "ALF1",
      "name": "Price / 200-week MA (46-month proxy)",
      "bucket": "Filter",
-     "rho_known": -0.311,
+     "rho_known": -0.312,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1666,9 +1666,9 @@
    "model": "altcoins",
    "month": "2026-12",
    "latest": {
-    "live": 33.2,
-    "walk_forward": 25.1,
-    "court_strict": 24.9
+    "live": 32.7,
+    "walk_forward": 24.5,
+    "court_strict": 24.3
    },
    "graded_months": 75,
    "graded_from": "2019-10",
@@ -1776,9 +1776,9 @@
    "model": "altcoins",
    "month": "2026-12",
    "latest": {
-    "live": 29.9,
-    "walk_forward": 21.0,
-    "court_strict": 20.6
+    "live": 29.8,
+    "walk_forward": 20.8,
+    "court_strict": 20.5
    },
    "graded_months": 75,
    "graded_from": "2019-10",
@@ -1886,9 +1886,9 @@
    "model": "altcoins",
    "month": "2026-12",
    "latest": {
-    "live": 41.9,
-    "walk_forward": 36.0,
-    "court_strict": 35.8
+    "live": 41.8,
+    "walk_forward": 35.8,
+    "court_strict": 35.6
    },
    "graded_months": 75,
    "graded_from": "2019-10",
@@ -1996,16 +1996,16 @@
    "model": "altcoins",
    "month": "2026-12",
    "latest": {
-    "live": 29.6,
-    "walk_forward": 20.6,
-    "court_strict": 20.3
+    "live": 29.4,
+    "walk_forward": 20.4,
+    "court_strict": 20.1
    },
    "graded_months": 46,
    "graded_from": "2022-03",
    "graded_to": "2025-12",
    "grades": {
     "live": {
-     "rho": -0.415,
+     "rho": -0.414,
      "cheap_med12": 423.1,
      "rich_med12": -1.2,
      "n_cheap": 16,
@@ -2013,7 +2013,7 @@
      "edge": 424.3
     },
     "walk_forward": {
-     "rho": -0.437,
+     "rho": -0.436,
      "cheap_med12": 504.8,
      "rich_med12": -1.2,
      "n_cheap": 16,
@@ -2022,7 +2022,7 @@
     }
    },
    "court_grade": {
-    "rho": -0.382,
+    "rho": -0.381,
     "cheap_med12": 423.1,
     "rich_med12": -2.3,
     "n_cheap": 18,

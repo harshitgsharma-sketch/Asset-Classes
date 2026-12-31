@@ -40,14 +40,14 @@ Rebuilt scores (the court's way, before vetoes and special rules); the ledger st
 | Silver | 2026-12 | 36.9 Accumulate | 27.2 Buy | 23.3 Buy | 3 of 62 | 10 / 1 / 6 |
 | Brent | 2026-12 | 57.5 Hold | 57.5 Hold | 60.2 Hold | 0 of 50 | 11 / 0 / 0 |
 | Copper | 2026-12 | 55.1 Hold | 55.1 Hold | 55.1 Hold | 0 of 2 | 11 / 0 / 0 |
-| Aluminium | 2026-12 | 40.1 Accumulate | 38.9 Accumulate | 40.8 Accumulate | 64 of 265 | 5 / 3 / 1 |
+| Aluminium | 2026-12 | 37.8 Accumulate | 36.5 Accumulate | 40.1 Accumulate | 64 of 265 | 5 / 3 / 1 |
 | Zinc | 2026-11 | 62.1 Hold | 63.8 Hold | 57.1 Hold | 118 of 264 | 6 / 1 / 2 |
 | Ironore | 2026-12 | 21.7 Buy | 19.9 Strong buy | 36.8 Accumulate | 71 of 265 | 3 / 5 / 1 |
 | Natgas | 2026-12 | 33.5 Buy | 32.1 Buy | 30.1 Buy | 3 of 265 | 7 / 1 / 1 |
-| Ethereum | 2026-12 | 33.2 Buy | 25.1 Buy | 24.9 Buy | 13 of 87 | 7 / 0 / 1 |
-| XRP | 2026-12 | 29.9 Buy | 21.0 Buy | 20.6 Buy | 17 of 87 | 7 / 0 / 1 |
-| BNB | 2026-12 | 41.9 Accumulate | 36.0 Accumulate | 35.8 Accumulate | 16 of 87 | 7 / 0 / 1 |
-| Solana | 2026-12 | 29.6 Buy | 20.6 Buy | 20.3 Buy | 10 of 58 | 7 / 0 / 1 |
+| Ethereum | 2026-12 | 32.7 Buy | 24.5 Buy | 24.3 Buy | 13 of 87 | 7 / 0 / 1 |
+| XRP | 2026-12 | 29.8 Buy | 20.8 Buy | 20.5 Buy | 17 of 87 | 7 / 0 / 1 |
+| BNB | 2026-12 | 41.8 Accumulate | 35.8 Accumulate | 35.6 Accumulate | 16 of 87 | 7 / 0 / 1 |
+| Solana | 2026-12 | 29.4 Buy | 20.4 Buy | 20.1 Buy | 10 of 58 | 7 / 0 / 1 |
 
 ## Inputs the walk-forward rule drops today
 
@@ -95,7 +95,7 @@ Known record says a rich score of these inputs came before **higher** 12-month r
 
 ## Forward contest
 
-Each run appends the latest month to [`ledger.csv`](ledger.csv) (append-only; 0 rows added this run). Proposed promotion rule: after 24 ledger months, a challenger replaces its live engine only if it ranks the 12-month outcomes better in both halves of them. Switching is the owner's call.
+From the 5th of each month, after the monthly model run, the daily refresh appends that month to [`ledger.csv`](ledger.csv) (append-only; 0 rows added this run). Proposed promotion rule: after 24 ledger months, a challenger replaces its live engine only if it ranks the 12-month outcomes better in both halves of them. Switching is the owner's call.
 
 ## Limits
 

@@ -22,7 +22,8 @@ Graded on months with a known 12-month outcome after the walk-forward rule could
   rank correlation of score with the next 12-month return (more negative = better ranking), and the median annualised
   12-month return after scores of 35 or below minus after 65 or above.
 
-Forward contest: every run appends the latest month's three scores for each reading to research/challengers/ledger.csv
+Forward contest: runs daily in the refresh Action. From the 5th of each month (after the monthly model run on the 3rd,
+as the forecast ledger does) the first run appends that month's three scores for each reading to research/challengers/ledger.csv
 (never rewritten). Scores in the ledger are the published score plus the challenger's difference from the rebuilt
 live score, so vetoes and rules the engines apply stay in. Promotion rule, proposed: a challenger replaces a live
 engine only after 24 ledger months, if it ranks the 12-month outcomes better than live in both halves of them. That
@@ -219,7 +220,13 @@ def run():
     return results
 
 
-def ledger(results):
+FREEZE_DAY = 5           # ledger rows are written from this day of the month, after the monthly model run
+
+
+def ledger(results, today=None):
+    today = today or date.today()
+    if today.day < FREEZE_DAY:
+        return 0
     p = os.path.join(OUT, 'ledger.csv')
     have = set()
     if os.path.exists(p):
@@ -239,7 +246,7 @@ def ledger(results):
         new.append({'month': r['month'], 'reading': r['id'], 'name': r['name'], 'published': pub,
                     'walk_forward': round(min(100, max(1, pub + r['latest']['walk_forward'] - lv)), 1),
                     'court_strict': '' if r['latest']['court_strict'] is None else round(min(100, max(1, pub + r['latest']['court_strict'] - lv)), 1),
-                    'live_rebuilt': lv, 'recorded': date.today().isoformat()})
+                    'live_rebuilt': lv, 'recorded': today.isoformat()})
     if new:
         exists = os.path.exists(p)
         with open(p, 'a', newline='', encoding='utf-8') as fh:
@@ -311,7 +318,7 @@ def report(results, n_new):
     if not seen:
         L.append('- None.')
     L += ['', '## Forward contest', '',
-          f'Each run appends the latest month to [`ledger.csv`](ledger.csv) (append-only; {n_new} rows added this run). '
+          f'From the 5th of each month, after the monthly model run, the daily refresh appends that month to [`ledger.csv`](ledger.csv) (append-only; {n_new} rows added this run). '
           'Proposed promotion rule: after 24 ledger months, a challenger replaces its live engine only if it ranks the '
           '12-month outcomes better in both halves of them. Switching is the owner\'s call.', '',
           '## Limits', '',

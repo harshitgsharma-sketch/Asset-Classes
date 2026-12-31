@@ -2,7 +2,7 @@
 
 Updated 2026-12-31. The claims and their pass/fail lines were fixed before 2027 began: [pre-registration](README.md). Built by [`scripts/scoreboard.py`](../../scripts/scoreboard.py) from append-only records only. **Interim numbers are not grades.**
 
-**Rules:** unchanged since the freeze · amendments logged: 0
+**Rules:** 1 changed, each with an amendment · amendments logged: 1
 
 ## Verdicts so far
 
@@ -24,7 +24,7 @@ Cohorts from `data/forecast-ledger.json`. Cheap = frozen at 35 or below; rich = 
 
 | Cohort | Part of the test? | Readings | Status | Rank corr. (all) | Rank corr. (Indian sectors) | Cheap median | Rich median | All median (do nothing) | Cheap minus rich |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12 | no, dry run | 54 | interim | +0.23 | +0.34 | +2.0% (12) | +3.0% (9) | +0.8% | -1.0% |
+| 2026-12 | no, dry run | 54 | interim | +0.26 | +0.33 | +2.0% (12) | +3.3% (9) | +0.5% | -1.3% |
 
 Cohorts before 2027 are shown as a dry run of the scoreboard itself; they are not part of the test.
 

@@ -96,8 +96,10 @@ def test_ledger_is_append_only(tmp_path, monkeypatch):
     monkeypatch.setattr(ch, 'published', lambda model: {('', '2026-12'): 50.0})
     res = [{'id': 'GOLD', 'name': 'Gold', 'model': 'gold', 'month': '2026-12',
             'latest': {'live': 48.0, 'walk_forward': 44.0, 'court_strict': None}}]
-    assert ch.ledger(res) == 1
+    import datetime
+    assert ch.ledger(res, datetime.date(2027, 1, 4)) == 0     # before the monthly model run is in: nothing frozen
+    assert ch.ledger(res, datetime.date(2027, 1, 5)) == 1
     res[0]['latest']['walk_forward'] = 10.0            # a later run must not rewrite the month
-    assert ch.ledger(res) == 0
+    assert ch.ledger(res, datetime.date(2027, 1, 6)) == 0
     rows = list(csv.DictReader(open(tmp_path / 'ledger.csv')))
     assert len(rows) == 1 and float(rows[0]['walk_forward']) == 46.0 and rows[0]['court_strict'] == ''
