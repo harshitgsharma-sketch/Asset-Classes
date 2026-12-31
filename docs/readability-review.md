@@ -2,6 +2,8 @@
 
 *Review date: 31 Dec 2026. Scope: the public repo (README, `models/`, `knowledge/`, `research/`, `scripts/`, the site). `private/` was not reviewed.*
 
+> **Status (31 Dec 2026):** done: 1 (README), 2–4 (dead paths, counts, model index), 5 ([glossary](glossary.md)), 6 ([the story](story/README.md)), 7 (plain labels in [how it works](how-it-works.md)), 8 (READMEs for `data/`, `scripts/`, `research/`), 9 (flow diagram), 10 (Nifty IT worked example in [chapter 3](story/03-the-clues.md)). Still open: 11–15 (site card, trust badges, model cards, folder regrouping, monthly story line).
+
 ---
 
 ## 1. The short verdict
@@ -186,7 +188,7 @@ There are three kinds of reader, and each gets a door:
 >
 > Each score is built from many public clues (is it cheap compared with its earnings? which way are rates and money moving? are there warning signs?), checked monthly and peeked at daily.
 >
-> **👉 [See the live board](https://harshitgsharma-sketch.github.io/Asset-Classes/) · [This month in one page](knowledge/monthly-summary-2026-12.md) · [Start here: the story in 9 short chapters](docs/story/01-the-question.md)**
+> **👉 [See the live board](https://harshitgsharma-sketch.github.io/Asset-Classes/) · [This month in one page](../knowledge/monthly-summary-2026-12.md) · [Start here: the story in 9 short chapters](story/01-the-question.md)**
 >
 > *Not investment advice. The "cheap" and "pricey" lines are informed judgment, and the board grades itself in public so you can see how often it's right.*
 

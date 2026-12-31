@@ -24,7 +24,7 @@ Each score is built from many public clues, grouped into three questions:
 
 The clues are checked carefully once a month and peeked at every day.
 
-**👉 [See the live board](https://harshitgsharma-sketch.github.io/Asset-Classes/)** · [This month in one page](knowledge/README.md#board-reviews-and-summaries) · [Glossary](docs/glossary.md) · [How it works](docs/how-it-works.md)
+**👉 [See the live board](https://harshitgsharma-sketch.github.io/Asset-Classes/)** · **[Start here: the story in 9 short chapters](docs/story/README.md)** · [This month in one page](knowledge/README.md#board-reviews-and-summaries) · [Glossary](docs/glossary.md) · [How it works](docs/how-it-works.md)
 
 ## Can you trust it?
 
@@ -47,6 +47,6 @@ Not blindly, and the board says so itself.
 | `knowledge/` | Notes from videos, articles and books, and the rules for which ideas get into the board ([start here](knowledge/README.md)) |
 | `research/` | Back-tests and experiments. Most are shadow only and don't change a score. |
 | `tests/` | Checks that scores don't change by accident |
-| `docs/` | The [glossary](docs/glossary.md), [how it works](docs/how-it-works.md) and the [readability review](docs/readability-review.md) |
+| `docs/` | The [story](docs/story/README.md), the [glossary](docs/glossary.md), [how it works](docs/how-it-works.md) and the [readability review](docs/readability-review.md) |
 
 To run it yourself, see [Run locally](docs/how-it-works.md#run-locally).

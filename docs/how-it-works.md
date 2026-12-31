@@ -6,6 +6,24 @@ Every model scores 1 (cheap, buy) to 100 (rich, sell): ≤20 Strong buy · 21–
 
 Not investment advice. Cheap/rich anchors are judgment-based. The only back-test is an in-sample band check on the 13 readings with a 5-year score history (Snapshot tab, "Does the scale work?"); those scores were reconstructed after the fact, so it is a sanity check, not proof.
 
+## The flow in one picture
+
+```mermaid
+flowchart LR
+  S["Public sources<br/>NSE, RBI, AMFI, Yahoo, World Bank"] --> M["Monthly check-up<br/>researched inputs"]
+  S --> D["Daily run, 07:00 IST<br/>latest prices"]
+  M --> E["13 engines<br/>models/*_oscillator.py"]
+  D --> E
+  E --> C{"Sanity check<br/>sources, 1-100, dates"}
+  C -- passes --> J["data/signals.json"]
+  C -- fails --> X["Nothing published"]
+  J --> B["The board website"]
+  J --> A["Band alerts"]
+  J --> N["Monthly summary note"]
+```
+
+A worked example of one reading, from its clues to its advice, is in [chapter 3 of the story](story/03-the-clues.md#follow-one-reading-nifty-it).
+
 ## How it stays current
 
 | When | What happens | Where |
@@ -18,14 +36,14 @@ Not investment advice. Cheap/rich anchors are judgment-based. The only back-test
 
 **Alerts and the monthly note.** `scripts/band_alerts.py` keeps the confirmed band of each headline reading in `data/alert-state.json`. A reading changes band only once its score is 3 points past the line and has stayed there on 3 separate days, so a 19.8 → 20.2 wobble or a daily flip sends nothing. A move into Strong buy or Exit opens a GitHub issue labelled `band-alert` at once (GitHub emails the repo owner about new issues); every other confirmed change, and any parabolic flag that turns on, goes into one weekly digest on Mondays. The same message is never posted twice, and a new issue closes the older open issue of the same kind. Each change says what moved it: the three inputs whose change × weight moved the score most (`scripts/why_moved.py`; the same lines are in each reading's panel). `scripts/research/alert_replay.py` replays the old and new rules over the git history. When the Gold & Nifty 50 model run moves to a new month, `scripts/monthly_summary.py` writes `knowledge/monthly-summary-YYYY-MM.md` (shown in the Knowledge tab) and sends it the same way. For Telegram too, add two repository secrets, `TELEGRAM_BOT_TOKEN` (from @BotFather) and `TELEGRAM_CHAT_ID`.
 
-**Trust checks (board upgrades, group A).**
+**Keeping it honest: tests, sources and official feeds.**
 - *Tests*: `python3 -m pytest` (workflow `.github/workflows/tests.yml`, on every push and pull request; separate from the daily refresh). Golden scores for all 13 engines on frozen inputs (`tests/fixtures/`, 3 months per score log in `tests/golden/engine_scores.json`), band edges, provisional scores and the forecast-ledger grader. When a score change is intended, re-record with `python3 tests/make_golden.py` and show the before/after in the PR.
 - *Provenance*: every input column has a source (URL, publisher, kind) in `models/provenance/sources.csv` and a rule in `models/provenance/ledger.csv` (with a second source where one exists). `scripts/audit_provenance.py` runs inside the sanity check: publishing stops if a scored input in the latest month has no source, or a score log's latest reading has no source text. Retrieval dates come from each row's source text; second-source disagreements (Nifty P/E, P/B and dividend yield vs NSE Indices, sector P/Es vs NSE, FII flows vs NSDL, MF flows vs AMFI, repo, T-bill and USD/INR vs RBI) are listed as warnings in `research/provenance/audit.md`.
 - *Official feeds*: `scripts/fetch_official.py` (daily) keeps RBI's current rates, NSDL's monthly FPI flows (since 2014), NSE index valuation and a breadth proxy in `models/official/`. They second-source the hand inputs today; using them in the Nifty 50 score is behind a switch (`models/official/official-feeds.json`, off) until the shadow comparison in `research/official-feeds/shadow.md` is approved.
 
-**Model court and evidence bands (board upgrades, group C; shadow only).** `scripts/research/model_court.py` tests every input that has enough history in the repo against what followed (rank correlation with the next 12- and 36-month return, noise models that keep each input's slow rhythm, Holm correction per model, a walk-forward cheap-vs-rich rule) and writes a report card per model to `research/model-court/` with proposed shadow weights. `scripts/research/band_evidence.py` asks where on the 1-100 scale the history shows an edge and writes `research/bands/`; each reading's panel shows a "History at similar scores (shadow)" line. Neither changes a live score or band.
+**Testing each clue: the model court and evidence bands** (*shadow*: calculated and shown, but no live score changes). `scripts/research/model_court.py` tests every input that has enough history in the repo against what followed (rank correlation with the next 12- and 36-month return, noise models that keep each input's slow rhythm, Holm correction per model, a walk-forward cheap-vs-rich rule) and writes a report card per model to `research/model-court/` with proposed shadow weights. `scripts/research/band_evidence.py` asks where on the 1-100 scale the history shows an edge and writes `research/bands/`; each reading's panel shows a "History at similar scores (shadow)" line. Neither changes a live score or band.
 
-**Paper portfolio, independent bets, creator grades (board upgrades, group D; reports only).** `scripts/paper_portfolio.py` follows the Nifty 50 and gold bands with the cheapest direct-plan funds (expense ratios from AMFI via `scripts/fetch_ter.py`, run monthly by hand), Indian tax and three benchmarks; the back-test and an append-only live record from January 2027 are in `research/paper-portfolio/`. `scripts/research/independent_bets.py` measures how many independent bets the board holds and which bands a USD/INR, repo or Brent shock would flip (`research/independent-bets/`; a "Shared risk" line in each reading's panel). `scripts/grade_creators.py` grades the dated stances in `knowledge/creator-stances.csv` at 6, 12 and 36 months (`research/creators/`). The daily Action runs the creator grades and the live portfolio step.
+**Practice portfolio, shared risks and grading the experts** (reports only). `scripts/paper_portfolio.py` follows the Nifty 50 and gold bands with the cheapest direct-plan funds (expense ratios from AMFI via `scripts/fetch_ter.py`, run monthly by hand), Indian tax and three benchmarks; the back-test and an append-only live record from January 2027 are in `research/paper-portfolio/`. `scripts/research/independent_bets.py` measures how many independent bets the board holds and which bands a USD/INR, repo or Brent shock would flip (`research/independent-bets/`; a "Shared risk" line in each reading's panel). `scripts/grade_creators.py` grades the dated stances in `knowledge/creator-stances.csv` at 6, 12 and 36 months (`research/creators/`). The daily Action runs the creator grades and the live portfolio step.
 
 **Indian economy (Snapshot).** Ten macro indicators (GDP, inflation, industrial output, core industries, bank credit, exports, GST, FX reserves, the rupee, the 10-year yield) and ten micro ones (e-way bills, both PMIs, power, fuel, port and air cargo, urban and rural vehicle sales, air passengers), each scored 0–100 where 100 = strong, averaged into a macro, a micro and an overall score by quarter. It is a separate scale from the valuation bands and not a buy or sell signal. Values are hand-researched, mostly from the Finance Ministry's Monthly Economic Review, one sourced row per indicator and quarter in `knowledge/india-economy-quarterly.csv`; `scripts/india_economy.py` scores them and writes `research/india-economy/README.md`.
 
