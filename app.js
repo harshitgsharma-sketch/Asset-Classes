@@ -237,10 +237,15 @@ async function drawKnowledge(){
     if(!cur){body.innerHTML='<p class="hint">No notes yet. Add one to the knowledge/ folder.</p>';return}
     const [md,mk]=await Promise.all([fetch('knowledge/'+cur.file+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('note '+r.status);return r.text()}),loadMarked()]);
     body.innerHTML=mk.parse(md);
-    body.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');const m=h.match(/^(?:\.\/)?([\w.-]+)\.md(#.*)?$/);
-      if(m){const n=KNOW.find(k=>k.file===m[1]+'.md');a.href=n?'#knowledge/'+encodeURIComponent(n.slug):'https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/knowledge/'+m[1]+'.md'+(m[2]||'');if(!n){a.target='_blank';a.rel='noopener'}}
-      else if(/^(?:\.\.\/)?models\//.test(h)){a.href='https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/'+h.replace(/^\.\.\//,'');a.target='_blank';a.rel='noopener'}
-      else if(/^https?:/.test(h)){a.target='_blank';a.rel='noopener'}});
+    // Relative links resolve against the note's own folder (notes may live in subfolders of knowledge/).
+    const GH='https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/',dir='knowledge/'+cur.file.replace(/[^/]*$/,'');
+    const res=p=>{const o=[];for(const s of (dir+p).split('/')){if(s==='..')o.pop();else if(s&&s!=='.')o.push(s)}return o.join('/')};
+    body.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');
+      if(/^https?:/.test(h)){a.target='_blank';a.rel='noopener';return}
+      if(/^(?:[a-z]+:|#|\/)/i.test(h))return;
+      const [p,frag]=h.split('#'),path=res(p),n=/\.md$/.test(path)&&KNOW.find(k=>'knowledge/'+k.file===path);
+      if(n){a.href='#knowledge/'+encodeURIComponent(n.slug);return}
+      a.href=GH+path+(frag?'#'+frag:'');a.target='_blank';a.rel='noopener'});
     window.scrollTo(0,0);
   }catch(e){body.innerHTML=`<p class="hint">Could not load the knowledge notes (${esc(e.message)}). If you opened the file directly, serve the folder instead.</p>`}
 }

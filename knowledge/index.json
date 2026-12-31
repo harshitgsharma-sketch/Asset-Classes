@@ -393,6 +393,23 @@
         "summary"
       ],
       "pinned": false
+    },
+    {
+      "slug": "nifty50-fundamentals",
+      "title": "Nifty 50 fundamentals study: the top 15, side by side",
+      "file": "nifty50-fundamentals/summary.md",
+      "source": "Screener.in financials and valuation bands, NSE, Q2 FY27 results (2+ outlets each)",
+      "source_url": "",
+      "added": "2026-12-30",
+      "tags": [
+        "fundamentals",
+        "reverse DCF",
+        "banks",
+        "IT",
+        "valuation bands",
+        "peers"
+      ],
+      "pinned": false
     }
   ]
 }
