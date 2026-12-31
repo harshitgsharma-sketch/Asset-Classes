@@ -1,5 +1,7 @@
 # Entry/Exit Board
 
+> **Part 3 of 6 · [Is it actually true?](https://github.com/harshitgsharma-sketch)**, a series that tests popular beliefs with public data. ← [Time-Cycles](https://github.com/harshitgsharma-sketch/Time-Cycles) · [Automobiles](https://github.com/harshitgsharma-sketch/Automobiles) →
+
 A one-page dashboard over 13 entry/exit oscillators (about 600 readings; the site shows the live count) for an INR investor with a holding period of 5 years or less.
 Every model scores 1 (cheap, buy) to 100 (rich, sell): ≤20 Strong buy · 21–35 Buy · 36–50 Accumulate · 51–65 Hold · 66–80 Trim · >80 Exit.
 New to these words? See the [glossary](docs/glossary.md).
