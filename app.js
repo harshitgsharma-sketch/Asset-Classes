@@ -358,7 +358,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
    ASSET-CLASS TABS: seven self-contained tabs, each with its own tools
    ===================================================================== */
 const TABS={
-  snapshot:{t:'Snapshot',sub:'Indian equities at a glance: the Nifty 50, market mood, the cheapest and richest indices, what moved, and how the Indian economy is doing.',scope:()=>true,
+  snapshot:{t:'Snapshot',sub:'Indian equities at a glance: the Nifty 50, market mood, the cheapest and richest indices, and what moved.',scope:()=>true,
     notes:['market-legends-council-2026-11-23','market-legends','sector-investing-playbook','sector-rotation-research-evidence','board-backlog']},
   india:{t:'Indian equities',sub:'Three cuts: by market cap (Nifty 50, large, mid and small caps), by sector, and by individual stock (Nifty 50 and your watchlist).',scope:i=>i.id==='NIFTY50'||['sectors','factors','stocks'].includes(i.model),
     notes:['market-legends-council-2026-11-23','watchlist-analysis-2026-11','sector-investing-playbook','india-sector-facts-2016-2026','sector-froth-signals','valuing-cyclical-sectors','sector-rotation-7-indian-bull-runs','flat-markets-are-not-dead-markets','identifying-winning-sectors']},
@@ -444,16 +444,19 @@ function ecoTable(E,view){const L=E.labels.map(l=>l.split(' (')[0]);
 function econSection(){const E=DATA.economy;if(!E||!E.trend||!E.trend.length)return '';
   const n=E.now,mv=v=>v==null?'':` <span class="tag">${v>0?'+':''}${v.toFixed(0)} like for like</span>`;
   const kpi=(l,v,sub)=>`<div class="kpi" style="border-top-color:var(--s3)"><div class="kl">${l}</div><div class="kv2">${v.toFixed(0)}</div><div class="ks">${sub}</div></div>`;
-  return `<h2 class="sech">Indian economy</h2>
-  <div class="kpis k3">
+  return `<div class="kpis k3">
     ${kpi('Economy health',n.overall,`${ecoWord(n.overall)}${mv(n.move)}`)}
     ${kpi('Macro (10 indicators)',n.macro,`${ecoWord(n.macro)}${mv(n.move_macro)} <span class="tag">${n.macro_n} read so far</span>`)}
     ${kpi('Micro (10 indicators)',n.micro,`${ecoWord(n.micro)}${mv(n.move_micro)} <span class="tag">${n.micro_n} read so far</span>`)}
   </div>
   <section class="card"><h2>Health score by quarter</h2><p class="hint">0 weak · 100 strong. Not a valuation score and not a buy or sell signal. * ${esc(n.label)} is in progress (mostly October data); "like for like" compares only indicators read in both quarters.</p>${ecoTrend(E)}</section>
-  <details class="more"><summary>Macro: 10 indicators of the economy as a whole</summary>${ecoTable(E,'macro')}</details>
-  <details class="more"><summary>Micro: 10 indicators of activity on the ground</summary>${ecoTable(E,'micro')}
-    <p class="tag" style="white-space:normal">Each cell: the reading, and its 0–100 score below it. Hover for the source; click to open it. Mostly from the Finance Ministry's Monthly Economic Review. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/india-economy/README.md" target="_blank" rel="noopener">How it is scored</a></p></details>`}
+  <section class="card"><h2>Macro: 10 indicators of the economy as a whole</h2>${ecoTable(E,'macro')}</section>
+  <section class="card"><h2>Micro: 10 indicators of activity on the ground</h2>${ecoTable(E,'micro')}</section>
+  <p class="tag" style="white-space:normal">Each cell: the reading, and its 0–100 score below it. Hover for the source; click to open it. Mostly from the Finance Ministry's Monthly Economic Review. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/india-economy/README.md" target="_blank" rel="noopener">How it is scored</a></p>`}
+/* Indian economy tab: everything open, nothing behind a click. */
+function viewEconomy(){const body=econSection();
+  return `<div class="tabhead"><div><h1 class="tabt">Indian economy</h1><p class="tabs">How strong the Indian economy is, quarter by quarter: 10 macro and 10 micro indicators on a 0–100 health scale (100 = strong). A separate scale from the board's buy and sell bands.</p></div></div>
+  <div class="tabbody">${body||'<p class="hint">No economy data in this build.</p>'}</div>`}
 /* ---------- Snapshot: Indian equities first. Other asset classes keep their own tabs. ---------- */
 const SNAP_SIZE=new Set(["SEC_NEXT50","SEC_MIDCAP150","SEC_SMALLCAP250","SEC_NIFTY500","SEC_MIDSELECT"]);
 function hlRow(i){const p=i.prev3,d=p&&p.score!=null?i.score-p.score:null;
@@ -477,9 +480,8 @@ function ovSnapshot(){OV_DRAW=[];
     ${list('Richest indices','Above 65: trim territory on the board\'s scale.',rich,'Nothing above 65 today.')}
   </div>
   ${changesCard(i=>TABS.india.scope(i)&&i.model!=='stocks')}
-  ${econSection()}
   <details class="more"><summary>Market mood: how it is built and its history</summary>${moodCard()}</details>
-  <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income and real estate are on their own tabs.</p>`;
+  <p class="tag" style="white-space:normal;margin-top:14px">Playbook levels and stocks are on the Indian equities tab. International, commodities, crypto, fixed income, real estate and the <a href="#economy">Indian economy</a> are on their own tabs.</p>`;
 }
 /* ---------- Snapshot: what changed, where the models disagree, does the band scale work ---------- */
 const BIDX=b=>BANDS.findIndex(x=>x[0]===b);
@@ -974,12 +976,13 @@ function route(){
   let h=(location.hash||'#snapshot').slice(1);
   if(LEGACY[h.split('/')[0]]&&!TABS[h.split('/')[0]]){history.replaceState(null,'','#'+LEGACY[h.split('/')[0]]);h=LEGACY[h.split('/')[0]]}
   const [a,b]=h.split('/');const m=document.getElementById('view');hideTT();
-  document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#'+(TABS[a]||a==='portfolio'?a:'')));
+  document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x.getAttribute('href')==='#'+(TABS[a]||a==='portfolio'||a==='economy'?a:'')));
   OV_DRAW=[];
   if(a==='portfolio'){items=ALL_ITEMS;CUR={tab:a,tool:''};
     m.innerHTML=`<div class="tabhead"><div><h1 class="tabt">My portfolio</h1><p class="tabs">What you hold, scored on the same 1–100 scale. Every reading counts here, whatever the Hold/Trim/Exit switch says.</p></div></div>`+viewPortfolio();
     m.querySelectorAll('.vlink').forEach(x=>x.onclick=e=>{e.preventDefault();openDrawer(x.dataset.id)});bindPortfolio(m);
     if(!FUNDS)loadFunds().then(()=>{if(CUR.tab==='portfolio')route()});return}
+  if(a==='economy'){items=ALL_ITEMS;CUR={tab:a,tool:''};m.innerHTML=viewEconomy();bindRows(m);return}
   if(a==='knowledge'||a==='notes'||a==='health'){items=ALL_ITEMS;CUR={tab:a,tool:''};
     m.innerHTML=a==='knowledge'?viewKnowledge():a==='notes'?viewNotes():viewHealth();bindRows(m);if(a==='knowledge')drawKnowledge();return}
   const t=TABS[a]?a:'snapshot',tool=TOOLVIEW[b]&&TOOLS.some(x=>x[0]===b)&&toolOK(t,b)?b:'';CUR={tab:t,tool};
