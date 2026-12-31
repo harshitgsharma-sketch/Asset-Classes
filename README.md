@@ -1,6 +1,6 @@
 # Entry/Exit Board
 
-A one-page dashboard over 12 entry/exit oscillators for an INR investor with a holding period of 5 years or less.
+A one-page dashboard over 13 entry/exit oscillators (about 600 readings; the site shows the live count) for an INR investor with a holding period of 5 years or less.
 Every model scores 1 (cheap, buy) to 100 (rich, sell): ≤20 Strong buy · 21–35 Buy · 36–50 Accumulate · 51–65 Hold · 66–80 Trim · >80 Exit.
 
 Not investment advice. Cheap/rich anchors are judgment-based. The only back-test is an in-sample band check on the 13 readings with a 5-year score history (Snapshot tab, "Does the scale work?"); those scores were reconstructed after the fact, so it is a sanity check, not proof.
@@ -10,7 +10,7 @@ Not investment advice. Cheap/rich anchors are judgment-based. The only back-test
 | When | What happens | Where |
 |---|---|---|
 | Every page open or refresh | The page loads `data/signals.json` (no cache), recomputes every section in the browser, checks each model's input age against its refresh cadence, and pulls live Bitcoin and USD/INR prices to show drift since the last scoring run | `index.html`, `app.js` |
-| Daily, 07:00 IST | GitHub Action re-runs all 12 oscillators, fetches gold, silver, Brent, copper, Bitcoin, USD/INR and Nifty prices, re-scores the price-driven models at those prices (provisional), refreshes the mutual fund list, rebuilds `data/signals.json`, runs a sanity check (`scripts/check_signals.py`: stops without publishing if readings vanish, a score leaves 1–100 or an inputs date goes backwards), sends band-change alerts, writes the monthly summary note, commits if anything changed | `.github/workflows/refresh.yml` |
+| Daily, 07:00 IST | GitHub Action re-runs all 13 oscillators, fetches gold, silver, Brent, copper, Bitcoin, USD/INR and Nifty prices, re-scores the price-driven models at those prices (provisional), refreshes the mutual fund list, rebuilds `data/signals.json`, runs a sanity check (`scripts/check_signals.py`: stops without publishing if readings vanish, a score leaves 1–100 or an inputs date goes backwards), sends band-change alerts, writes the monthly summary note, commits if anything changed | `.github/workflows/refresh.yml` |
 | Monthly (3rd) | The Claude model run refreshes the inputs that need research (P/Es, CAPE, PMIs, RBI rates, REIT NAVs, housing) and commits them to `models/`; the push triggers the Action | `models/*-inputs-monthly.csv` |
 
 **Official vs provisional scores.** The official score is set on the monthly run. Every day, `scripts/provisional_scores.py` takes each model's current month of inputs, swaps in the latest prices, moves the price-driven indicators by as much as the price moves them, and scores the row with the model's own scoring function; hand-researched inputs stay as they were. It covers gold, the Nifty 50, Bitcoin, silver, Brent and copper (`data/provisional.json`), is shown as "At today's prices", and never replaces the official score. At the run's own prices it reproduces each official score exactly.
@@ -56,7 +56,7 @@ Daily prices do **not** change official scores: the price-driven indicators insi
 - **Playbook** (`#playbook`, `playbook.js`): the enter/exit levels from `knowledge/contra-value-entry-exit-2026-12.md`, kept by hand in `knowledge/sector-playbook.json` (recompute monthly), checked daily against index closes by `scripts/build_lab.py`: which buy, trim or sell thirds are due, the next level, trend confirmation, the stocks inside those sectors, and a card on the Snapshot. Display only.
 - **Lab** (`#lab`, `lab.js`, `data/lab.json` from `scripts/build_lab.py`, run at the end of `build_signals.py`): ten tools tested before they were built (research in `research/board-lab/`, write-up in `knowledge/board-lab-research-2026-12.md`). A forecast ledger (`data/forecast-ledger.json`, append-only: every headline reading frozen once a month from the 5th, graded at 12 and 36 months), a time machine, historical twins, 3-year outcome ranges, a price ladder (the price at which each band line is crossed), a contradiction monitor, a creator-consensus gauge (`knowledge/creator-stances.csv`), a claims atlas (verdicts in `knowledge/claim-verdicts.json`), a path-risk flag on cheap readings and a tax check in My portfolio. **Display only: none of it changes a score.**
 - `knowledge/`: notes from videos, articles and books, shown in the site's Knowledge tab (index in `knowledge/index.json`). A launchd job on the owner's Mac runs `scripts/weekly_knowledge_push.sh` every Sunday at 19:00 to commit knowledge changes and push local commits.
-- `models/`: the 12 engines, their inputs, configs, score logs and playbooks. Run all with `bash scripts/run_models.sh`.
+- `models/`: the 13 engines, their inputs, configs, score logs and playbooks. Run all with `bash scripts/run_models.sh`.
 
 ## Run locally
 

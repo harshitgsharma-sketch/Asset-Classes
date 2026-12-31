@@ -2,7 +2,7 @@
 
 > **Current state (21-Nov-2026): v1.0.** 23 markets + ACWI, Nifty 50 included. The headline is a 5-yr score plus an entry plan and an expected INR return. See §10 for the improvement roadmap and its status, and `global-indices-run-procedure.md` for how to run it. The sections below are the original design; where they differ, §10 and the run procedure are current.
 
-**Status (20 Nov 2026):** Phase 1 pilot built and run: S&P 500, Nasdaq-100, CSI 300, Nikkei 225, DAX + MSCI ACWI. Run every query with `claude/global-indices-run-procedure.md` and score only with `claude/global_oscillator.py` + `claude/global-indices-config.json` + `claude/global-indices-inputs-monthly.csv`; results go to `claude/global-indices-score-log.csv`. The §9 defaults were applied at the user's instruction ("do the next steps as you deem feasible").
+**Status (20 Nov 2026):** Phase 1 pilot built and run: S&P 500, Nasdaq-100, CSI 300, Nikkei 225, DAX + MSCI ACWI. Run every query with `models/global-indices-run-procedure.md` and score only with `models/global_oscillator.py` + `models/global-indices-config.json` + `models/global-indices-inputs-monthly.csv`; results go to `models/global-indices-score-log.csv`. The §9 defaults were applied at the user's instruction ("do the next steps as you deem feasible").
 **First reading (2026-11):** CSI 300 50.6 Hold (relative 29.9 → overweight vs ACWI) · ACWI 55.3 · Nikkei 55.7 · S&P 500 57.3 · Nasdaq-100 59.6 · DAX 66.5 Trim. Nifty 50 51.3.
 **Goal:** Score the main equity index(es) of the 20 largest economies from 1 (cheap, buy) to 100 (rich, sell) for an INR-based investor with a holding period of up to 5 years. Same engine and bands as gold, Nifty 50 and the sectors: ≤20 Strong buy · 21–35 Buy · 36–50 Accumulate · 51–65 Hold · 66–80 Trim · >80 Exit.
 **Template:** the model is a clone of the sector model (`sector_oscillator.py`): own-history anchors, family bucket weights, an imported global block, and absolute + relative outputs.
@@ -146,7 +146,7 @@ Design mix: 26 indicators — 18 Leading, 4 Coincident, 4 Lagging. Import weight
 
 ## 8. Build phases
 
-| Phase | Work | Output files (`claude/`) |
+| Phase | Work | Output files (`models/`) |
 |---|---|---|
 | 0 ✅ | §9 defaults applied 20-Nov-2026. Still to do: re-check the Oct-2026 WEO list | this file |
 | 1 Pilot ✅ (20-Nov-2026) | 5 indices: S&P 500, Nasdaq-100, CSI 300, Nikkei 225, DAX (+ ACWI). `global_oscillator.py` cloned from `sector_oscillator.py`; config JSON; long-format inputs CSV; score log; run procedure | `global_oscillator.py`, `global-indices-config.json`, `global-indices-inputs-monthly.csv`, `global-indices-score-log.csv`, `global-indices-run-procedure.md` |

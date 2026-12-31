@@ -1,8 +1,8 @@
 # Nifty Sectoral / Size / Thematic Indices — Scoring Design (BUILT as v1, 20 Nov 2026)
 
-**Status (20 Nov 2026):** v1 engine built and run for all 20 indices. Run every query with `claude/nifty-sectors-run-procedure.md` and score only with `claude/sector_oscillator.py` + `claude/nifty-sectors-config.json` + `claude/nifty-sectors-inputs-monthly.csv`; results in `claude/nifty-sectors-score-log.csv`. v1 implements 7 of the 17 core indicators plus C18–C20 and part of each module — see run procedure §7 for what differs from this design. The §6 anchors are superseded in v1 by own-history percentiles from indexpe.in.
+**Status (20 Nov 2026):** v1 engine built and run for all 20 indices. Run every query with `models/nifty-sectors-run-procedure.md` and score only with `models/sector_oscillator.py` + `models/nifty-sectors-config.json` + `models/nifty-sectors-inputs-monthly.csv`; results in `models/nifty-sectors-score-log.csv`. v1 implements 7 of the 17 core indicators plus C18–C20 and part of each module — see run procedure §7 for what differs from this design. The §6 anchors are superseded in v1 by own-history percentiles from indexpe.in.
 **Editable doc:** https://claude.ai/artifact/JsKitKkpVfAGR9Fp6o39fX (design text; this file mirrors it).
-**Benchmark:** Nifty 50 keeps its own 40-indicator model (`claude/nifty-model-design.md`).
+**Benchmark:** Nifty 50 keeps its own 40-indicator model (`models/nifty-model-design.md`).
 
 > Not investment advice. Anchors are starting judgments and must be reset from back-tested data.
 
@@ -45,7 +45,7 @@ Picked for visibility: index derivatives, ETF/index-fund assets, market coverage
 | 19 | Nifty Infrastructure | Capex theme | Capex-cycle proxy | PE |
 | 20 | Nifty India Consumption | Consumption | Thematic ETFs/funds | PE |
 
-Left out: factor indices (Alpha 50, Midcap150 Momentum 50, Low Vol 30, Quality 30) — rule-based holdings make PE history non-comparable; score via their parent size index. **Update 21-Nov-2026:** factor indices now have their own v1 model — see `claude/nifty-factors-model-design.md`. India FPI 150: score like Nifty 100 until 3 yrs of history.
+Left out: factor indices (Alpha 50, Midcap150 Momentum 50, Low Vol 30, Quality 30) — rule-based holdings make PE history non-comparable; score via their parent size index. **Update 21-Nov-2026:** factor indices now have their own v1 model — see `models/nifty-factors-model-design.md`. India FPI 150: score like Nifty 100 until 3 yrs of history.
 
 ## 3. Engine
 
@@ -247,7 +247,7 @@ NSE PE switched standalone → consolidated in Apr 2021: splice or start percent
 
 ## 7. Run, data, pitfalls
 
-See `claude/nifty-sectors-run-procedure.md` (steps, sources, output template, run log, learnings).
+See `models/nifty-sectors-run-procedure.md` (steps, sources, output template, run log, learnings).
 
 Pitfalls: cyclical PE inverts at earnings peaks; Mar/Sep reconstitution shifts PE; short histories (Defence) bias anchors; concentration (Bank Nifty, Energy); structural re-rating (FMCG); mid-range scores are noise — act at ≤35 / ≥66.
 

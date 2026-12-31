@@ -4,7 +4,7 @@
 
 Applies whenever the user asks about Bitcoin / BTC / crypto: "BTC score", "should I buy bitcoin", "bitcoin update", "crypto allocation", "how much bitcoin", "after-tax return on bitcoin", "VDA vs ETF". Goal: the **same method and the same output format every time**.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `btc-model-design.md` | Design: indicators, anchors, tax layer, sizing rule, weaknesses |
 | `btc-run-procedure.md` | This playbook |
@@ -16,7 +16,7 @@ Applies whenever the user asks about Bitcoin / BTC / crypto: "BTC score", "shoul
 ## 1. Steps
 
 1. **Run order:** gold → Nifty 50 → sectors → global → asset classes → **Bitcoin**. BTC reuses the gold row's DXY, real yield, expected Fed change, M2 and USD/INR, so run gold first (or reuse its latest row and flag it *(stale: date)*).
-2. **Load** the engine, inputs, scenarios and log (`project_read`; in Claude Code, use the files in `claude/`).
+2. **Load** the engine, inputs, scenarios and log (`project_read`; in Claude Code, use the files in `models/`).
 3. **Refresh inputs** (§3), putting the **year in every web search** and rejecting results dated in another year. Many crypto pages show a live ticker next to an older article: use the article's own dated figure, not the widget.
 4. **Write the current month's row** (`month` = YYYY-MM; overwrite if it exists; `source` = "live run DD-Mon-YYYY" plus every value's date and source, "est." for judgment values). If a new month has started, finalise last month with its month-end close first.
 5. **Run** `python3 btc_oscillator.py all` → score log, latest score + month-end range + drivers, 5-yr scenario paths, after-tax INR returns, position cap, chart PNG.

@@ -2,7 +2,7 @@
 
 Applies whenever the user asks about gold: "today's score", "run the gold model", "gold update", "should I buy/sell gold", "gold trend/outlook". Goal: the **same method and the same output format every time**.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `gold-valuation-model.md` | Model design, indicator table, fair value, entry/exit rules |

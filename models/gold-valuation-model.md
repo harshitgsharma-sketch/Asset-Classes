@@ -4,7 +4,7 @@
 **Built:** 19 Nov 2026 · **Status at build:** Oscillator 52 / 100 → HOLD (no fresh lump sums)
 **Objective:** Score gold from 1 (undervalued → buy) to 100 (overvalued → sell) to time an entry and exit within a holding period of under 5 years. Investor base currency: INR (USD/INR included as a factor).
 
-> **Every gold query: follow `claude/gold-run-procedure.md`** (steps, fixed conventions, sources, output template). Score with `claude/gold_oscillator.py` only. Inputs: `claude/gold-inputs-monthly.csv`. Scenarios: `claude/gold-scenarios.json`. History: `claude/gold-score-log.csv`.
+> **Every gold query: follow `models/gold-run-procedure.md`** (steps, fixed conventions, sources, output template). Score with `models/gold_oscillator.py` only. Inputs: `models/gold-inputs-monthly.csv`. Scenarios: `models/gold-scenarios.json`. History: `models/gold-score-log.csv`.
 
 > Not investment advice. Cheap/rich anchors and weights are judgment-based. Back-test: reconstructed history only (see §8).
 

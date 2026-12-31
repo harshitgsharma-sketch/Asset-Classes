@@ -6,7 +6,7 @@ Same method as gold_oscillator.py:
   weights re-normalised within each bucket; Oscillator = .40 V + .40 T + .20 F.
   High score = expensive / headwind; low score = cheap / tailwind.
 
-Files (all stored in the project under claude/):
+Files (all in models/):
   nifty-inputs-monthly.csv  one row per month-end; raw columns + i01..i40 (units as in SPEC).
                             Price/rate-derived indicators are computed here when blank.
   nifty-scenarios.json      Bear/Base/Bull paths for the 5-yr projection.

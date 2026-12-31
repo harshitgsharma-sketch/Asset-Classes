@@ -12,7 +12,7 @@ Same engine as the other project models, same direction:
 The covered-call premium is priced with Black-Scholes from ATM IV (falls back to India VIX), so only
 market levels are needed as inputs. Post-tax numbers use the tax scenario in carry-config.json.
 
-Files (project, under claude/):
+Files (in models/):
   carry-config.json           strategies, indicators, anchors, weights, tax scenarios, call strike/tenor
   carry-inputs-monthly.csv    one row per month of raw inputs
   carry-score-log.csv         output (regenerated on every run)

@@ -3,7 +3,7 @@
 **Built:** 21 Nov 2026 · **Status:** v1, indicative. Silver is a full model (17 indicators, 5-yr history back-filled from Nov-21, scenarios). Brent crude (11 indicators, history from Nov-22) and copper (11 indicators, current month only) are indicative tilt signals.
 **Objective:** score silver and the main commodities an INR investor can reach from 1 (cheap, tailwinds → buy) to 100 (rich, headwinds → sell) for a holding period of 5 years or less. Same engine, bands and conventions as the gold, Nifty, sector, global and asset-class models.
 
-> **Every silver / commodity query: follow `claude/commodities-run-procedure.md`.** Score only with `claude/commodities_oscillator.py`. Inputs: `claude/commodities-inputs-monthly.csv`. Config: `claude/commodities-config.json`. Scenarios: `claude/commodities-scenarios.json`. Log: `claude/commodities-score-log.csv`.
+> **Every silver / commodity query: follow `models/commodities-run-procedure.md`.** Score only with `models/commodities_oscillator.py`. Inputs: `models/commodities-inputs-monthly.csv`. Config: `models/commodities-config.json`. Scenarios: `models/commodities-scenarios.json`. Log: `models/commodities-score-log.csv`.
 
 > Not investment advice. Cheap/rich anchors and weights are judgment-based. Back-test: in-sample, reconstructed history only (§7).
 

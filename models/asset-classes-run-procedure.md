@@ -4,7 +4,7 @@
 
 Applies to: "rate all asset classes", "which asset is cheapest", "where should I put new money", "equity vs debt vs gold vs property", "asset allocation tilt", or a valuation question on silver, G-secs, corporate bonds, credit, short-term debt, cash, REITs, residential property or US Treasuries. Design: `asset-classes-model-design.md`.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `asset-classes-model-design.md` | Principles, universe, indicators and anchors, weaknesses |
 | `asset-classes-run-procedure.md` | This playbook |

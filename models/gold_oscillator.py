@@ -5,7 +5,7 @@ per-indicator score = clamp(1 + 99*(x - cheap)/(rich - cheap), 1, 100)
 weight = Impact x Severity x Reliability x Stability; blank inputs skipped and
 weights re-normalised within each bucket; Oscillator = .35 V + .45 T + .20 F.
 
-Files (all stored in the project under claude/):
+Files (all in models/):
   gold-inputs-monthly.csv   one row per month-end; columns i01..i30 = indicator values
                             (units as in SPEC below), plus raw helper columns.
   gold-scenarios.json       Bear/Base/Bull driver paths for the 5-yr projection.

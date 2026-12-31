@@ -10,7 +10,7 @@ Same engine as the gold / Nifty models:
 On top: an India tax/cost layer (30% + cess on VDA gains, 1% TDS, no loss set-off) applied to the
 5-yr scenarios, an ETF-via-LRS comparison, and a position-size cap.
 
-Files (project, under claude/):
+Files (in models/):
   btc-inputs-monthly.csv   one row per month-end; i01..i15 indicator values + raw helper columns
   btc-scenarios.json       Bear/Base/Bull 5-yr paths, tax/cost assumptions, sizing rule
   btc-score-log.csv        output: scores for every month with enough inputs (regenerated)

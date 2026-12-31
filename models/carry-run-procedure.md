@@ -4,7 +4,7 @@
 
 Applies to: "arbitrage fund or liquid fund?", "where to park cash", "should I write covered calls", "is option selling well paid now", "low-risk carry", "everything is Hold, what earns", "post-tax yield on arbitrage". Design: `carry-model-design.md`.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `carry-model-design.md` | Principles, indicators, tax assumptions, weaknesses |
 | `carry-run-procedure.md` | This playbook |

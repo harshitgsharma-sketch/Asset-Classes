@@ -8,7 +8,7 @@ Same engine as gold_oscillator.py / sector_oscillator.py:
 Commodities: SILVER (full model); BRENT and COPPER (indicative, MCX-futures access only); ALUMINIUM, ZINC,
 IRONORE, NATGAS (indicative, price-history models from commodity-prices-monthly.csv, added 24-Nov-2026).
 
-Files (project, under claude/):
+Files (in models/):
   commodities-config.json          commodities, indicators, anchors, weights (editable)
   commodities-inputs-monthly.csv   one row per month-end of raw inputs (wide format)
   commodities-scenarios.json       silver Bear/Base/Bull 5-yr paths (tied to gold-scenarios.json)

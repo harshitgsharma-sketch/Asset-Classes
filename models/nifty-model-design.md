@@ -1,6 +1,6 @@
 # Nifty 50 Entry/Exit Oscillator — Indicator Design (v2, BUILT)
 
-**Status:** Built 19 Nov 2026. 40 indicators. Every Nifty query follows `claude/nifty-run-procedure.md` and is scored only with `claude/nifty_oscillator.py`, using the inputs in `claude/nifty-inputs-monthly.csv` and the scenarios in `claude/nifty-scenarios.json`. History is in `claude/nifty-score-log.csv`.
+**Status:** Built 19 Nov 2026. 40 indicators. Every Nifty query follows `models/nifty-run-procedure.md` and is scored only with `models/nifty_oscillator.py`, using the inputs in `models/nifty-inputs-monthly.csv` and the scenarios in `models/nifty-scenarios.json`. History is in `models/nifty-score-log.csv`.
 **Reading at build (Nov-26, month in progress):** Oscillator **51.3 → HOLD** · Valuation 47.1 · Timing 62.8 · Filter 36.8 · coverage 87%. Nifty 25,200 is 7.8% below fair-value Mid (27,320).
 **Objective:** Score the Nifty 50 from 1 (cheap → buy) to 100 (rich → sell), to time entry and exit over a holding period of up to 5 years. Base currency is INR.
 

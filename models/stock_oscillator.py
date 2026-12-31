@@ -7,7 +7,7 @@ Same engine as nifty_oscillator.py / sector_oscillator.py:
 Three buckets: Valuation (own history + vs sector) 50% / Quality 25% / Momentum 25%.
 Thin-bucket rule: a bucket resting on one indicator moves only half-way from 50.
 
-Files (project, under claude/):
+Files (in models/):
   nifty500-stocks-config.json         per-stock set-up: sector, sector index, type, flags
   nifty500-stocks-inputs-monthly.csv  long format, one row per (month, ticker); raw inputs.
                                       Row ticker=NIFTY50 holds the benchmark px1/px3 and gsec10.

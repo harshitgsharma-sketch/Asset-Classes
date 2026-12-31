@@ -9,7 +9,7 @@ Where the project already has a dedicated model (Nifty 50, sectors, global, gold
 bucket is imported as one indicator, so this model never contradicts them; cross-asset indicators
 (yield vs G-sec, real yields, spreads, INR REER) are added on top.
 
-Files (project, under claude/):
+Files (in models/):
   asset-classes-config.json         assets, indicators, anchors, weights (editable)
   asset-classes-inputs-monthly.csv  one row per month of raw market inputs (wide format)
   asset-classes-score-log.csv       output (regenerated on every run)

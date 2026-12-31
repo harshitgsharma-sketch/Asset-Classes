@@ -2,7 +2,7 @@
 
 Applies whenever the user asks about the Nifty 50 or Indian large-cap equities. Examples: "Nifty score", "run the Nifty model", "Nifty update", "should I buy/sell Nifty", "Nifty trend/outlook". The goal is **the same method and the same output format every time**. The design rationale for every indicator is in `nifty-model-design.md`.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `nifty-model-design.md` | Model design, 40-indicator table with I/S/R/St/W, type, cheap→rich, rationale |
@@ -155,4 +155,4 @@ For a narrow question (e.g. "just today's score"), give items 1–3 and 7, and o
 5. **History is reconstructed (±3 pts).** Mid-range readings (45–60) are neutral; the model's value is at extremes. Say this whenever reporting trend or back-test results.
 6. **Shared inputs with gold.** DXY, Brent, USD/INR and gold must match `gold-inputs-monthly.csv` for the same month. Refresh them once and use the same values in both models.
 7. **Files live in the project, not on disk.** In a new session, `project_read` every file, write it to a working folder, then run. Save back with `project_write` and `local_path`, and append §8.
-8. **Routing.** The project instructions name gold only. Until a Nifty line is added (see `claude/asset-mgmt-index.md`), start every Nifty query by reading this file.
+8. **Routing.** The project instructions name gold only. Until a Nifty line is added (see `models/asset-mgmt-index.md`), start every Nifty query by reading this file.

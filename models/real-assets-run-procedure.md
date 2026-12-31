@@ -4,7 +4,7 @@
 
 Applies to: REIT / InvIT / SM-REIT score, "is Embassy / IndiGrid cheap", REIT vs InvIT vs G-sec, real-estate income, "should I buy a house or rent", rent-vs-buy for a city, "is property in <city> expensive". Design: `real-assets-model-design.md`.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `real-assets-model-design.md` | Principles, indicators, anchors, calculator logic, weaknesses |
 | `real-assets-run-procedure.md` | This playbook |

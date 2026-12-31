@@ -8,7 +8,7 @@ Four buckets (Valuation / Factor cycle / Timing / Filter), weights set per facto
 Two outputs per index: ABSOLUTE (all buckets) and RELATIVE vs Nifty 50 (Rel indicators only).
 Plus a ROTATION read: rank of the relative score across the factor indices.
 
-Files (project, under claude/):
+Files (in models/):
   nifty-factors-config.json          per-index set-up: family, bucket set, beta, VIX direction, sector map
   nifty-factors-inputs-monthly.csv   long format, one row per (month, index); raw inputs
   nifty-factors-sector-weights.csv   long format, (month, index, NSE sector, weight) for the look-through

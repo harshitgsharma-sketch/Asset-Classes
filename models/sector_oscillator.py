@@ -7,7 +7,7 @@ Same engine as nifty_oscillator.py:
 Four buckets (Valuation / Sector cycle / Timing / Filter), weights set per family.
 Two outputs per index: ABSOLUTE (all buckets) and RELATIVE vs Nifty 50 (Rel indicators only).
 
-Files (project, under claude/):
+Files (in models/):
   nifty-sectors-config.json         per-index set-up: family, primary metric, overrides
   nifty-sectors-inputs-monthly.csv  long format, one row per (month, index); raw inputs
   nifty-sectors-score-log.csv       output (regenerated)

@@ -17,7 +17,7 @@ v1.0 changes: G5 CAPE and G7 dividend yield vs own history, G3 forward PE vs own
 global-indices-valuation-history.csv (measured, replaces estimates); earnings-cycle check (CAPE vs trailing PE);
 T4 now momentum (under-performance = headwind); staging rule; access/cost layer.
 
-Files (project, under claude/):
+Files (in models/):
   global-indices-config.json            per-index set-up: family, access route, cost, flags, overrides
   global-indices-inputs-monthly.csv     long format, one row per (month, index) + GLOBAL + ACWI rows
   global-indices-valuation-history.csv  raw year-end fwd PE / CAPE / dividend-yield history (norms computed here)

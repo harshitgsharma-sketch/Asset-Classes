@@ -4,7 +4,7 @@
 
 Applies to any question about individual Indian large-cap stocks: "cheapest Nifty stocks", "is TCS cheap", "rate HDFC Bank", "stock screener", "which Nifty 50 names to buy or trim". Same method and same output every time. Design: `nifty500-stocks-model-design.md`.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `nifty500-stocks-model-design.md` | Design, indicators, weaknesses, data plan |

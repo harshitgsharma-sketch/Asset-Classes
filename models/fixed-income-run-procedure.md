@@ -4,7 +4,7 @@
 
 Applies to: "when should I lock in rates", "what duration should I buy", G-sec / gilt fund / target-maturity fund, corporate bond or credit-risk fund, bank FD (1–5 yr), RBI Floating Rate Savings Bond, "FD vs debt fund vs FRSB", "is it time to buy long bonds". For a cross-asset "bonds vs equity vs gold" question use the asset-class model instead. Design: `fixed-income-model-design.md`.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `fixed-income-model-design.md` | Principles, indicators and anchors, weaknesses |
 | `fixed-income-run-procedure.md` | This playbook |

@@ -10,7 +10,7 @@ Same engine family as the gold / Nifty / sector / global / asset-class models:
 For the floating-rate bond (invert_timing) the Timing and Filter scores are flipped (101 - s):
 rising rates are a tailwind for a floater.
 
-Files (project, under claude/):
+Files (in models/):
   fixed-income-config.json          instruments, indicators, anchors, weights, horizon shocks, 5-yr lock-in paths
   fixed-income-inputs-monthly.csv   one row per month of raw inputs (wide format)
   fixed-income-score-log.csv        output (regenerated on every run)

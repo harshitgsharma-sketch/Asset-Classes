@@ -1,6 +1,6 @@
 # Nifty Factor / Smart-Beta Indices — Rotation Model Design (v1, indicative, 21 Nov 2026)
 
-**Status:** v1 built and run for 10 NSE factor indices that have index funds or ETFs. Run every query with `claude/nifty-factors-run-procedure.md` and score only with `claude/factor_oscillator.py` + `claude/nifty-factors-config.json` + `claude/nifty-factors-inputs-monthly.csv` + `claude/nifty-factors-sector-weights.csv`. Results go to `claude/nifty-factors-score-log.csv`. One month of scores, no back-test: **indicative only**.
+**Status:** v1 built and run for 10 NSE factor indices that have index funds or ETFs. Run every query with `models/nifty-factors-run-procedure.md` and score only with `models/factor_oscillator.py` + `models/nifty-factors-config.json` + `models/nifty-factors-inputs-monthly.csv` + `models/nifty-factors-sector-weights.csv`. Results go to `models/nifty-factors-score-log.csv`. One month of scores, no back-test: **indicative only**.
 
 > Not investment advice. Anchors are starting judgments and must be reset from back-tested data.
 

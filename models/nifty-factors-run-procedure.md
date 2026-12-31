@@ -4,7 +4,7 @@
 
 Applies to any question about NSE factor / smart-beta indices: "momentum vs quality", "is low-vol cheap", "which factor fund", "factor rotation", "smart beta", "equal weight vs Nifty", "value index". Same method and same output every time. Design rationale: `nifty-factors-model-design.md`.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `nifty-factors-model-design.md` | Design: indices, buckets, indicators, roadmap |

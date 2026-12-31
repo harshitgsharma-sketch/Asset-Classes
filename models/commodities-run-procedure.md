@@ -4,7 +4,7 @@
 
 Applies to: "silver score", "should I buy/sell silver", "silver ETF", "silver outlook", "gold vs silver", "gold/silver ratio", "crude oil / Brent score", "copper score", "MCX commodities", "commodity cycle". Design: `commodities-model-design.md`. For a **cross-asset** valuation ranking (silver vs bonds vs equity), use the asset-class model; this model gives silver its timing.
 
-| File (`claude/`) | Role |
+| File (`models/`) | Role |
 |---|---|
 | `commodities-model-design.md` | Design, indicator tables, scenarios, weaknesses |
 | `commodities-run-procedure.md` | This playbook |

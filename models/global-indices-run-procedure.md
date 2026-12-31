@@ -9,7 +9,7 @@
 
 Applies to any question about equity markets of the top-20 economies, including India: "global score", "entry/exit for 5 years", "is the US expensive", "which markets to buy/trim", "rate markets on valuation". Design: `global-indices-model-plan.md`.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `global-indices-model-plan.md` | Design, universe, improvement roadmap and status |

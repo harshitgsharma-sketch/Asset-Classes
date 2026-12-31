@@ -4,7 +4,7 @@
 
 Applies to any question about the 20 Nifty sectoral, size or thematic indices: "sector scores", "is Bank Nifty cheap", "which sectors to overweight", "midcap valuation", "sector rotation". Same method and same output every time. Design rationale: `nifty-sectors-model-design.md`.
 
-Project files (all under `claude/`):
+Files (all under `models/`):
 | File | Role |
 |---|---|
 | `nifty-sectors-model-design.md` | Full design (17 core indicators + modules). v1 implements part of it (§7 below) |

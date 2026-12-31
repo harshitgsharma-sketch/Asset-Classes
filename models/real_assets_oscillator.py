@@ -17,7 +17,7 @@ Part 2 — Residential property:
       renter investing the difference. Reports the gap, break-even price growth and a 1-100 score
       (1 = buying clearly better, 100 = renting clearly better).
 
-Files (project, under claude/):
+Files (in models/):
   real-assets-config.json              families, anchors, securities, tax, city defaults
   real-assets-inputs-monthly.csv       long format: one row per (month, security) + a MACRO row
   real-assets-rentbuy-scenarios.json   saved rent-vs-buy scenarios (user inputs)
