@@ -45,13 +45,13 @@
     "move_pct": 17.0,
     "band": "Trim",
     "score": 65.0,
-    "from_latest_pct": 17.1
+    "from_latest_pct": 17.0
    },
    "search": {
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 25265.25
+   "latest_price": 25272.0
   },
   "BTC": {
    "month": "2026-12",
@@ -71,7 +71,7 @@
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 50865.0
+   "latest_price": 50870.0
   },
   "CMD_SILVER": {
    "month": "2026-12",
