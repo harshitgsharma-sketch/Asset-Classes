@@ -12,7 +12,7 @@ models/official/official-feeds.json is switched on; see scripts/official_shadow.
                           Nifty 50 P/E, P/B, dividend yield; Midcap 150 and Smallcap 250 P/E; the
                           Midcap 150 / Nifty P/E ratio (Nifty model #16).
   breadth-weekly.csv      Share of the ~500 Nifty 500 stocks the board tracks that close above their
-                          150-day EMA, weekly for 2 years, from data/parabolic.json (Nifty model #9 proxy:
+                          150-day EMA, one row per ISO week (its Friday) for 2 years, from data/parabolic.json (Nifty model #9 proxy:
                           the model's input is "% above 200-DMA").
   amfi equity flows are already official: models/amfi-thematic-monthly.csv (eq_net_cr).
 
@@ -173,19 +173,35 @@ def nse_valuation():
 
 
 # ------------------------------------------------------------------ breadth proxy (from data/parabolic.json)
+def week_label(d):
+    """The Friday of the ISO week a date falls in: one label per week, whatever day was sampled."""
+    x = datetime.date.fromisoformat(d)
+    return (x + datetime.timedelta(days=4 - x.weekday())).isoformat()
+
+
 def breadth():
+    """Weekly share of tracked Nifty 500 stocks above their 150-day EMA. One row per ISO week, labelled by its
+    Friday; the week in progress is updated in place. Each run recomputes the two years it has from today's
+    cross-section (weeks with at least 80% of the widest week's stocks); older weeks are kept as they were.
+    Until 1 Jan 2027 the samples were counted back from each stock's last close, so dates drifted a day per run
+    and a date could hold only part of the stocks; rows not on a week label are dropped."""
     path = os.path.join(OUT, 'breadth-weekly.csv')
     p = json.load(open(os.path.join(ROOT, 'data', 'parabolic.json')))
     weeks = {}
     for k, v in p['items'].items():
         if not k.startswith('STK_') or not isinstance(v, dict):
             continue
-        for d, gap in v.get('gap_weekly_2y') or []:
-            weeks.setdefault(d, {})[k] = gap     # the sampled trading day (common to all stocks)
-    have = {r['week']: r for r in read(path)}
-    for wk, g in weeks.items():
-        if len(g) >= 200:   # a full cross-section only
-            have[wk] = {'week': wk, 'stocks': len(g), 'pct_above_ema150': round(100 * sum(x > 0 for x in g.values()) / len(g), 1)}
+        g = v.get('gap_weekly_2y') or []
+        if isinstance(g, str):
+            continue
+        for d, gap in g:
+            if gap is not None:
+                weeks.setdefault(week_label(d), {})[k] = gap   # a stock a day behind still counts in its week
+    widest = max((len(g) for g in weeks.values()), default=0)
+    fresh = {wk: {'week': wk, 'stocks': len(g), 'pct_above_ema150': round(100 * sum(x > 0 for x in g.values()) / len(g), 1)}
+             for wk, g in weeks.items() if len(g) >= max(200, 0.8 * widest)}
+    have = {r['week']: r for r in read(path) if week_label(r['week']) == r['week']}
+    have.update(fresh)
     rows = [have[k] for k in sorted(have)]
     write(path, ['week', 'stocks', 'pct_above_ema150'], rows)
     print(f"breadth: {len(rows)} weeks; latest {rows[-1]['week']} {rows[-1]['pct_above_ema150']}% of {rows[-1]['stocks']} above the 150-day EMA")

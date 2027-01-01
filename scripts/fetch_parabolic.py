@@ -153,7 +153,13 @@ def analyse(rows):
     setup = price_setup(dates, px)
     status ='Parabolic' if g >= PARABOLIC else 'Stretched' if g >= STRETCHED else 'Normal'
     last_year = [x for x in gap[-252:] if x is not None]
-    weekly = [[dates[i], round(gap[i], 4)] for i in range(len(gap) - 1, max(SPAN, len(gap) - 504) - 1, -5)][::-1]
+    # One point per calendar week: its last trading day (the latest day for the week in progress). Anchored on the
+    # calendar, not counted back from the last close, so every run and every stock land on the same weeks.
+    wk = {}
+    for i in range(max(SPAN, len(gap) - 504), len(gap)):
+        if gap[i] is not None:
+            wk[datetime.date.fromisoformat(dates[i]).isocalendar()[:2]] = i
+    weekly = [[dates[i], round(gap[i], 4)] for i in sorted(wk.values())]
     return {'asof': dates[-1], 'close': round(px[-1], 4), 'ema150': round(ema[-1], 4), 'gap': round(g, 4),
             'status': status, 'max_gap_1y': round(max(last_year), 4), 'min_gap_1y': round(min(last_year), 4),
             'history_from': dates[SPAN], 'episodes': episodes, 'gap_weekly_2y': weekly, 'drawdown': drawdown,
