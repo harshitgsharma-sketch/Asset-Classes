@@ -9,6 +9,7 @@ Back-tests, experiments and reports. **Nothing here changes a live score** unles
 | [`bands/`](bands/README.md) | Where on the 1–100 scale does history show an edge? | Shadow: shown in each reading's panel |
 | [`fetch-archive/`](fetch-archive/README.md) | What did each input file say on a given day, and which sources rewrote their past? | Daily index of every version (bytes stay in git); point-in-time reads for back-tests |
 | [`score-ranges/`](score-ranges/README.md) | How much would each score move if its cheap/rich lines and weights were set a little differently? | Shadow: shown in each reading's panel, refreshed daily |
+| [`backtest/`](backtest/README.md) | Do all 13 engines pass the same walk-forward back-test, and which cannot be tested yet? | Report card, refreshed daily; in-sample for the 5 testable engines |
 | [`challengers/`](challengers/README.md) | Would a slimmer engine, kept only on clues with a record, rank what followed better? | Shadow: back-test, panel line and a forward contest ledger |
 | [`alerts/`](alerts/replay.md) | Would the new alert rule have sent fewer false alarms? | One-off study (adopted) |
 | [`provenance/`](provenance/audit.md) | Does every input have a source, and do second sources agree? | Live: rewritten on every refresh |
