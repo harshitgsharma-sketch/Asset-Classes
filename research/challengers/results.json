@@ -1201,16 +1201,16 @@
    "model": "commodities",
    "month": "2026-12",
    "latest": {
-    "live": 36.7,
-    "walk_forward": 35.3,
-    "court_strict": 39.7
+    "live": 39.5,
+    "walk_forward": 38.3,
+    "court_strict": 40.5
    },
    "graded_months": 253,
    "graded_from": "2004-12",
    "graded_to": "2025-12",
    "grades": {
     "live": {
-     "rho": -0.179,
+     "rho": -0.178,
      "cheap_med12": 4.9,
      "rich_med12": -3.6,
      "n_cheap": 82,
@@ -1218,7 +1218,7 @@
      "edge": 8.5
     },
     "walk_forward": {
-     "rho": -0.184,
+     "rho": -0.183,
      "cheap_med12": 5.5,
      "rich_med12": -2.2,
      "n_cheap": 82,
@@ -1227,7 +1227,7 @@
     }
    },
    "court_grade": {
-    "rho": -0.318,
+    "rho": -0.317,
     "cheap_med12": 10.9,
     "rich_med12": -8.0,
     "n_cheap": 66,
@@ -1243,7 +1243,7 @@
      "key": "ALV1",
      "name": "Price percentile in its own 10-year record (nominal)",
      "bucket": "Valuation",
-     "rho_known": -0.185,
+     "rho_known": -0.184,
      "walk_forward": 1.0,
      "court_strict": 0.0
     },
@@ -1259,7 +1259,7 @@
      "key": "ALT1",
      "name": "Price / 200-day MA (10-month proxy)",
      "bucket": "Timing",
-     "rho_known": 0.019,
+     "rho_known": 0.02,
      "walk_forward": 0.5,
      "court_strict": 0.0
     },
@@ -1267,7 +1267,7 @@
      "key": "ALT2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.128,
+     "rho_known": -0.127,
      "walk_forward": 1.0,
      "court_strict": 0.0
     },
@@ -1275,7 +1275,7 @@
      "key": "ALT3",
      "name": "Dollar index (DXY)",
      "bucket": "Timing",
-     "rho_known": 0.023,
+     "rho_known": 0.019,
      "walk_forward": 0.5,
      "court_strict": 0.0
     },
@@ -1283,7 +1283,7 @@
      "key": "ALT4",
      "name": "USD/INR 12-m change",
      "bucket": "Timing",
-     "rho_known": 0.341,
+     "rho_known": 0.339,
      "walk_forward": 0.0,
      "court_strict": 0.0
     },
@@ -1307,7 +1307,7 @@
      "key": "ALF2",
      "name": "12-m price change (%)",
      "bucket": "Filter",
-     "rho_known": -0.058,
+     "rho_known": -0.057,
      "walk_forward": 0.5,
      "court_strict": 0.0
     }
@@ -1548,9 +1548,9 @@
    "model": "commodities",
    "month": "2026-12",
    "latest": {
-    "live": 32.8,
-    "walk_forward": 31.4,
-    "court_strict": 29.4
+    "live": 32.7,
+    "walk_forward": 31.2,
+    "court_strict": 29.3
    },
    "graded_months": 253,
    "graded_from": "2004-12",
@@ -1567,19 +1567,19 @@
     "walk_forward": {
      "rho": -0.356,
      "cheap_med12": 8.3,
-     "rich_med12": -40.2,
+     "rich_med12": -40.3,
      "n_cheap": 135,
      "n_rich": 38,
-     "edge": 48.5
+     "edge": 48.6
     }
    },
    "court_grade": {
     "rho": -0.365,
     "cheap_med12": 7.0,
-    "rich_med12": -40.2,
+    "rich_med12": -40.3,
     "n_cheap": 136,
     "n_rich": 38,
-    "edge": 47.2
+    "edge": 47.3
    },
    "court_graded_months": 253,
    "wf_other_band_months": 3,
@@ -1748,7 +1748,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.319,
+     "rho_known": -0.32,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1858,7 +1858,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.319,
+     "rho_known": -0.32,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1886,8 +1886,8 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 35.8,
-    "walk_forward": 35.8,
+    "live": 35.7,
+    "walk_forward": 35.7,
     "court_strict": 35.6
    },
    "graded_months": 76,
@@ -1968,7 +1968,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.319,
+     "rho_known": -0.32,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1996,9 +1996,9 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 21.3,
-    "walk_forward": 21.3,
-    "court_strict": 21.1
+    "live": 21.1,
+    "walk_forward": 21.1,
+    "court_strict": 20.9
    },
    "graded_months": 47,
    "graded_from": "2022-03",
@@ -2078,7 +2078,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.319,
+     "rho_known": -0.32,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },

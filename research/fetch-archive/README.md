@@ -10,20 +10,20 @@ python3 -I scripts/fetch_archive.py --as-of models/commodity-prices-monthly.csv 
 
 "Revised" counts past rows (same date and key) whose values differ from the version before: history changed after the fact. Updates to the latest period of the version before (a month still filling in, a "latest" snapshot) are expected and counted apart as `current`, not as revisions. Versions before the daily recording began are rebuilt from git history (known = commit time). `vintages-YYYY.jsonl` is append-only.
 
-269 versions of 37 files, 2026-11-22 to 2027-01-01.
+272 versions of 37 files, 2026-11-22 to 2027-01-01.
 
 | File | Versions | First known | Last change | Rows now | Past rows revised | Last revision |
 |---|---:|---|---|---:|---:|---|
 | `data/funds.json` | 14 | 2026-11-27 | 2026-12-31 |  | 0 | - |
-| `data/prices.json` | 72 | 2026-11-22 | 2027-01-01 |  | 0 | - |
+| `data/prices.json` | 73 | 2026-11-22 | 2027-01-01 |  | 0 | - |
 | `models/asset-classes-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/bse-history/sensex_monthly.csv` | 2 | 2026-12-26 | 2027-01-01 | 573 | 0 | - |
 | `models/bse-history/sensex_weekly.csv` | 1 | 2026-12-26 | 2026-12-26 | 2468 | 0 | - |
 | `models/btc-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 108 | 0 | - |
 | `models/carry-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/commodities-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 62 | 0 | - |
-| `models/commodity-prices-monthly.csv` | 47 | 2026-11-24 | 2027-01-01 | 324 | 0 | - |
-| `models/crypto-prices-monthly.csv` | 62 | 2026-11-24 | 2027-01-01 | 148 | 6 | 2026-12-08 (2026-11) |
+| `models/commodity-prices-monthly.csv` | 48 | 2026-11-24 | 2027-01-01 | 324 | 0 | - |
+| `models/crypto-prices-monthly.csv` | 63 | 2026-11-24 | 2027-01-01 | 148 | 6 | 2026-12-08 (2026-11) |
 | `models/fixed-income-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/global-indices-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 50 | 0 | - |
 | `models/gold-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 108 | 0 | - |
