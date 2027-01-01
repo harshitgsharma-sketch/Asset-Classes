@@ -72,18 +72,11 @@
    "from": "2018-05",
    "to": "2026-12",
    "tolerance": 0.015,
-   "outside": 1,
-   "share_outside": 0.01,
+   "outside": 0,
+   "share_outside": 0.0,
    "median_gap": 0.0013,
    "verdict": "OK",
-   "worst": [
-    {
-     "month": "2026-12",
-     "primary": 0.756919,
-     "second": 0.7398,
-     "gap": 0.0231
-    }
-   ]
+   "worst": []
   },
   {
    "series": "BNB month-end",

@@ -12,7 +12,7 @@ Verdict: OK if no more than 5% of months are outside the tolerance, WARN up to 2
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | BTC month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance BTCUSDT | 113 (2017-08 to 2026-12) | 1.5% | 2 | 0.1% | **OK** | 2017-11 10233.6 vs 9838.96 (+4.0%); 2017-12 14156.4 vs 13716.4 (+3.2%) |
 | ETH month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance ETHUSDT | 110 (2017-11 to 2026-12) | 1.5% | 2 | 0.1% | **OK** | 2017-11 447.114 vs 427.43 (+4.6%); 2017-12 756.733 vs 733.98 (+3.1%) |
-| XRP month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance XRPUSDT | 104 (2018-05 to 2026-12) | 1.5% | 1 | 0.1% | **OK** | 2026-12 0.756919 vs 0.7398 (+2.3%) |
+| XRP month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance XRPUSDT | 104 (2018-05 to 2026-12) | 1.5% | 0 | 0.1% | **OK** |  |
 | BNB month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance BNBUSDT | 110 (2017-11 to 2026-12) | 1.5% | 2 | 0.1% | **OK** | 2017-11 1.99697 vs 1.95 (+2.4%); 2020-02 19.5841 vs 19.23 (+1.8%) |
 | SOL month-end | `crypto-prices-monthly.csv` | Yahoo daily | Binance SOLUSDT | 77 (2020-08 to 2026-12) | 1.5% | 0 | 0.1% | **OK** |  |
 | Aluminium monthly average | `commodity-prices-monthly.csv` | World Bank | IMF PALUM | 306 (2000-01 to 2025-06) | 3.0% | 0 | 0.1% | **OK** |  |
