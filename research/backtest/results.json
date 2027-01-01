@@ -374,25 +374,25 @@
      "from": "2021-11",
      "to": "2027-01",
      "n": 51,
-     "ic": -0.526,
+     "ic": -0.51,
      "halves": [
-      -0.45,
-      -0.48
+      -0.387,
+      -0.458
      ],
-     "n_cheap": 3,
+     "n_cheap": 2,
      "n_rich": 10,
-     "med_cheap": 28.4,
-     "med_rich": -44.7,
-     "up_cheap": 67,
+     "med_cheap": 20.5,
+     "med_rich": -44.1,
+     "up_cheap": 100,
      "up_rich": 0,
      "timing": {
       "months": 62,
-      "avg_exposure": 0.63,
-      "cagr": 9.6,
-      "cagr_const": -5.2,
-      "maxdd": -45.8,
-      "maxdd_const": -51.4,
-      "cagr_hold": -17.1
+      "avg_exposure": 0.62,
+      "cagr": 5.5,
+      "cagr_const": -6.8,
+      "maxdd": -47.8,
+      "maxdd_const": -50.3,
+      "cagr_hold": -18.7
      }
     },
     {
@@ -401,25 +401,25 @@
      "from": "2021-11",
      "to": "2027-01",
      "n": 51,
-     "ic": -0.684,
+     "ic": -0.683,
      "halves": [
-      -0.605,
-      -0.668
+      -0.671,
+      -0.651
      ],
-     "n_cheap": 11,
+     "n_cheap": 13,
      "n_rich": 12,
-     "med_cheap": 63.8,
-     "med_rich": -44.0,
-     "up_cheap": 100,
-     "up_rich": 0,
+     "med_cheap": 55.8,
+     "med_rich": -42.4,
+     "up_cheap": 92,
+     "up_rich": 8,
      "timing": {
       "months": 62,
-      "avg_exposure": 0.66,
-      "cagr": 21.7,
-      "cagr_const": 7.5,
-      "maxdd": -51.0,
-      "maxdd_const": -57.4,
-      "cagr_hold": -1.6
+      "avg_exposure": 0.67,
+      "cagr": 9.8,
+      "cagr_const": 3.9,
+      "maxdd": -55.9,
+      "maxdd_const": -59.5,
+      "cagr_hold": -5.7
      }
     },
     {
@@ -428,25 +428,25 @@
      "from": "2021-11",
      "to": "2027-01",
      "n": 51,
-     "ic": -0.549,
+     "ic": -0.513,
      "halves": [
-      -0.812,
-      -0.281
+      -0.791,
+      -0.228
      ],
      "n_cheap": 0,
-     "n_rich": 19,
+     "n_rich": 24,
      "med_cheap": null,
-     "med_rich": -13.5,
+     "med_rich": -5.6,
      "up_cheap": null,
-     "up_rich": 32,
+     "up_rich": 46,
      "timing": {
       "months": 62,
-      "avg_exposure": 0.46,
-      "cagr": 13.3,
-      "cagr_const": 2.4,
-      "maxdd": -22.4,
-      "maxdd_const": -31.2,
-      "cagr_hold": -3.6
+      "avg_exposure": 0.44,
+      "cagr": 8.4,
+      "cagr_const": 0.9,
+      "maxdd": -25.0,
+      "maxdd_const": -28.8,
+      "cagr_hold": -5.6
      }
     },
     {
@@ -455,39 +455,39 @@
      "from": "2022-03",
      "to": "2027-01",
      "n": 47,
-     "ic": -0.407,
+     "ic": -0.35,
      "halves": [
-      -0.544,
-      0.3
+      -0.515,
+      0.409
      ],
-     "n_cheap": 17,
+     "n_cheap": 15,
      "n_rich": 17,
-     "med_cheap": 359.5,
-     "med_rich": -1.2,
-     "up_cheap": 65,
-     "up_rich": 47,
+     "med_cheap": 319.7,
+     "med_rich": 0.3,
+     "up_cheap": 67,
+     "up_rich": 53,
      "timing": {
       "months": 58,
-      "avg_exposure": 0.66,
-      "cagr": -11.1,
-      "cagr_const": 1.1,
-      "maxdd": -85.2,
-      "maxdd_const": -70.8,
-      "cagr_hold": -15.7
+      "avg_exposure": 0.63,
+      "cagr": -9.2,
+      "cagr_const": 2.6,
+      "maxdd": -84.5,
+      "maxdd_const": -69.4,
+      "cagr_hold": -13.8
      }
     }
    ],
    "summary": {
     "readings": 4,
     "months_with_outcome": 200,
-    "ic": -0.544,
+    "ic": -0.517,
     "p": 0.001,
     "p_wrong": 1.0,
-    "med_cheap": 63.8,
-    "med_rich": -32.3,
-    "n_cheap": 31,
-    "n_rich": 58,
-    "gap": 96.1,
+    "med_cheap": 67.9,
+    "med_rich": -27.6,
+    "n_cheap": 30,
+    "n_rich": 63,
+    "gap": 95.4,
     "halves_ok": 3,
     "halves_of": 4,
     "timing_beats": 3,

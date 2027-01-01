@@ -21,16 +21,16 @@ Mean next-12-month return beyond the cut-off, above (cheap side) or below (rich 
 | Side | Cut-off | Months | Excess return | p | Holm p |
 |---|---|---|---|---|---|
 | low | score ≤ 10 | 13 | +25.4% | 0.265 | 0.284 |
-| low | score ≤ 15 | 19 | +31.6% | 0.142 | 0.284 |
+| low | score ≤ 15 | 19 | +31.7% | 0.142 | 0.284 |
 | low | score ≤ 20 | 27 | +38.7% | 0.044 | 0.132 |
-| low | score ≤ 25 | 57 | +37.5% | 0.002 | 0.012 |
-| low | score ≤ 30 | 91 | +42.8% | <0.001 | 0.005 |
-| low | score ≤ 35 | 137 | +38.5% | <0.001 | 0.005 |
-| high | score > 65 | 130 | -45.6% | <0.001 | 0.005 |
-| high | score > 70 | 95 | -50.2% | <0.001 | 0.005 |
-| high | score > 75 | 66 | -51.4% | <0.001 | 0.005 |
-| high | score > 80 | 42 | -60.8% | <0.001 | 0.005 |
-| high | score > 85 | 22 | -62.5% | 0.015 | 0.060 |
+| low | score ≤ 25 | 57 | +37.2% | 0.004 | 0.016 |
+| low | score ≤ 30 | 91 | +46.3% | <0.001 | 0.005 |
+| low | score ≤ 35 | 138 | +37.4% | <0.001 | 0.005 |
+| high | score > 65 | 135 | -41.3% | <0.001 | 0.005 |
+| high | score > 70 | 93 | -46.2% | <0.001 | 0.005 |
+| high | score > 75 | 67 | -49.6% | <0.001 | 0.005 |
+| high | score > 80 | 44 | -59.5% | <0.001 | 0.005 |
+| high | score > 85 | 20 | -70.2% | <0.001 | 0.005 |
 | high | score > 90 | 8 | -18.2% |  |  |
 
 ## Cut-off tests: board, strict court weights
@@ -40,17 +40,17 @@ Mean next-12-month return beyond the cut-off, above (cheap side) or below (rich 
 | Side | Cut-off | Months | Excess return | p | Holm p |
 |---|---|---|---|---|---|
 | low | score ≤ 10 | 14 | +47.8% | 0.110 | 0.110 |
-| low | score ≤ 15 | 19 | +64.5% | 0.029 | 0.058 |
-| low | score ≤ 20 | 34 | +58.3% | 0.011 | 0.033 |
-| low | score ≤ 25 | 52 | +65.2% | <0.001 | 0.006 |
-| low | score ≤ 30 | 80 | +54.7% | <0.001 | 0.006 |
-| low | score ≤ 35 | 111 | +55.0% | <0.001 | 0.006 |
-| high | score > 65 | 219 | -28.8% | <0.001 | 0.006 |
-| high | score > 70 | 192 | -28.8% | <0.001 | 0.006 |
-| high | score > 75 | 150 | -31.6% | <0.001 | 0.006 |
-| high | score > 80 | 110 | -32.3% | <0.001 | 0.006 |
-| high | score > 85 | 85 | -29.5% | <0.001 | 0.006 |
-| high | score > 90 | 62 | -25.1% | 0.002 | 0.008 |
+| low | score ≤ 15 | 17 | +69.5% | 0.032 | 0.064 |
+| low | score ≤ 20 | 37 | +69.1% | 0.004 | 0.012 |
+| low | score ≤ 25 | 50 | +72.4% | <0.001 | 0.006 |
+| low | score ≤ 30 | 80 | +58.8% | <0.001 | 0.006 |
+| low | score ≤ 35 | 110 | +50.5% | <0.001 | 0.006 |
+| high | score > 65 | 228 | -27.9% | <0.001 | 0.006 |
+| high | score > 70 | 200 | -27.6% | <0.001 | 0.006 |
+| high | score > 75 | 159 | -29.3% | <0.001 | 0.006 |
+| high | score > 80 | 117 | -34.6% | <0.001 | 0.006 |
+| high | score > 85 | 93 | -34.4% | <0.001 | 0.006 |
+| high | score > 90 | 67 | -29.1% | <0.001 | 0.006 |
 
 ## Cut-off tests: nse
 
@@ -73,29 +73,29 @@ Mean next-12-month return beyond the cut-off, above (cheap side) or below (rich 
 
 ## Current bands, what followed: board
 
-All months: up after 12 months 59% of the time.
+All months: up after 12 months 60% of the time.
 
 | Band | Months | Up after 12 m | Excess return vs own average |
 |---|---|---|---|
 | Strong buy | 27 | 78% | +38.7% |
-| Buy | 110 | 86% | +38.5% |
-| Accumulate | 281 | 65% | +7.6% |
-| Hold | 223 | 56% | -7.1% |
-| Trim | 88 | 30% | -28.0% |
-| Exit | 42 | 19% | -37.8% |
+| Buy | 111 | 86% | +37.1% |
+| Accumulate | 283 | 65% | +6.7% |
+| Hold | 219 | 55% | -6.8% |
+| Trim | 91 | 32% | -24.9% |
+| Exit | 44 | 27% | -37.3% |
 
 ## Current bands, what followed: board, strict court weights
 
-All months: up after 12 months 59% of the time.
+All months: up after 12 months 60% of the time.
 
 | Band | Months | Up after 12 m | Excess return vs own average |
 |---|---|---|---|
-| Strong buy | 34 | 79% | +58.3% |
-| Buy | 77 | 82% | +53.6% |
-| Accumulate | 161 | 69% | +10.4% |
-| Hold | 125 | 49% | -7.1% |
-| Trim | 109 | 42% | -20.2% |
-| Exit | 110 | 48% | -24.4% |
+| Strong buy | 37 | 78% | +69.1% |
+| Buy | 73 | 82% | +41.9% |
+| Accumulate | 165 | 70% | +14.8% |
+| Hold | 117 | 47% | -9.5% |
+| Trim | 111 | 44% | -17.5% |
+| Exit | 117 | 49% | -25.7% |
 
 ## Current bands, what followed: nse
 
@@ -122,13 +122,13 @@ Months in the reading's own rebuilt history with a score within 7.5 points of to
 | Silver | 36.9 | no edge | 36 (6 episodes) | 86% | +20% | 86% / +22% |
 | Brent | 57.5 | no edge | 10 (3 episodes) | 0% | -14% | 37% / -5% |
 | Copper | 55.1 | no edge | 0 |  |  |  |
-| Aluminium | 41.2 | no edge | 18 (4 episodes) | 61% | +9% | 60% / +9% |
+| Aluminium | 39.5 | no edge | 17 (5 episodes) | 59% | +9% | 60% / +9% |
 | Zinc | 62.1 | no edge | 9 (5 episodes) | 56% | +1% | 55% / +3% |
-| Ironore | 22.2 | cheap end: edge | 6 (4 episodes) | 83% | +16% | 36% / -5% |
-| Natgas | 34.6 | cheap end: edge | 10 (6 episodes) | 50% | +9% | 36% / -12% |
-| Ethereum | 31.0 | cheap end: edge | 4 |  |  | 54% / +7% |
-| XRP | 29.9 | cheap end: edge | 17 (4 episodes) | 94% | +82% | 52% / +5% |
-| BNB | 41.4 | no edge | 8 (3 episodes) | 100% | +132% | 56% / +8% |
-| Solana | 29.7 | cheap end: edge | 16 (1 episode) | 69% | +423% | 48% / -2% |
+| Ironore | 21.4 | cheap end: edge | 6 (4 episodes) | 83% | +16% | 36% / -5% |
+| Natgas | 32.7 | cheap end: edge | 11 (6 episodes) | 55% | +19% | 36% / -12% |
+| Ethereum | 24.6 | cheap end: edge | 2 |  |  | 51% / +6% |
+| XRP | 20.3 | cheap end: edge | 4 |  |  | 57% / +7% |
+| BNB | 36.3 | no edge | 6 (1 episode) | 100% | +150% | 57% / +5% |
+| Solana | 21.2 | cheap end: edge | 5 |  |  | 49% / -5% |
 
 Caveats: 2018-2026 holds one or two cycles per asset, the 12-month windows overlap, and similar scores cluster in the same episodes (the episode count says how many separate stretches). Treat as context.

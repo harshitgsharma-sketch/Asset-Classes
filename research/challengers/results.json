@@ -445,7 +445,7 @@
      "key": "i15",
      "name": "FII ownership (Nifty 500)",
      "bucket": "Valuation",
-     "rho_known": 0.432,
+     "rho_known": 0.431,
      "walk_forward": 0.0,
      "court_strict": 0.0
     },
@@ -1666,49 +1666,49 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 24.6,
+    "live": 24.7,
     "walk_forward": 24.6,
-    "court_strict": 24.5
+    "court_strict": 22.9
    },
    "graded_months": 76,
    "graded_from": "2019-10",
    "graded_to": "2026-01",
    "grades": {
     "live": {
-     "rho": -0.46,
-     "cheap_med12": 194.1,
-     "rich_med12": -37.0,
-     "n_cheap": 8,
-     "n_rich": 22,
-     "edge": 231.2
+     "rho": -0.445,
+     "cheap_med12": 303.1,
+     "rich_med12": -33.7,
+     "n_cheap": 7,
+     "n_rich": 23,
+     "edge": 336.8
     },
     "walk_forward": {
-     "rho": -0.413,
-     "cheap_med12": 194.1,
-     "rich_med12": -34.0,
+     "rho": -0.377,
+     "cheap_med12": 191.0,
+     "rich_med12": -32.7,
      "n_cheap": 8,
-     "n_rich": 26,
-     "edge": 228.1
+     "n_rich": 21,
+     "edge": 223.8
     }
    },
    "court_grade": {
-    "rho": -0.465,
-    "cheap_med12": 90.0,
-    "rich_med12": -39.6,
-    "n_cheap": 11,
-    "n_rich": 25,
-    "edge": 129.6
+    "rho": -0.482,
+    "cheap_med12": 100.2,
+    "rich_med12": -35.3,
+    "n_cheap": 12,
+    "n_rich": 29,
+    "edge": 135.4
    },
    "court_graded_months": 76,
-   "wf_other_band_months": 13,
+   "wf_other_band_months": 11,
    "wf_months": 88,
-   "wf_mean_move": 2.4,
+   "wf_mean_move": 2.6,
    "inputs_today": [
     {
      "key": "V1",
      "name": "Price percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.54,
+     "rho_known": -0.534,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1716,7 +1716,7 @@
      "key": "V2",
      "name": "Price vs its 4-year average (%)",
      "bucket": "Valuation",
-     "rho_known": -0.587,
+     "rho_known": -0.573,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1724,23 +1724,23 @@
      "key": "V3",
      "name": "Price in BTC: percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.309,
+     "rho_known": -0.287,
      "walk_forward": 1.0,
-     "court_strict": 0.5
+     "court_strict": 0.0
     },
     {
      "key": "T1",
      "name": "Price / 10-month average (~200-DMA)",
      "bucket": "Timing",
-     "rho_known": -0.11,
-     "walk_forward": 1.0,
-     "court_strict": 1.0
+     "rho_known": -0.092,
+     "walk_forward": 0.5,
+     "court_strict": 0.5
     },
     {
      "key": "T2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.159,
+     "rho_known": -0.132,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1748,7 +1748,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.309,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1756,7 +1756,7 @@
      "key": "T4",
      "name": "Distance from all-time high (%)",
      "bucket": "Timing",
-     "rho_known": -0.282,
+     "rho_known": -0.294,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1764,7 +1764,7 @@
      "key": "F1",
      "name": "Bitcoin model Filter bucket (macro, liquidity)",
      "bucket": "Filter",
-     "rho_known": 0.302,
+     "rho_known": 0.324,
      "walk_forward": 0.0,
      "court_strict": 0.0
     }
@@ -1776,41 +1776,41 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 20.8,
-    "walk_forward": 20.8,
-    "court_strict": 20.6
+    "live": 20.3,
+    "walk_forward": 20.6,
+    "court_strict": 23.1
    },
    "graded_months": 76,
    "graded_from": "2019-10",
    "graded_to": "2026-01",
    "grades": {
     "live": {
-     "rho": -0.707,
-     "cheap_med12": 152.9,
-     "rich_med12": -48.8,
-     "n_cheap": 25,
-     "n_rich": 19,
-     "edge": 201.7
+     "rho": -0.696,
+     "cheap_med12": 143.8,
+     "rich_med12": -47.7,
+     "n_cheap": 26,
+     "n_rich": 17,
+     "edge": 191.5
     },
     "walk_forward": {
-     "rho": -0.741,
-     "cheap_med12": 280.4,
-     "rich_med12": -48.8,
-     "n_cheap": 29,
-     "n_rich": 17,
-     "edge": 329.2
+     "rho": -0.726,
+     "cheap_med12": 193.3,
+     "rich_med12": -46.8,
+     "n_cheap": 27,
+     "n_rich": 16,
+     "edge": 240.1
     }
    },
    "court_grade": {
-    "rho": -0.697,
-    "cheap_med12": 175.1,
-    "rich_med12": -48.8,
-    "n_cheap": 33,
-    "n_rich": 19,
-    "edge": 223.9
+    "rho": -0.684,
+    "cheap_med12": 105.8,
+    "rich_med12": -48.7,
+    "n_cheap": 29,
+    "n_rich": 20,
+    "edge": 154.5
    },
    "court_graded_months": 76,
-   "wf_other_band_months": 17,
+   "wf_other_band_months": 14,
    "wf_months": 88,
    "wf_mean_move": 3.6,
    "inputs_today": [
@@ -1818,7 +1818,7 @@
      "key": "V1",
      "name": "Price percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.54,
+     "rho_known": -0.534,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1826,7 +1826,7 @@
      "key": "V2",
      "name": "Price vs its 4-year average (%)",
      "bucket": "Valuation",
-     "rho_known": -0.587,
+     "rho_known": -0.573,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1834,23 +1834,23 @@
      "key": "V3",
      "name": "Price in BTC: percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.309,
+     "rho_known": -0.287,
      "walk_forward": 1.0,
-     "court_strict": 0.5
+     "court_strict": 0.0
     },
     {
      "key": "T1",
      "name": "Price / 10-month average (~200-DMA)",
      "bucket": "Timing",
-     "rho_known": -0.11,
-     "walk_forward": 1.0,
-     "court_strict": 1.0
+     "rho_known": -0.092,
+     "walk_forward": 0.5,
+     "court_strict": 0.5
     },
     {
      "key": "T2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.159,
+     "rho_known": -0.132,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1858,7 +1858,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.309,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1866,7 +1866,7 @@
      "key": "T4",
      "name": "Distance from all-time high (%)",
      "bucket": "Timing",
-     "rho_known": -0.282,
+     "rho_known": -0.294,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1874,7 +1874,7 @@
      "key": "F1",
      "name": "Bitcoin model Filter bucket (macro, liquidity)",
      "bucket": "Filter",
-     "rho_known": 0.302,
+     "rho_known": 0.324,
      "walk_forward": 0.0,
      "court_strict": 0.0
     }
@@ -1886,49 +1886,49 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 35.7,
-    "walk_forward": 35.7,
-    "court_strict": 35.6
+    "live": 36.3,
+    "walk_forward": 36.8,
+    "court_strict": 32.0
    },
    "graded_months": 76,
    "graded_from": "2019-10",
    "graded_to": "2026-01",
    "grades": {
     "live": {
-     "rho": -0.466,
+     "rho": -0.442,
      "cheap_med12": null,
-     "rich_med12": -12.9,
-     "n_cheap": 1,
-     "n_rich": 34,
+     "rich_med12": -0.3,
+     "n_cheap": 2,
+     "n_rich": 39,
      "edge": null
     },
     "walk_forward": {
-     "rho": -0.38,
+     "rho": -0.352,
      "cheap_med12": null,
-     "rich_med12": 8.4,
-     "n_cheap": 3,
-     "n_rich": 36,
+     "rich_med12": 10.9,
+     "n_cheap": 4,
+     "n_rich": 35,
      "edge": null
     }
    },
    "court_grade": {
-    "rho": -0.491,
-    "cheap_med12": null,
-    "rich_med12": -12.3,
-    "n_cheap": 3,
-    "n_rich": 37,
-    "edge": null
+    "rho": -0.432,
+    "cheap_med12": 168.1,
+    "rich_med12": -0.3,
+    "n_cheap": 6,
+    "n_rich": 41,
+    "edge": 168.4
    },
    "court_graded_months": 76,
-   "wf_other_band_months": 16,
+   "wf_other_band_months": 14,
    "wf_months": 88,
-   "wf_mean_move": 3.2,
+   "wf_mean_move": 3.6,
    "inputs_today": [
     {
      "key": "V1",
      "name": "Price percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.54,
+     "rho_known": -0.534,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1936,7 +1936,7 @@
      "key": "V2",
      "name": "Price vs its 4-year average (%)",
      "bucket": "Valuation",
-     "rho_known": -0.587,
+     "rho_known": -0.573,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1944,23 +1944,23 @@
      "key": "V3",
      "name": "Price in BTC: percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.309,
+     "rho_known": -0.287,
      "walk_forward": 1.0,
-     "court_strict": 0.5
+     "court_strict": 0.0
     },
     {
      "key": "T1",
      "name": "Price / 10-month average (~200-DMA)",
      "bucket": "Timing",
-     "rho_known": -0.11,
-     "walk_forward": 1.0,
-     "court_strict": 1.0
+     "rho_known": -0.092,
+     "walk_forward": 0.5,
+     "court_strict": 0.5
     },
     {
      "key": "T2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.159,
+     "rho_known": -0.132,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -1968,7 +1968,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.309,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1976,7 +1976,7 @@
      "key": "T4",
      "name": "Distance from all-time high (%)",
      "bucket": "Timing",
-     "rho_known": -0.282,
+     "rho_known": -0.294,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1984,7 +1984,7 @@
      "key": "F1",
      "name": "Bitcoin model Filter bucket (macro, liquidity)",
      "bucket": "Filter",
-     "rho_known": 0.302,
+     "rho_known": 0.324,
      "walk_forward": 0.0,
      "court_strict": 0.0
     }
@@ -1996,49 +1996,49 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 21.1,
-    "walk_forward": 21.1,
-    "court_strict": 20.9
+    "live": 21.2,
+    "walk_forward": 21.2,
+    "court_strict": 18.4
    },
    "graded_months": 47,
    "graded_from": "2022-03",
    "graded_to": "2026-01",
    "grades": {
     "live": {
-     "rho": -0.407,
-     "cheap_med12": 359.5,
-     "rich_med12": -1.2,
-     "n_cheap": 17,
+     "rho": -0.35,
+     "cheap_med12": 319.7,
+     "rich_med12": 0.3,
+     "n_cheap": 15,
      "n_rich": 17,
-     "edge": 360.7
+     "edge": 319.3
     },
     "walk_forward": {
-     "rho": -0.43,
-     "cheap_med12": 495.4,
-     "rich_med12": -1.2,
-     "n_cheap": 17,
-     "n_rich": 19,
-     "edge": 496.6
+     "rho": -0.412,
+     "cheap_med12": 473.6,
+     "rich_med12": 5.6,
+     "n_cheap": 15,
+     "n_rich": 17,
+     "edge": 468.0
     }
    },
    "court_grade": {
-    "rho": -0.376,
-    "cheap_med12": 359.5,
-    "rich_med12": -2.3,
-    "n_cheap": 19,
-    "n_rich": 18,
-    "edge": 361.8
+    "rho": -0.359,
+    "cheap_med12": 383.1,
+    "rich_med12": 0.3,
+    "n_cheap": 18,
+    "n_rich": 19,
+    "edge": 382.7
    },
    "court_graded_months": 47,
-   "wf_other_band_months": 10,
+   "wf_other_band_months": 12,
    "wf_months": 59,
-   "wf_mean_move": 3.2,
+   "wf_mean_move": 3.7,
    "inputs_today": [
     {
      "key": "V1",
      "name": "Price percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.54,
+     "rho_known": -0.534,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -2046,7 +2046,7 @@
      "key": "V2",
      "name": "Price vs its 4-year average (%)",
      "bucket": "Valuation",
-     "rho_known": -0.587,
+     "rho_known": -0.573,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -2054,23 +2054,23 @@
      "key": "V3",
      "name": "Price in BTC: percentile in its own history",
      "bucket": "Valuation",
-     "rho_known": -0.309,
+     "rho_known": -0.287,
      "walk_forward": 1.0,
-     "court_strict": 0.5
+     "court_strict": 0.0
     },
     {
      "key": "T1",
      "name": "Price / 10-month average (~200-DMA)",
      "bucket": "Timing",
-     "rho_known": -0.11,
-     "walk_forward": 1.0,
-     "court_strict": 1.0
+     "rho_known": -0.092,
+     "walk_forward": 0.5,
+     "court_strict": 0.5
     },
     {
      "key": "T2",
      "name": "Monthly RSI(14)",
      "bucket": "Timing",
-     "rho_known": -0.159,
+     "rho_known": -0.132,
      "walk_forward": 1.0,
      "court_strict": 0.5
     },
@@ -2078,7 +2078,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.309,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -2086,7 +2086,7 @@
      "key": "T4",
      "name": "Distance from all-time high (%)",
      "bucket": "Timing",
-     "rho_known": -0.282,
+     "rho_known": -0.294,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -2094,7 +2094,7 @@
      "key": "F1",
      "name": "Bitcoin model Filter bucket (macro, liquidity)",
      "bucket": "Filter",
-     "rho_known": 0.302,
+     "rho_known": 0.324,
      "walk_forward": 0.0,
      "court_strict": 0.0
     }

@@ -21,10 +21,10 @@ Rank correlation of score with the next 12-month return (more negative = better:
 | Zinc | 252 (2004-12 to 2025-11) | -0.19 | -0.36 | +17% | +47% | -0.33 (252) | +51% |
 | Ironore | 253 (2004-12 to 2025-12) | -0.12 | -0.12 | +12% | +9% | – (0) | – |
 | Natgas | 253 (2004-12 to 2025-12) | -0.36 | -0.36 | +52% | +49% | -0.36 (253) | +47% |
-| Ethereum | 76 (2019-10 to 2026-01) | -0.46 | -0.41 | +231% | +228% | -0.47 (76) | +130% |
-| XRP | 76 (2019-10 to 2026-01) | -0.71 | -0.74 | +202% | +329% | -0.70 (76) | +224% |
-| BNB | 76 (2019-10 to 2026-01) | -0.47 | -0.38 | – | – | -0.49 (76) | – |
-| Solana | 47 (2022-03 to 2026-01) | -0.41 | -0.43 | +361% | +497% | -0.38 (47) | +362% |
+| Ethereum | 76 (2019-10 to 2026-01) | -0.45 | -0.38 | +337% | +224% | -0.48 (76) | +135% |
+| XRP | 76 (2019-10 to 2026-01) | -0.70 | -0.73 | +192% | +240% | -0.68 (76) | +154% |
+| BNB | 76 (2019-10 to 2026-01) | -0.44 | -0.35 | – | – | -0.43 (76) | +168% |
+| Solana | 47 (2022-03 to 2026-01) | -0.35 | -0.41 | +319% | +468% | -0.36 (47) | +383% |
 
 Of 11 readings with enough graded months, the walk-forward challenger ranked the next 12 months **better** than live for 4, **worse** for 3 and about the same (within 0.02) for 4. Monthly windows overlap, so a dozen graded months hold roughly one independent outcome: read these as leanings, not verdicts.
 
@@ -44,10 +44,10 @@ Rebuilt scores (the court's way, before vetoes and special rules); the ledger st
 | Zinc | 2026-11 | 62.1 Hold | 63.8 Hold | 57.1 Hold | 118 of 264 | 6 / 1 / 2 |
 | Ironore | 2026-12 | 21.4 Buy | 19.7 Strong buy | 36.8 Accumulate | 71 of 265 | 3 / 5 / 1 |
 | Natgas | 2026-12 | 32.7 Buy | 31.2 Buy | 29.3 Buy | 3 of 265 | 7 / 1 / 1 |
-| Ethereum | 2027-01 | 24.6 Buy | 24.6 Buy | 24.5 Buy | 13 of 88 | 7 / 0 / 1 |
-| XRP | 2027-01 | 20.8 Buy | 20.8 Buy | 20.6 Buy | 17 of 88 | 7 / 0 / 1 |
-| BNB | 2027-01 | 35.7 Accumulate | 35.7 Accumulate | 35.6 Accumulate | 16 of 88 | 7 / 0 / 1 |
-| Solana | 2027-01 | 21.1 Buy | 21.1 Buy | 20.9 Buy | 10 of 59 | 7 / 0 / 1 |
+| Ethereum | 2027-01 | 24.7 Buy | 24.6 Buy | 22.9 Buy | 11 of 88 | 6 / 1 / 1 |
+| XRP | 2027-01 | 20.3 Buy | 20.6 Buy | 23.1 Buy | 14 of 88 | 6 / 1 / 1 |
+| BNB | 2027-01 | 36.3 Accumulate | 36.8 Accumulate | 32.0 Buy | 14 of 88 | 6 / 1 / 1 |
+| Solana | 2027-01 | 21.2 Buy | 21.2 Buy | 18.4 Strong buy | 12 of 59 | 6 / 1 / 1 |
 
 ## Inputs the walk-forward rule drops today
 
@@ -91,7 +91,7 @@ Known record says a rich score of these inputs came before **higher** 12-month r
 - **USD/INR 12-m change** (Zinc): rho +0.37; court verdict weight 0.0
 - **Dollar index (DXY)** (Ironore): rho +0.13; court verdict weight 0.0
 - **USD/INR 12-m change** (Natgas): rho +0.64; court verdict weight 0.0
-- **Bitcoin model Filter bucket (macro, liquidity)** (altcoins, pooled): rho +0.30; court verdict weight 0.0
+- **Bitcoin model Filter bucket (macro, liquidity)** (altcoins, pooled): rho +0.32; court verdict weight 0.0
 
 ## Forward contest
 

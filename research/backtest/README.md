@@ -12,7 +12,7 @@ Board upgrade #6. Method: `scripts/research/backtest.py`. Updated 2027-01-01. Th
 | Nifty 50 | **No evidence** | 1 reading, 2018-01 to 2026-12 | 96 | -0.11 (0.371) | +38.7% (n 8) | +7.6% (n 16) | 0 of 1 |
 | Bitcoin | **Some evidence** | 1 reading, 2018-01 to 2026-12 | 96 | -0.48 (0.158) | +69.1% (n 29) | -22.7% (n 19) | 0 of 1 |
 | Commodities | **Evidence** | 7 readings, 2021-11 to 2026-12 | 287 | -0.47 (0.001) | +19.5% (n 55) | -25.6% (n 35) | 5 of 6 |
-| Altcoins | **Evidence** | 4 readings, 2021-11 to 2027-01 | 200 | -0.54 (0.001) | +63.8% (n 31) | -32.3% (n 58) | 3 of 4 |
+| Altcoins | **Evidence** | 4 readings, 2021-11 to 2027-01 | 200 | -0.52 (0.001) | +67.9% (n 30) | -27.6% (n 63) | 3 of 4 |
 | Sector and size indices | Untested | 2 months of scores; first outcome 2027-11, testable from 2031-10 | 0 | — | — | — | — |
 | ↳ proxy: NSE valuation only | Evidence (proxy) | 10 indices, 2005–2026 | 1647 | -0.28 (0.001) | +21.7% (n 349) | +8.8% (n 884) | 7 of 10 |
 | Factor indices | Untested | 2 months of scores; first outcome 2027-11, testable from 2031-10 | 0 | — | — | — | — |
@@ -61,10 +61,10 @@ Grades: **Evidence** = negative rank correlation with p < 0.05, right sign in bo
 
 | Reading | Months | Rank corr. | Halves | After ≤35 (up) | After >65 (up) | Band timing / same-exposure hold / buy and hold, a year | Worst fall, timing / hold |
 |---|---:|---:|---|---|---|---|---|
-| Ethereum | 51 | -0.53 | -0.45 / -0.48 | +28.4% (67% up, n 3) | -44.7% (0% up, n 10) | +9.6% / -5.2% / -17.1% (exposure 63%) | -46% / -51% |
-| XRP | 51 | -0.68 | -0.60 / -0.67 | +63.8% (100% up, n 11) | -44.0% (0% up, n 12) | +21.7% / +7.5% / -1.6% (exposure 66%) | -51% / -57% |
-| BNB | 51 | -0.55 | -0.81 / -0.28 | — (— up, n 0) | -13.5% (32% up, n 19) | +13.3% / +2.4% / -3.6% (exposure 46%) | -22% / -31% |
-| Solana | 47 | -0.41 | -0.54 / +0.30 | +359.5% (65% up, n 17) | -1.2% (47% up, n 17) | -11.1% / +1.1% / -15.7% (exposure 66%) | -85% / -71% |
+| Ethereum | 51 | -0.51 | -0.39 / -0.46 | +20.5% (100% up, n 2) | -44.1% (0% up, n 10) | +5.5% / -6.8% / -18.7% (exposure 62%) | -48% / -50% |
+| XRP | 51 | -0.68 | -0.67 / -0.65 | +55.8% (92% up, n 13) | -42.4% (8% up, n 12) | +9.8% / +3.9% / -5.7% (exposure 67%) | -56% / -60% |
+| BNB | 51 | -0.51 | -0.79 / -0.23 | — (— up, n 0) | -5.6% (46% up, n 24) | +8.4% / +0.9% / -5.6% (exposure 44%) | -25% / -29% |
+| Solana | 47 | -0.35 | -0.52 / +0.41 | +319.7% (67% up, n 15) | +0.3% (53% up, n 17) | -9.2% / +2.6% / -13.8% (exposure 63%) | -84% / -69% |
 
 ## Sector and size indices
 

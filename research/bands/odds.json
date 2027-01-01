@@ -86,16 +86,16 @@
    "to": null
   },
   "CMD_ALUMINIUM": {
-   "score": 41.2,
+   "score": 39.5,
    "zone": "no edge",
-   "n": 18,
+   "n": 17,
    "base_up_pct": 60,
    "base_median_pct": 9,
    "from": "2021-11",
    "to": "2025-12",
-   "up_pct": 61,
+   "up_pct": 59,
    "median_pct": 9,
-   "episodes": 4
+   "episodes": 5
   },
   "CMD_ZINC": {
    "score": 62.1,
@@ -110,7 +110,7 @@
    "episodes": 5
   },
   "CMD_IRONORE": {
-   "score": 22.2,
+   "score": 21.4,
    "zone": "cheap end: edge",
    "n": 6,
    "base_up_pct": 36,
@@ -122,61 +122,55 @@
    "episodes": 4
   },
   "CMD_NATGAS": {
-   "score": 34.6,
+   "score": 32.7,
    "zone": "cheap end: edge",
-   "n": 10,
+   "n": 11,
    "base_up_pct": 36,
    "base_median_pct": -12,
    "from": "2021-11",
    "to": "2025-12",
-   "up_pct": 50,
-   "median_pct": 9,
+   "up_pct": 55,
+   "median_pct": 19,
    "episodes": 6
   },
   "CRY_ETH": {
-   "score": 31.0,
+   "score": 24.6,
    "zone": "cheap end: edge",
-   "n": 4,
-   "base_up_pct": 54,
-   "base_median_pct": 7,
+   "n": 2,
+   "base_up_pct": 51,
+   "base_median_pct": 6,
    "from": "2021-11",
-   "to": "2025-12"
+   "to": "2026-01"
   },
   "CRY_XRP": {
-   "score": 29.9,
+   "score": 20.3,
    "zone": "cheap end: edge",
-   "n": 17,
-   "base_up_pct": 52,
-   "base_median_pct": 5,
+   "n": 4,
+   "base_up_pct": 57,
+   "base_median_pct": 7,
    "from": "2021-11",
-   "to": "2025-12",
-   "up_pct": 94,
-   "median_pct": 82,
-   "episodes": 4
+   "to": "2026-01"
   },
   "CRY_BNB": {
-   "score": 41.4,
+   "score": 36.3,
    "zone": "no edge",
-   "n": 8,
-   "base_up_pct": 56,
-   "base_median_pct": 8,
+   "n": 6,
+   "base_up_pct": 57,
+   "base_median_pct": 5,
    "from": "2021-11",
-   "to": "2025-12",
+   "to": "2026-01",
    "up_pct": 100,
-   "median_pct": 132,
-   "episodes": 3
+   "median_pct": 150,
+   "episodes": 1
   },
   "CRY_SOL": {
-   "score": 29.7,
+   "score": 21.2,
    "zone": "cheap end: edge",
-   "n": 16,
-   "base_up_pct": 48,
-   "base_median_pct": -2,
+   "n": 5,
+   "base_up_pct": 49,
+   "base_median_pct": -5,
    "from": "2022-03",
-   "to": "2025-12",
-   "up_pct": 69,
-   "median_pct": 423,
-   "episodes": 1
+   "to": "2026-01"
   }
  },
  "tests": {
@@ -193,7 +187,7 @@
     "side": "low",
     "cut": 15,
     "n": 19,
-    "excess_ann": 31.6,
+    "excess_ann": 31.7,
     "p": 0.14192903548225888,
     "p_holm": 0.28385807096451776
    },
@@ -209,65 +203,65 @@
     "side": "low",
     "cut": 25,
     "n": 57,
-    "excess_ann": 37.5,
-    "p": 0.0024987506246876563,
-    "p_holm": 0.012493753123438282
+    "excess_ann": 37.2,
+    "p": 0.00399800099950025,
+    "p_holm": 0.015992003998001
    },
    {
     "side": "low",
     "cut": 30,
     "n": 91,
-    "excess_ann": 42.8,
+    "excess_ann": 46.3,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "low",
     "cut": 35,
-    "n": 137,
-    "excess_ann": 38.5,
+    "n": 138,
+    "excess_ann": 37.4,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
     "cut": 65,
-    "n": 130,
-    "excess_ann": 45.6,
+    "n": 135,
+    "excess_ann": 41.3,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
     "cut": 70,
-    "n": 95,
-    "excess_ann": 50.2,
+    "n": 93,
+    "excess_ann": 46.2,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
     "cut": 75,
-    "n": 66,
-    "excess_ann": 51.4,
+    "n": 67,
+    "excess_ann": 49.6,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
     "cut": 80,
-    "n": 42,
-    "excess_ann": 60.8,
+    "n": 44,
+    "excess_ann": 59.5,
     "p": 0.0004997501249375312,
     "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
     "cut": 85,
-    "n": 22,
-    "excess_ann": 62.5,
-    "p": 0.014992503748125937,
-    "p_holm": 0.05997001499250375
+    "n": 20,
+    "excess_ann": 70.2,
+    "p": 0.0009995002498750624,
+    "p_holm": 0.005497251374312844
    },
    {
     "side": "high",
@@ -290,90 +284,90 @@
    {
     "side": "low",
     "cut": 15,
-    "n": 19,
-    "excess_ann": 64.5,
-    "p": 0.028985507246376812,
-    "p_holm": 0.057971014492753624
+    "n": 17,
+    "excess_ann": 69.5,
+    "p": 0.031984007996002,
+    "p_holm": 0.063968015992004
    },
    {
     "side": "low",
     "cut": 20,
-    "n": 34,
-    "excess_ann": 58.3,
-    "p": 0.010994502748625687,
-    "p_holm": 0.03298350824587706
+    "n": 37,
+    "excess_ann": 69.1,
+    "p": 0.00399800099950025,
+    "p_holm": 0.01199400299850075
    },
    {
     "side": "low",
     "cut": 25,
-    "n": 52,
-    "excess_ann": 65.2,
-    "p": 0.0009995002498750624,
+    "n": 50,
+    "excess_ann": 72.4,
+    "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "low",
     "cut": 30,
     "n": 80,
-    "excess_ann": 54.7,
+    "excess_ann": 58.8,
     "p": 0.0009995002498750624,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "low",
     "cut": 35,
-    "n": 111,
-    "excess_ann": 55.0,
+    "n": 110,
+    "excess_ann": 50.5,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 65,
-    "n": 219,
-    "excess_ann": 28.8,
+    "n": 228,
+    "excess_ann": 27.9,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 70,
-    "n": 192,
-    "excess_ann": 28.8,
+    "n": 200,
+    "excess_ann": 27.6,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 75,
-    "n": 150,
-    "excess_ann": 31.6,
+    "n": 159,
+    "excess_ann": 29.3,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 80,
-    "n": 110,
-    "excess_ann": 32.3,
+    "n": 117,
+    "excess_ann": 34.6,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 85,
-    "n": 85,
-    "excess_ann": 29.5,
+    "n": 93,
+    "excess_ann": 34.4,
     "p": 0.0004997501249375312,
     "p_holm": 0.005997001499250375
    },
    {
     "side": "high",
     "cut": 90,
-    "n": 62,
-    "excess_ann": 25.1,
-    "p": 0.001999000499750125,
-    "p_holm": 0.0079960019990005
+    "n": 67,
+    "excess_ann": 29.1,
+    "p": 0.0009995002498750624,
+    "p_holm": 0.005997001499250375
    }
   ],
   "nse": [
@@ -485,71 +479,71 @@
    },
    {
     "band": "Buy",
-    "n": 110,
+    "n": 111,
     "up_pct": 86,
-    "excess_ann": 38.5
+    "excess_ann": 37.1
    },
    {
     "band": "Accumulate",
-    "n": 281,
+    "n": 283,
     "up_pct": 65,
-    "excess_ann": 7.6
+    "excess_ann": 6.7
    },
    {
     "band": "Hold",
-    "n": 223,
-    "up_pct": 56,
-    "excess_ann": -7.1
+    "n": 219,
+    "up_pct": 55,
+    "excess_ann": -6.8
    },
    {
     "band": "Trim",
-    "n": 88,
-    "up_pct": 30,
-    "excess_ann": -28.0
+    "n": 91,
+    "up_pct": 32,
+    "excess_ann": -24.9
    },
    {
     "band": "Exit",
-    "n": 42,
-    "up_pct": 19,
-    "excess_ann": -37.8
+    "n": 44,
+    "up_pct": 27,
+    "excess_ann": -37.3
    }
   ],
   "board, strict court weights": [
    {
     "band": "Strong buy",
-    "n": 34,
-    "up_pct": 79,
-    "excess_ann": 58.3
+    "n": 37,
+    "up_pct": 78,
+    "excess_ann": 69.1
    },
    {
     "band": "Buy",
-    "n": 77,
+    "n": 73,
     "up_pct": 82,
-    "excess_ann": 53.6
+    "excess_ann": 41.9
    },
    {
     "band": "Accumulate",
-    "n": 161,
-    "up_pct": 69,
-    "excess_ann": 10.4
+    "n": 165,
+    "up_pct": 70,
+    "excess_ann": 14.8
    },
    {
     "band": "Hold",
-    "n": 125,
-    "up_pct": 49,
-    "excess_ann": -7.1
+    "n": 117,
+    "up_pct": 47,
+    "excess_ann": -9.5
    },
    {
     "band": "Trim",
-    "n": 109,
-    "up_pct": 42,
-    "excess_ann": -20.2
+    "n": 111,
+    "up_pct": 44,
+    "excess_ann": -17.5
    },
    {
     "band": "Exit",
-    "n": 110,
-    "up_pct": 48,
-    "excess_ann": -24.4
+    "n": 117,
+    "up_pct": 49,
+    "excess_ann": -25.7
    }
   ],
   "nse": [

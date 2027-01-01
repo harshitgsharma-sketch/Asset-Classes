@@ -1000,15 +1000,15 @@
    },
    "V3": {
     "name": "Price in BTC: percentile in its own history (ETH, XRP, BNB, SOL pooled)",
-    "verdict": "suggestive",
-    "strict": 0.5,
+    "verdict": "no evidence",
+    "strict": 0.0,
     "lenient": 0.5
    },
    "T1": {
     "name": "Price / 10-month average (~200-DMA) (ETH, XRP, BNB, SOL pooled)",
-    "verdict": "earns",
-    "strict": 1.0,
-    "lenient": 1.0
+    "verdict": "suggestive",
+    "strict": 0.5,
+    "lenient": 0.5
    },
    "T2": {
     "name": "Monthly RSI(14) (ETH, XRP, BNB, SOL pooled)",
