@@ -44,8 +44,8 @@ Rebuilt scores (the court's way, before vetoes and special rules); the ledger st
 | Zinc | 2026-11 | 62.1 Hold | 63.8 Hold | 57.1 Hold | 118 of 264 | 6 / 1 / 2 |
 | Ironore | 2026-12 | 21.4 Buy | 19.7 Strong buy | 36.8 Accumulate | 71 of 265 | 3 / 5 / 1 |
 | Natgas | 2026-12 | 32.7 Buy | 31.2 Buy | 29.3 Buy | 3 of 265 | 7 / 1 / 1 |
-| Ethereum | 2027-01 | 24.5 Buy | 24.5 Buy | 24.4 Buy | 13 of 88 | 7 / 0 / 1 |
-| XRP | 2027-01 | 20.8 Buy | 20.8 Buy | 20.5 Buy | 17 of 88 | 7 / 0 / 1 |
+| Ethereum | 2027-01 | 24.6 Buy | 24.6 Buy | 24.5 Buy | 13 of 88 | 7 / 0 / 1 |
+| XRP | 2027-01 | 20.8 Buy | 20.8 Buy | 20.6 Buy | 17 of 88 | 7 / 0 / 1 |
 | BNB | 2027-01 | 35.7 Accumulate | 35.7 Accumulate | 35.6 Accumulate | 16 of 88 | 7 / 0 / 1 |
 | Solana | 2027-01 | 21.1 Buy | 21.1 Buy | 20.9 Buy | 10 of 59 | 7 / 0 / 1 |
 

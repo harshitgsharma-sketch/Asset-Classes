@@ -61,8 +61,8 @@ Grades: **Evidence** = negative rank correlation with p < 0.05, right sign in bo
 
 | Reading | Months | Rank corr. | Halves | After ≤35 (up) | After >65 (up) | Band timing / same-exposure hold / buy and hold, a year | Worst fall, timing / hold |
 |---|---:|---:|---|---|---|---|---|
-| Ethereum | 51 | -0.53 | -0.45 / -0.48 | +28.4% (67% up, n 3) | -44.7% (0% up, n 10) | +9.6% / -5.2% / -17.2% (exposure 63%) | -46% / -51% |
-| XRP | 51 | -0.68 | -0.60 / -0.67 | +63.8% (100% up, n 11) | -44.0% (0% up, n 12) | +21.7% / +7.5% / -1.7% (exposure 66%) | -51% / -57% |
+| Ethereum | 51 | -0.53 | -0.45 / -0.48 | +28.4% (67% up, n 3) | -44.7% (0% up, n 10) | +9.6% / -5.2% / -17.1% (exposure 63%) | -46% / -51% |
+| XRP | 51 | -0.68 | -0.60 / -0.67 | +63.8% (100% up, n 11) | -44.0% (0% up, n 12) | +21.7% / +7.5% / -1.6% (exposure 66%) | -51% / -57% |
 | BNB | 51 | -0.55 | -0.81 / -0.28 | — (— up, n 0) | -13.5% (32% up, n 19) | +13.3% / +2.4% / -3.6% (exposure 46%) | -22% / -31% |
 | Solana | 47 | -0.41 | -0.54 / +0.30 | +359.5% (65% up, n 17) | -1.2% (47% up, n 17) | -11.1% / +1.1% / -15.7% (exposure 66%) | -85% / -71% |
 

@@ -1666,9 +1666,9 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 24.5,
-    "walk_forward": 24.5,
-    "court_strict": 24.4
+    "live": 24.6,
+    "walk_forward": 24.6,
+    "court_strict": 24.5
    },
    "graded_months": 76,
    "graded_from": "2019-10",
@@ -1778,7 +1778,7 @@
    "latest": {
     "live": 20.8,
     "walk_forward": 20.8,
-    "court_strict": 20.5
+    "court_strict": 20.6
    },
    "graded_months": 76,
    "graded_from": "2019-10",
