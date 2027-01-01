@@ -8,6 +8,7 @@ Back-tests, experiments and reports. **Nothing here changes a live score** unles
 | [`model-court/`](model-court/README.md) | Did each clue actually predict what followed? | Shadow: proposes weights, changes nothing |
 | [`bands/`](bands/README.md) | Where on the 1–100 scale does history show an edge? | Shadow: shown in each reading's panel |
 | [`fetch-archive/`](fetch-archive/README.md) | What did each input file say on a given day, and which sources rewrote their past? | Daily index of every version (bytes stay in git); point-in-time reads for back-tests |
+| [`price-audit/`](price-audit/README.md) | Does every price history the engines read agree with a second, independent source, month by month? | Daily check; flags for review, never blocks the build |
 | [`score-ranges/`](score-ranges/README.md) | How much would each score move if its cheap/rich lines and weights were set a little differently? | Shadow: shown in each reading's panel, refreshed daily |
 | [`backtest/`](backtest/README.md) | Do all 13 engines pass the same walk-forward back-test, and which cannot be tested yet? | Report card, refreshed daily; in-sample for the 5 testable engines |
 | [`challengers/`](challengers/README.md) | Would a slimmer engine, kept only on clues with a record, rank what followed better? | Shadow: back-test, panel line and a forward contest ledger |

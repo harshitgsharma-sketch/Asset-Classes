@@ -1,0 +1,863 @@
+{
+ "updated": "2027-01-01",
+ "series": [
+  {
+   "series": "BTC month-end",
+   "file": "crypto-prices-monthly.csv",
+   "column": "btc_usd",
+   "primary": "Yahoo daily",
+   "second": "Binance BTCUSDT",
+   "note": "USDT vs USD; the month in progress is left out",
+   "months": 113,
+   "from": "2017-08",
+   "to": "2026-12",
+   "tolerance": 0.015,
+   "outside": 2,
+   "share_outside": 0.018,
+   "median_gap": 0.0008,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2017-11",
+     "primary": 10233.6,
+     "second": 9838.96,
+     "gap": 0.0401
+    },
+    {
+     "month": "2017-12",
+     "primary": 14156.4,
+     "second": 13716.36,
+     "gap": 0.0321
+    }
+   ]
+  },
+  {
+   "series": "ETH month-end",
+   "file": "crypto-prices-monthly.csv",
+   "column": "eth_usd",
+   "primary": "Yahoo daily",
+   "second": "Binance ETHUSDT",
+   "note": "USDT vs USD; the month in progress is left out",
+   "months": 110,
+   "from": "2017-11",
+   "to": "2026-12",
+   "tolerance": 0.015,
+   "outside": 2,
+   "share_outside": 0.018,
+   "median_gap": 0.0009,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2017-11",
+     "primary": 447.114,
+     "second": 427.43,
+     "gap": 0.0461
+    },
+    {
+     "month": "2017-12",
+     "primary": 756.733,
+     "second": 733.98,
+     "gap": 0.031
+    }
+   ]
+  },
+  {
+   "series": "XRP month-end",
+   "file": "crypto-prices-monthly.csv",
+   "column": "xrp_usd",
+   "primary": "Yahoo daily",
+   "second": "Binance XRPUSDT",
+   "note": "USDT vs USD; the month in progress is left out",
+   "months": 104,
+   "from": "2018-05",
+   "to": "2026-12",
+   "tolerance": 0.015,
+   "outside": 1,
+   "share_outside": 0.01,
+   "median_gap": 0.0013,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-12",
+     "primary": 0.756919,
+     "second": 0.7398,
+     "gap": 0.0231
+    }
+   ]
+  },
+  {
+   "series": "BNB month-end",
+   "file": "crypto-prices-monthly.csv",
+   "column": "bnb_usd",
+   "primary": "Yahoo daily",
+   "second": "Binance BNBUSDT",
+   "note": "USDT vs USD; the month in progress is left out",
+   "months": 110,
+   "from": "2017-11",
+   "to": "2026-12",
+   "tolerance": 0.015,
+   "outside": 2,
+   "share_outside": 0.018,
+   "median_gap": 0.0011,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2017-11",
+     "primary": 1.99697,
+     "second": 1.95,
+     "gap": 0.0241
+    },
+    {
+     "month": "2020-02",
+     "primary": 19.5841,
+     "second": 19.23,
+     "gap": 0.0184
+    }
+   ]
+  },
+  {
+   "series": "SOL month-end",
+   "file": "crypto-prices-monthly.csv",
+   "column": "sol_usd",
+   "primary": "Yahoo daily",
+   "second": "Binance SOLUSDT",
+   "note": "USDT vs USD; the month in progress is left out",
+   "months": 77,
+   "from": "2020-08",
+   "to": "2026-12",
+   "tolerance": 0.015,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0012,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "Aluminium monthly average",
+   "file": "commodity-prices-monthly.csv",
+   "column": "aluminium_usd_t",
+   "primary": "World Bank",
+   "second": "IMF PALUM",
+   "note": "both monthly averages; the latest (Yahoo) month is left out",
+   "months": 306,
+   "from": "2000-01",
+   "to": "2025-06",
+   "tolerance": 0.03,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0005,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "Zinc monthly average",
+   "file": "commodity-prices-monthly.csv",
+   "column": "zinc_usd_t",
+   "primary": "World Bank",
+   "second": "IMF PZINC",
+   "note": "both monthly averages; the latest (Yahoo) month is left out",
+   "months": 306,
+   "from": "2000-01",
+   "to": "2025-06",
+   "tolerance": 0.03,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "Ironore monthly average",
+   "file": "commodity-prices-monthly.csv",
+   "column": "ironore_usd_t",
+   "primary": "World Bank",
+   "second": "IMF PIORECR",
+   "note": "both monthly averages; the latest (Yahoo) month is left out; from 2009: before it the IMF series is the annual contract price, the World Bank's China spot. Since 2009 the gaps are 3-10%, bunched in late 2021 and 2024-25 with no level shift: reviewed 1 Jan 2027 as two slightly different assessments, not a data error",
+   "months": 198,
+   "from": "2009-01",
+   "to": "2025-06",
+   "tolerance": 0.03,
+   "outside": 17,
+   "share_outside": 0.086,
+   "median_gap": 0.0041,
+   "verdict": "WARN",
+   "worst": [
+    {
+     "month": "2021-09",
+     "primary": 124.5,
+     "second": 113.71875,
+     "gap": 0.0948
+    },
+    {
+     "month": "2021-10",
+     "primary": 122.9,
+     "second": 114.47619,
+     "gap": 0.0736
+    },
+    {
+     "month": "2021-11",
+     "primary": 96.2,
+     "second": 90.131579,
+     "gap": 0.0673
+    },
+    {
+     "month": "2021-12",
+     "primary": 117.0,
+     "second": 110.456522,
+     "gap": 0.0592
+    },
+    {
+     "month": "2024-10",
+     "primary": 101.4,
+     "second": 106.608696,
+     "gap": -0.0489
+    }
+   ]
+  },
+  {
+   "series": "Natgas monthly average",
+   "file": "commodity-prices-monthly.csv",
+   "column": "natgas_usd_mmbtu",
+   "primary": "World Bank",
+   "second": "IMF PNGASUS",
+   "note": "both monthly averages; the latest (Yahoo) month is left out; both Henry Hub; they part when spot and futures do (Feb 2021 +74%), hence 10%; reviewed 1 Jan 2027, not a data error",
+   "months": 306,
+   "from": "2000-01",
+   "to": "2025-06",
+   "tolerance": 0.1,
+   "outside": 19,
+   "share_outside": 0.062,
+   "median_gap": 0.0057,
+   "verdict": "WARN",
+   "worst": [
+    {
+     "month": "2021-02",
+     "primary": 5.07,
+     "second": 2.917,
+     "gap": 0.7381
+    },
+    {
+     "month": "2024-11",
+     "primary": 2.1,
+     "second": 2.992381,
+     "gap": -0.2982
+    },
+    {
+     "month": "2018-01",
+     "primary": 3.86,
+     "second": 3.151739,
+     "gap": 0.2247
+    },
+    {
+     "month": "2020-10",
+     "primary": 2.25,
+     "second": 2.829091,
+     "gap": -0.2047
+    },
+    {
+     "month": "2022-11",
+     "primary": 5.28,
+     "second": 6.478182,
+     "gap": -0.185
+    }
+   ]
+  },
+  {
+   "series": "gold_usd (gold)",
+   "file": "gold-inputs-monthly.csv",
+   "column": "gold_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo GC=F daily",
+   "note": "futures front month vs spot",
+   "months": 107,
+   "from": "2018-01",
+   "to": "2026-11",
+   "tolerance": 0.02,
+   "outside": 1,
+   "share_outside": 0.009,
+   "median_gap": 0.0028,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-11",
+     "primary": 3875.0,
+     "second": 3665.800049,
+     "gap": 0.0571
+    }
+   ]
+  },
+  {
+   "series": "silver_usd (gold)",
+   "file": "gold-inputs-monthly.csv",
+   "column": "silver_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo SI=F daily",
+   "note": "futures front month vs spot",
+   "months": 61,
+   "from": "2021-11",
+   "to": "2026-11",
+   "tolerance": 0.03,
+   "outside": 3,
+   "share_outside": 0.049,
+   "median_gap": 0.0025,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-10",
+     "primary": 55.0,
+     "second": 49.097,
+     "gap": 0.1202
+    },
+    {
+     "month": "2026-11",
+     "primary": 47.1,
+     "second": 42.917999,
+     "gap": 0.0974
+    },
+    {
+     "month": "2024-05",
+     "primary": 31.3,
+     "second": 30.297001,
+     "gap": 0.0331
+    }
+   ]
+  },
+  {
+   "series": "brent_usd (gold)",
+   "file": "gold-inputs-monthly.csv",
+   "column": "brent_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo BZ=F daily",
+   "note": "futures front month vs spot",
+   "months": 61,
+   "from": "2021-11",
+   "to": "2026-11",
+   "tolerance": 0.03,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-03",
+     "primary": 97.1,
+     "second": 118.349998,
+     "gap": -0.1796
+    },
+    {
+     "month": "2026-01",
+     "primary": 66.3,
+     "second": 70.690002,
+     "gap": -0.0621
+    }
+   ]
+  },
+  {
+   "series": "usdinr (gold)",
+   "file": "gold-inputs-monthly.csv",
+   "column": "usdinr",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo INR=X daily",
+   "note": "",
+   "months": 61,
+   "from": "2021-11",
+   "to": "2026-11",
+   "tolerance": 0.01,
+   "outside": 1,
+   "share_outside": 0.016,
+   "median_gap": 0.001,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2023-12",
+     "primary": 83.2,
+     "second": 82.302002,
+     "gap": 0.0109
+    }
+   ]
+  },
+  {
+   "series": "gold_usd (nifty)",
+   "file": "nifty-inputs-monthly.csv",
+   "column": "gold_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo GC=F daily",
+   "note": "futures front month vs spot",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.02,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0046,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "brent_usd (nifty)",
+   "file": "nifty-inputs-monthly.csv",
+   "column": "brent_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo BZ=F daily",
+   "note": "futures front month vs spot",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.03,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-03",
+     "primary": 97.1,
+     "second": 118.349998,
+     "gap": -0.1796
+    },
+    {
+     "month": "2026-01",
+     "primary": 66.3,
+     "second": 70.690002,
+     "gap": -0.0621
+    }
+   ]
+  },
+  {
+   "series": "dxy (nifty)",
+   "file": "nifty-inputs-monthly.csv",
+   "column": "dxy",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo DX-Y.NYB daily",
+   "note": "",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.01,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-02",
+     "primary": 96.0,
+     "second": 97.610001,
+     "gap": -0.0165
+    },
+    {
+     "month": "2026-05",
+     "primary": 100.2,
+     "second": 98.910004,
+     "gap": 0.013
+    }
+   ]
+  },
+  {
+   "series": "usdinr (nifty)",
+   "file": "nifty-inputs-monthly.csv",
+   "column": "usdinr",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo INR=X daily",
+   "note": "",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.01,
+   "outside": 1,
+   "share_outside": 0.017,
+   "median_gap": 0.001,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2023-12",
+     "primary": 83.2,
+     "second": 82.302002,
+     "gap": 0.0109
+    }
+   ]
+  },
+  {
+   "series": "usdinr (btc)",
+   "file": "btc-inputs-monthly.csv",
+   "column": "usdinr",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo INR=X daily",
+   "note": "",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.01,
+   "outside": 1,
+   "share_outside": 0.017,
+   "median_gap": 0.001,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2023-12",
+     "primary": 83.2,
+     "second": 82.302002,
+     "gap": 0.0109
+    }
+   ]
+  },
+  {
+   "series": "btc_usd (btc)",
+   "file": "btc-inputs-monthly.csv",
+   "column": "btc_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo BTC-USD daily",
+   "note": "",
+   "months": 106,
+   "from": "2018-01",
+   "to": "2026-10",
+   "tolerance": 0.02,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "gold_usd (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "gold_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo GC=F daily",
+   "note": "futures front month vs spot",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.02,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0046,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "silver_usd (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "silver_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo SI=F daily",
+   "note": "futures front month vs spot",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.03,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0025,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-10",
+     "primary": 55.0,
+     "second": 49.097,
+     "gap": 0.1202
+    },
+    {
+     "month": "2024-05",
+     "primary": 31.3,
+     "second": 30.297001,
+     "gap": 0.0331
+    }
+   ]
+  },
+  {
+   "series": "brent_usd (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "brent_usd",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo BZ=F daily",
+   "note": "futures front month vs spot",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.03,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-03",
+     "primary": 97.1,
+     "second": 118.349998,
+     "gap": -0.1796
+    },
+    {
+     "month": "2026-01",
+     "primary": 66.3,
+     "second": 70.690002,
+     "gap": -0.0621
+    }
+   ]
+  },
+  {
+   "series": "copper_usd_t (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "copper_usd_t",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo HG=F daily",
+   "note": "futures front month vs spot",
+   "months": 1,
+   "from": "2025-12",
+   "to": "2025-12",
+   "tolerance": 0.03,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0118,
+   "verdict": "OK",
+   "worst": []
+  },
+  {
+   "series": "dxy (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "dxy",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo DX-Y.NYB daily",
+   "note": "",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.01,
+   "outside": 2,
+   "share_outside": 0.033,
+   "median_gap": 0.0003,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-02",
+     "primary": 96.0,
+     "second": 97.610001,
+     "gap": -0.0165
+    },
+    {
+     "month": "2026-05",
+     "primary": 100.2,
+     "second": 98.910004,
+     "gap": 0.013
+    }
+   ]
+  },
+  {
+   "series": "usdinr (commodities)",
+   "file": "commodities-inputs-monthly.csv",
+   "column": "usdinr",
+   "primary": "hand-rebuilt",
+   "second": "Yahoo INR=X daily",
+   "note": "",
+   "months": 60,
+   "from": "2021-11",
+   "to": "2026-10",
+   "tolerance": 0.01,
+   "outside": 1,
+   "share_outside": 0.017,
+   "median_gap": 0.001,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2023-12",
+     "primary": 83.2,
+     "second": 82.302002,
+     "gap": 0.0109
+    }
+   ]
+  },
+  {
+   "series": "nifty (nifty)",
+   "file": "nifty-inputs-monthly.csv",
+   "column": "nifty",
+   "primary": "hand-rebuilt",
+   "second": "NSE Indices month-end (repo)",
+   "note": "",
+   "months": 106,
+   "from": "2018-01",
+   "to": "2026-10",
+   "tolerance": 0.005,
+   "outside": 2,
+   "share_outside": 0.019,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-06",
+     "primary": 24121.0,
+     "second": 23865.75,
+     "gap": 0.0107
+    },
+    {
+     "month": "2020-01",
+     "primary": 12080.0,
+     "second": 11962.1,
+     "gap": 0.0099
+    }
+   ]
+  }
+ ],
+ "cross_file": [
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "brent_usd: nifty vs gold",
+   "column": "brent_usd",
+   "file": "nifty-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "brent_usd: commodities vs gold",
+   "column": "brent_usd",
+   "file": "commodities-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "cpi_index: commodities vs gold",
+   "column": "cpi_index",
+   "file": "commodities-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "dxy: commodities vs nifty",
+   "column": "dxy",
+   "file": "commodities-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "gold_usd: nifty vs gold",
+   "column": "gold_usd",
+   "file": "nifty-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "gold_usd: commodities vs gold",
+   "column": "gold_usd",
+   "file": "commodities-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "m2_tn: btc vs gold",
+   "column": "m2_tn",
+   "file": "btc-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 1,
+   "share_outside": 0.016,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [
+    {
+     "month": "2026-11",
+     "primary": 42.0,
+     "second": 47.1,
+     "gap": -0.1083
+    }
+   ],
+   "series": "silver_usd: commodities vs gold",
+   "column": "silver_usd",
+   "file": "commodities-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "usdinr: nifty vs gold",
+   "column": "usdinr",
+   "file": "nifty-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "usdinr: btc vs gold",
+   "column": "usdinr",
+   "file": "btc-inputs-monthly.csv"
+  },
+  {
+   "months": 62,
+   "from": "2021-11",
+   "to": "2026-12",
+   "tolerance": 0.001,
+   "outside": 0,
+   "share_outside": 0.0,
+   "median_gap": 0.0,
+   "verdict": "OK",
+   "worst": [],
+   "series": "usdinr: commodities vs gold",
+   "column": "usdinr",
+   "file": "commodities-inputs-monthly.csv"
+  }
+ ]
+}

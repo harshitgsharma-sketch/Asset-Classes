@@ -14,6 +14,7 @@ The machinery that fetches data, builds the site's files, sends alerts and check
 | `preregister.py` | Froze the 2027 rules (SHA-256 manifest) and checks them: `check` fails on a rule change with no row in `research/preregistration-2027/AMENDMENTS.md` |
 | `scoreboard.py` | Monthly scoreboard for the 2027 test: the board's frozen calls and paper portfolio against doing nothing (daily, in the refresh Action) |
 | `fetch_archive.py` | One dated, fingerprinted row (SHA-256 + git blob id) per new version of every fetched or hand-researched input; counts past rows revised after the fact; `--as-of FILE DATE` reads a file as it stood that day → `research/fetch-archive/` (daily, before the commit) |
+| `audit_prices.py` | Every Yahoo, World Bank and hand-rebuilt price history against a second source month by month (Binance, IMF via DBnomics, Yahoo daily, NSE history) plus shared columns across input files → `research/price-audit/` (daily; never blocks) |
 | `price_triggers.py` | The price at which gold, the Nifty 50, Bitcoin, silver, Brent and copper would change band if only their own price moved → `data/triggers.json` (daily) |
 | `score_ranges.py` | A range on each score if its anchors and weights were set a little differently (from each engine's `parts` column); called by `build_signals.py`, or run alone for `research/score-ranges/` |
 
