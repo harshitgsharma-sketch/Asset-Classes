@@ -445,7 +445,7 @@
      "key": "i15",
      "name": "FII ownership (Nifty 500)",
      "bucket": "Valuation",
-     "rho_known": 0.431,
+     "rho_known": 0.432,
      "walk_forward": 0.0,
      "court_strict": 0.0
     },
@@ -1996,8 +1996,8 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 21.2,
-    "walk_forward": 21.2,
+    "live": 21.0,
+    "walk_forward": 21.0,
     "court_strict": 18.4
    },
    "graded_months": 47,

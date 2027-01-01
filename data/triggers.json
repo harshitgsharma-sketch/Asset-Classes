@@ -38,7 +38,7 @@
     "move_pct": -3.4,
     "band": "Accumulate",
     "score": 50.0,
-    "from_latest_pct": -3.3
+    "from_latest_pct": -3.4
    },
    "up": {
     "price": 29578.068,
@@ -51,7 +51,7 @@
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 25273.1
+   "latest_price": 25279.65
   },
   "BTC": {
    "month": "2026-12",
@@ -71,7 +71,7 @@
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 49094.0
+   "latest_price": 49112.0
   },
   "CMD_SILVER": {
    "month": "2026-12",

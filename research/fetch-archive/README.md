@@ -10,12 +10,12 @@ python3 -I scripts/fetch_archive.py --as-of models/commodity-prices-monthly.csv 
 
 "Revised" counts past rows (same date and key) whose values differ from the version before: history changed after the fact. Updates to the latest period of the version before (a month still filling in, a "latest" snapshot) are expected and counted apart as `current`, not as revisions. Versions before the daily recording began are rebuilt from git history (known = commit time). `vintages-YYYY.jsonl` is append-only.
 
-275 versions of 37 files, 2026-11-22 to 2027-01-01.
+278 versions of 37 files, 2026-11-22 to 2027-01-01.
 
 | File | Versions | First known | Last change | Rows now | Past rows revised | Last revision |
 |---|---:|---|---|---:|---:|---|
 | `data/funds.json` | 14 | 2026-11-27 | 2026-12-31 |  | 0 | - |
-| `data/prices.json` | 74 | 2026-11-22 | 2027-01-01 |  | 0 | - |
+| `data/prices.json` | 75 | 2026-11-22 | 2027-01-01 |  | 0 | - |
 | `models/asset-classes-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/bse-history/sensex_monthly.csv` | 2 | 2026-12-26 | 2027-01-01 | 573 | 0 | - |
 | `models/bse-history/sensex_weekly.csv` | 1 | 2026-12-26 | 2026-12-26 | 2468 | 0 | - |
@@ -23,7 +23,7 @@ python3 -I scripts/fetch_archive.py --as-of models/commodity-prices-monthly.csv 
 | `models/carry-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/commodities-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 62 | 0 | - |
 | `models/commodity-prices-monthly.csv` | 48 | 2026-11-24 | 2027-01-01 | 324 | 0 | - |
-| `models/crypto-prices-monthly.csv` | 64 | 2026-11-24 | 2027-01-01 | 148 | 6 | 2026-12-08 (2026-11) |
+| `models/crypto-prices-monthly.csv` | 65 | 2026-11-24 | 2027-01-01 | 149 | 6 | 2026-12-08 (2026-11) |
 | `models/fixed-income-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 2 | 0 | - |
 | `models/global-indices-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 50 | 0 | - |
 | `models/gold-inputs-monthly.csv` | 2 | 2026-11-22 | 2026-12-26 | 108 | 0 | - |
@@ -45,7 +45,7 @@ python3 -I scripts/fetch_archive.py --as-of models/commodity-prices-monthly.csv 
 | `models/nse-history/tri_large.csv` | 1 | 2026-11-23 | 2026-11-23 | 263 | 0 | - |
 | `models/nse-history/tri_mid.csv` | 1 | 2026-11-23 | 2026-11-23 | 260 | 0 | - |
 | `models/nse-history/tri_small.csv` | 1 | 2026-11-23 | 2026-11-23 | 260 | 0 | - |
-| `models/official/breadth-weekly.csv` | 10 | 2026-12-30 | 2027-01-01 | 107 | 200 | 2027-01-01 (2026-11-27, 2026-12-04) |
+| `models/official/breadth-weekly.csv` | 11 | 2026-12-30 | 2027-01-01 | 107 | 200 | 2027-01-01 (2026-11-27, 2026-12-04) |
 | `models/official/nsdl-fpi-monthly.csv` | 5 | 2026-12-30 | 2027-01-01 | 168 | 0 | - |
 | `models/official/nse-valuation-monthly.csv` | 2 | 2026-12-30 | 2027-01-01 | 264 | 0 | - |
 | `models/official/official-feeds.json` | 1 | 2026-12-30 | 2026-12-30 |  | 0 | - |
