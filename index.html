@@ -352,6 +352,7 @@ details.more .card{box-shadow:none}
 .ecs-h{display:flex;justify-content:space-between;gap:6px;align-items:baseline}.ecs-h b{font-size:13px}
 .ecs-v{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}.ecs-n{font-size:20px;font-weight:600}.ecs-s{margin-left:auto;font-size:12px;color:var(--ink-2)}.ecs-s b{color:var(--ink)}
 .btline{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;font-size:13px;margin:0 0 14px;padding:8px 12px;border:1px dashed var(--line-2);border-radius:8px}
+.btline .tag{white-space:normal;min-width:0}
 .btg{display:inline-block;font-size:12px;font-weight:600;border:1px solid var(--line-2);border-radius:10px;padding:0 7px;white-space:nowrap}
 .prl{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}.prh{display:flex;gap:10px;align-items:flex-start}
 .prs{flex:none;min-width:68px;text-align:center;font-size:12px;font-weight:600;border:1.5px solid;border-radius:12px;padding:1px 8px;color:var(--ink)}
@@ -385,12 +386,19 @@ details.more .card{box-shadow:none}
 <div class="tt" id="tt"></div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="drh"></aside>
 <script>
+/* Start-up. The data and every script download at the same time (they used to queue one after another), each
+   script revalidated with the server (cache:'no-cache': a 304 when unchanged, so always current but rarely
+   re-downloaded). The scripts then run in this order, sharing one global scope; js/9-router.js renders. */
 (function(){
-  const v=document.getElementById('view');v.innerHTML='<div class="loading">Loading the latest readings…</div>';
-  fetch('data/signals.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-  .then(d=>{window.__DATA__=d;const s=document.createElement('script');s.src='app.js?t='+Date.now();
-    s.onload=()=>{const l=document.createElement('script');l.src='lab.js?t='+Date.now();l.onload=()=>{const q=document.createElement('script');q.src='playbook.js?t='+Date.now();document.body.appendChild(q)};document.body.appendChild(l)};document.body.appendChild(s)})
-  .catch(e=>{v.innerHTML='<div class="loading">Could not load data/signals.json ('+e.message+'). If you opened the file directly, serve the folder instead (for example: python3 -m http.server).</div>'});
+  const v=document.getElementById('view');v.innerHTML='<div class="loading" role="status">Loading the latest readings…</div>';
+  const FILES=['js/1-core.js','js/2-trends-notes.js','js/3-drawer.js','js/4-tabs.js','js/5-snapshot.js','js/6-views.js','js/7-panel.js','js/8-portfolio.js','js/9-router.js','lab.js','playbook.js'];
+  const text=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.text()});
+  const data=fetch('data/signals.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('data/signals.json '+r.status);return r.json()});
+  Promise.all([data,...FILES.map(text)]).then(([d,...src])=>{
+    window.__DATA__=d;
+    src.forEach((s,k)=>{const el=document.createElement('script');el.textContent=s+'\n//# sourceURL='+FILES[k];document.body.appendChild(el)});
+    document.documentElement.dataset.ready='1';
+  }).catch(e=>{v.innerHTML='<div class="loading">Could not load the board ('+e.message+'). If you opened the file directly, serve the folder instead (for example: python3 -m http.server).</div>'});
   /* installable and readable offline: the service worker keeps the last copy of the page and data */
   if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();

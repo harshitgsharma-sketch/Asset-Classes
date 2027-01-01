@@ -41,7 +41,7 @@ Not blindly, and the board says so itself.
 
 | Folder | What lives there |
 |---|---|
-| `index.html`, `app.js`, `lab.js`, `playbook.js` | The website (GitHub Pages, from `main`) |
+| `index.html`, `js/` (nine ordered scripts), `lab.js`, `playbook.js` | The website (GitHub Pages, from `main`); browser tests in `tests/browser/` |
 | `models/` | The 13 scoring engines, their monthly inputs, score logs and design docs. Start with [the model index](models/asset-mgmt-index.md). |
 | `data/` | What the site reads: every reading, prices and freshness, rebuilt daily |
 | `scripts/` | Fetching prices, building the site's data, alerts and checks |

@@ -62,7 +62,7 @@ Daily prices do **not** change official scores: the price-driven indicators insi
 
 ## Layout
 
-- `index.html`, `app.js`: the site (GitHub Pages, deploy from branch `main`, folder `/`).
+- `index.html`, `js/1-core.js` … `js/9-router.js`, `lab.js`, `playbook.js`: the site (GitHub Pages, deploy from branch `main`, folder `/`).
 - `data/signals.json`: every reading, freshness metadata and prices, built by `scripts/build_signals.py`.
 - `data/prices.json`: latest prices from `scripts/fetch_prices.py`.
 - `models/amfi-thematic-monthly.csv`: AMFI sectoral/thematic fund flows since Apr 2019 from `scripts/fetch_amfi_thematic.py` (daily, only new months). Scored by the sectors model as S4, thematic-fund froth.

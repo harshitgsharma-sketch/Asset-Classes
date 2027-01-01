@@ -1,9 +1,9 @@
 /* =====================================================================
    BOARD LAB: ten tools tested in knowledge/board-lab-research-2026-12.md.
-   Loaded after app.js; reads data/lab.json (scripts/build_lab.py). Display only: nothing here changes a score.
+   Loaded after js/1-core.js ... js/9-router.js; reads data/lab.json (scripts/build_lab.py). Display only: nothing here changes a score.
    ===================================================================== */
 let LAB=null,LABP=null;
-function loadLab(){if(LABP)return LABP;LABP=fetch('data/lab.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>(LAB=d));return LABP}
+function loadLab(){if(LABP)return LABP;LABP=fetch('data/lab.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>(LAB=d));return LABP}
 const LSEC=[['','Overview'],['ledger','Forecast ledger'],['machine','Time machine'],['twins','Historical twins'],['ranges','Outcome ranges'],['ladder','Price ladder'],['pairs','Contradictions'],['creators','Creator consensus'],['claims','Claims atlas']];
 const LNOTE='#knowledge/board-lab-research-2026-12';
 const pp=(x,d=0)=>x==null?'—':(x>0?'+':'')+(x*100).toFixed(d)+'%';

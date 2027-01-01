@@ -23,3 +23,18 @@ jobs:
         run: pip install pandas numpy matplotlib pytest
       - name: Tests
         run: python -m pytest -q
+
+  browser:
+    # The site in a real Chromium: every tab renders without errors, the side panel by mouse and keyboard,
+    # band names written out, every tab fits a 375px phone, a missing data file says so. tests/browser/.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: pip install pytest playwright pytest-playwright && python -m playwright install --with-deps chromium
+      - name: Browser tests
+        run: python -m pytest tests/browser -q
