@@ -1,4 +1,4 @@
-# Provenance audit (2026-12-31)
+# Provenance audit (2027-01-01)
 
 Written by `scripts/audit_provenance.py` on every refresh. Sources: `models/provenance/sources.csv`; one rule per input column: `models/provenance/ledger.csv`. A FAIL stops publishing.
 
@@ -14,7 +14,7 @@ Written by `scripts/audit_provenance.py` on every refresh. Sources: `models/prov
 | carry-inputs-monthly.csv | 2026-12 | 1 | 14 | 0 | 2026-12-26 | 1 |
 | commodities-inputs-monthly.csv | 2026-12 | 1 | 19 | 0 | 2026-12-26 | 1 |
 | commodity-prices-monthly.csv | 2026-12 | 1 | 3 | 0 | — | 0 |
-| crypto-prices-monthly.csv | 2026-12 | 1 | 5 | 0 | — | 0 |
+| crypto-prices-monthly.csv | 2027-01 | 1 | 5 | 0 | — | 0 |
 | fixed-income-inputs-monthly.csv | 2026-12 | 1 | 26 | 0 | 2026-12-26 | 1 |
 | global-indices-inputs-monthly.csv | 2026-12 | 25 | 321 | 0 | 2026-12-26 | 24 |
 | gold-inputs-monthly.csv | 2026-12 | 1 | 30 | 0 | 2026-12-26 | 1 |

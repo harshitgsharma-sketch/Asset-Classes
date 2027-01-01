@@ -1,6 +1,6 @@
 # Scoreboard: the 2027 live test against doing nothing
 
-Updated 2026-12-31. The claims and their pass/fail lines were fixed before 2027 began: [pre-registration](README.md). Built by [`scripts/scoreboard.py`](../../scripts/scoreboard.py) from append-only records only. **Interim numbers are not grades.**
+Updated 2027-01-01. The claims and their pass/fail lines were fixed before 2027 began: [pre-registration](README.md). Built by [`scripts/scoreboard.py`](../../scripts/scoreboard.py) from append-only records only. **Interim numbers are not grades.**
 
 **Rules:** 1 changed, each with an amendment · amendments logged: 1
 
@@ -24,7 +24,7 @@ Cohorts from `data/forecast-ledger.json`. Cheap = frozen at 35 or below; rich = 
 
 | Cohort | Part of the test? | Readings | Status | Rank corr. (all) | Rank corr. (Indian sectors) | Cheap median | Rich median | All median (do nothing) | Cheap minus rich |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12 | no, dry run | 54 | interim | +0.27 | +0.33 | +2.0% (12) | +3.5% (9) | +0.5% | -1.6% |
+| 2026-12 | no, dry run | 54 | interim | +0.28 | +0.36 | +1.9% (12) | +3.0% (9) | +1.3% | -1.1% |
 
 Cohorts before 2027 are shown as a dry run of the scoreboard itself; they are not part of the test.
 
