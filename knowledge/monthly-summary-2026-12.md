@@ -39,7 +39,7 @@ This month: market mood **33/100 (fearful)**; **24** readings changed band; **14
 ## Cheapest readings (score 35 or lower)
 
 - **XRP** (Crypto): 20.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 21.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 21.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Iron ore** (Commodities): 21.4, Buy
 - **Ethereum** (Crypto): 24.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
@@ -52,7 +52,7 @@ This month: market mood **33/100 (fearful)**; **24** readings changed band; **14
 ## Buy in stages rather than at once
 
 - **XRP** (Crypto): 20.3, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
-- **Solana** (Crypto): 21.0, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
+- **Solana** (Crypto): 21.2, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Ethereum** (Crypto): 24.7, Buy · Indicative only; stage entries and keep all crypto within the 5% cap; 31.2% VDA tax, no loss set-off
 - **Bitcoin** (Crypto): 27.0, Buy · Stage entries; cap at 5% of portfolio; 31.2% VDA tax, no loss set-off
 - **Jakarta Composite** (International): 29.3, Buy · Enter in thirds over 6-12 m (price >15% below 200-DMA); speed up once it recrosses the 200-DMA
