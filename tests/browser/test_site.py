@@ -81,7 +81,7 @@ def test_toggle_buttons_report_their_state(board):
 
 
 def test_fits_a_phone(page, site):
-    page.set_viewport_size({'width': 375, 'height': 812})
+    page.set_viewport_size({'width': 360, 'height': 800})  # a common Android width
     page.route(lambda u: not u.startswith(site), lambda r: r.abort())
     page.goto(site)
     page.wait_for_selector('#view .tabhead')

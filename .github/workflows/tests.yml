@@ -26,7 +26,7 @@ jobs:
 
   browser:
     # The site in a real Chromium: every tab renders without errors, the side panel by mouse and keyboard,
-    # band names written out, every tab fits a 375px phone, a missing data file says so. tests/browser/.
+    # band names written out, every tab fits a 360px phone, a missing data file says so. tests/browser/.
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
