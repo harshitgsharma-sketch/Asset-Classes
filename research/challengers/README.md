@@ -45,9 +45,9 @@ Rebuilt scores (the court's way, before vetoes and special rules); the ledger st
 | Ironore | 2026-12 | 21.4 Buy | 19.7 Strong buy | 36.8 Accumulate | 71 of 265 | 3 / 5 / 1 |
 | Natgas | 2026-12 | 32.8 Buy | 31.4 Buy | 29.4 Buy | 3 of 265 | 7 / 1 / 1 |
 | Ethereum | 2027-01 | 24.5 Buy | 24.5 Buy | 24.4 Buy | 13 of 88 | 7 / 0 / 1 |
-| XRP | 2027-01 | 20.9 Buy | 20.9 Buy | 20.6 Buy | 17 of 88 | 7 / 0 / 1 |
-| BNB | 2027-01 | 36.0 Accumulate | 36.0 Accumulate | 35.9 Accumulate | 16 of 88 | 7 / 0 / 1 |
-| Solana | 2027-01 | 21.1 Buy | 21.1 Buy | 20.9 Buy | 10 of 59 | 7 / 0 / 1 |
+| XRP | 2027-01 | 20.8 Buy | 20.8 Buy | 20.5 Buy | 17 of 88 | 7 / 0 / 1 |
+| BNB | 2027-01 | 35.8 Accumulate | 35.8 Accumulate | 35.6 Accumulate | 16 of 88 | 7 / 0 / 1 |
+| Solana | 2027-01 | 21.3 Buy | 21.3 Buy | 21.1 Buy | 10 of 59 | 7 / 0 / 1 |
 
 ## Inputs the walk-forward rule drops today
 

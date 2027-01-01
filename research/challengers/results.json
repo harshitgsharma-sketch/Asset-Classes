@@ -1748,7 +1748,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.319,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1776,9 +1776,9 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 20.9,
-    "walk_forward": 20.9,
-    "court_strict": 20.6
+    "live": 20.8,
+    "walk_forward": 20.8,
+    "court_strict": 20.5
    },
    "graded_months": 76,
    "graded_from": "2019-10",
@@ -1858,7 +1858,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.319,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1886,9 +1886,9 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 36.0,
-    "walk_forward": 36.0,
-    "court_strict": 35.9
+    "live": 35.8,
+    "walk_forward": 35.8,
+    "court_strict": 35.6
    },
    "graded_months": 76,
    "graded_from": "2019-10",
@@ -1968,7 +1968,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.319,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },
@@ -1996,9 +1996,9 @@
    "model": "altcoins",
    "month": "2027-01",
    "latest": {
-    "live": 21.1,
-    "walk_forward": 21.1,
-    "court_strict": 20.9
+    "live": 21.3,
+    "walk_forward": 21.3,
+    "court_strict": 21.1
    },
    "graded_months": 47,
    "graded_from": "2022-03",
@@ -2078,7 +2078,7 @@
      "key": "T3",
      "name": "12-month change (%)",
      "bucket": "Timing",
-     "rho_known": -0.32,
+     "rho_known": -0.319,
      "walk_forward": 1.0,
      "court_strict": 1.0
     },

@@ -24,7 +24,7 @@ Cohorts from `data/forecast-ledger.json`. Cheap = frozen at 35 or below; rich = 
 
 | Cohort | Part of the test? | Readings | Status | Rank corr. (all) | Rank corr. (Indian sectors) | Cheap median | Rich median | All median (do nothing) | Cheap minus rich |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12 | no, dry run | 54 | interim | +0.28 | +0.36 | +1.9% (12) | +3.0% (9) | +1.3% | -1.1% |
+| 2026-12 | no, dry run | 54 | interim | +0.29 | +0.37 | +1.9% (12) | +3.1% (9) | +1.3% | -1.1% |
 
 Cohorts before 2027 are shown as a dry run of the scoreboard itself; they are not part of the test.
 

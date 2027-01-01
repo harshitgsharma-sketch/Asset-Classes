@@ -38,20 +38,20 @@
     "move_pct": -3.4,
     "band": "Accumulate",
     "score": 50.0,
-    "from_latest_pct": -3.2
+    "from_latest_pct": -3.4
    },
    "up": {
     "price": 29578.068,
     "move_pct": 17.0,
     "band": "Trim",
     "score": 65.0,
-    "from_latest_pct": 17.2
+    "from_latest_pct": 17.0
    },
    "search": {
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 25242.55
+   "latest_price": 25275.55
   },
   "BTC": {
    "month": "2026-12",
@@ -65,13 +65,13 @@
     "move_pct": 32.2,
     "band": "Accumulate",
     "score": 35.0,
-    "from_latest_pct": 31.9
+    "from_latest_pct": 31.8
    },
    "search": {
     "down_pct": -50.0,
     "up_pct": 100.0
    },
-   "latest_price": 49078.0
+   "latest_price": 49112.0
   },
   "CMD_SILVER": {
    "month": "2026-12",
@@ -170,7 +170,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": true,
-    "from_latest_pct": -22.3
+    "from_latest_pct": -22.6
    },
    "up": {
     "price": 66598.28,
@@ -178,10 +178,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": 6.3
+    "from_latest_pct": 5.8
    },
-   "latest_price": 62653.45,
-   "latest_date": "2026-12-30"
+   "latest_price": 62959.55,
+   "latest_date": "2026-12-31"
   },
   "SEC_FINSERV": {
    "month": "2026-12",
@@ -202,7 +202,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": false,
-    "from_latest_pct": -22.7
+    "from_latest_pct": -23.7
    },
    "up": {
     "price": 29183.41,
@@ -210,10 +210,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": 4.8
+    "from_latest_pct": 3.4
    },
-   "latest_price": 27855.5,
-   "latest_date": "2026-12-30"
+   "latest_price": 28216.0,
+   "latest_date": "2026-12-31"
   },
   "SEC_NEXT50": {
    "month": "2026-12",
@@ -234,7 +234,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": false,
-    "from_latest_pct": -3.8
+    "from_latest_pct": -4.7
    },
    "up": {
     "price": 79829.61,
@@ -242,10 +242,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": 12.6
+    "from_latest_pct": 11.5
    },
-   "latest_price": 70904.35,
-   "latest_date": "2026-12-30"
+   "latest_price": 71586.4,
+   "latest_date": "2026-12-31"
   },
   "SEC_MIDSELECT": {
    "month": "2026-12",
@@ -266,7 +266,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": false,
-    "from_latest_pct": -14.3
+    "from_latest_pct": -14.9
    },
    "up": {
     "price": 14249.44,
@@ -274,10 +274,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": 1.1
+    "from_latest_pct": 0.4
    },
-   "latest_price": 14090.6,
-   "latest_date": "2026-12-30"
+   "latest_price": 14185.9,
+   "latest_date": "2026-12-31"
   },
   "SEC_MIDCAP150": {
    "month": "2026-12",
@@ -298,7 +298,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": true,
-    "from_latest_pct": -15.4
+    "from_latest_pct": -16.0
    },
    "up": {
     "price": 22525.46,
@@ -306,10 +306,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": 1.8
+    "from_latest_pct": 1.0
    },
-   "latest_price": 22136.15,
-   "latest_date": "2026-12-30"
+   "latest_price": 22297.65,
+   "latest_date": "2026-12-31"
   },
   "SEC_SMALLCAP250": {
    "month": "2026-12",
@@ -330,7 +330,7 @@
     "band": "Hold",
     "score": 65.0,
     "approx": false,
-    "from_latest_pct": 2.0
+    "from_latest_pct": 1.4
    },
    "up": {
     "price": 24566.2,
@@ -338,10 +338,10 @@
     "band": "Exit",
     "score": 80.0,
     "approx": true,
-    "from_latest_pct": 40.2
+    "from_latest_pct": 39.4
    },
-   "latest_price": 17521.5,
-   "latest_date": "2026-12-30"
+   "latest_price": 17626.7,
+   "latest_date": "2026-12-31"
   },
   "SEC_NIFTY500": {
    "month": "2026-12",
@@ -362,7 +362,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": -2.3
+    "from_latest_pct": -3.2
    },
    "up": {
     "price": 25764.23,
@@ -370,10 +370,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": false,
-    "from_latest_pct": 9.9
+    "from_latest_pct": 9.0
    },
-   "latest_price": 23443.05,
-   "latest_date": "2026-12-30"
+   "latest_price": 23642.85,
+   "latest_date": "2026-12-31"
   },
   "SEC_PVTBANK": {
    "month": "2026-12",
@@ -394,7 +394,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": -5.0
+    "from_latest_pct": -6.0
    },
    "up": {
     "price": 37639.52,
@@ -402,10 +402,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 21.4
+    "from_latest_pct": 20.1
    },
-   "latest_price": 31015.15,
-   "latest_date": "2026-12-30"
+   "latest_price": 31332.4,
+   "latest_date": "2026-12-31"
   },
   "SEC_PSUBANK": {
    "month": "2026-12",
@@ -429,8 +429,8 @@
     "approx": true,
     "from_latest_pct": 12.5
    },
-   "latest_price": 9117.85,
-   "latest_date": "2026-12-30"
+   "latest_price": 9123.75,
+   "latest_date": "2026-12-31"
   },
   "SEC_IT": {
    "month": "2026-12",
@@ -452,10 +452,10 @@
     "band": "Accumulate",
     "score": 35.0,
     "approx": false,
-    "from_latest_pct": 12.2
+    "from_latest_pct": 11.0
    },
-   "latest_price": 31749.55,
-   "latest_date": "2026-12-30"
+   "latest_price": 32097.05,
+   "latest_date": "2026-12-31"
   },
   "SEC_AUTO": {
    "month": "2026-12",
@@ -476,7 +476,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": -26.0
+    "from_latest_pct": -27.1
    },
    "up": {
     "price": 31943.53,
@@ -484,10 +484,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 15.2
+    "from_latest_pct": 13.6
    },
-   "latest_price": 27725.3,
-   "latest_date": "2026-12-30"
+   "latest_price": 28129.65,
+   "latest_date": "2026-12-31"
   },
   "SEC_FMCG": {
    "month": "2026-12",
@@ -508,7 +508,7 @@
     "band": "Buy",
     "score": 35.0,
     "approx": true,
-    "from_latest_pct": -6.9
+    "from_latest_pct": -7.9
    },
    "up": {
     "price": 52555.14,
@@ -516,10 +516,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": 12.6
+    "from_latest_pct": 11.3
    },
-   "latest_price": 46683.0,
-   "latest_date": "2026-12-30"
+   "latest_price": 47206.85,
+   "latest_date": "2026-12-31"
   },
   "SEC_PHARMA": {
    "month": "2026-12",
@@ -540,11 +540,11 @@
     "band": "Hold",
     "score": 65.0,
     "approx": false,
-    "from_latest_pct": -22.5
+    "from_latest_pct": -21.7
    },
    "up": null,
-   "latest_price": 31622.25,
-   "latest_date": "2026-12-30"
+   "latest_price": 31290.4,
+   "latest_date": "2026-12-31"
   },
   "SEC_METAL": {
    "month": "2026-12",
@@ -565,7 +565,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": -21.5
+    "from_latest_pct": -23.1
    },
    "up": {
     "price": 14791.44,
@@ -573,10 +573,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 33.7
+    "from_latest_pct": 30.9
    },
-   "latest_price": 11060.25,
-   "latest_date": "2026-12-30"
+   "latest_price": 11298.2,
+   "latest_date": "2026-12-31"
   },
   "SEC_ENERGY": {
    "month": "2026-12",
@@ -597,7 +597,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": -5.4
+    "from_latest_pct": -6.5
    },
    "up": {
     "price": 44395.55,
@@ -605,10 +605,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 24.5
+    "from_latest_pct": 23.1
    },
-   "latest_price": 35647.0,
-   "latest_date": "2026-12-30"
+   "latest_price": 36065.6,
+   "latest_date": "2026-12-31"
   },
   "SEC_REALTY": {
    "month": "2026-12",
@@ -630,10 +630,10 @@
     "band": "Hold",
     "score": 50.0,
     "approx": true,
-    "from_latest_pct": 14.3
+    "from_latest_pct": 12.1
    },
-   "latest_price": 916.45,
-   "latest_date": "2026-12-30"
+   "latest_price": 934.55,
+   "latest_date": "2026-12-31"
   },
   "SEC_CPSE": {
    "month": "2026-12",
@@ -654,7 +654,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": -4.6
+    "from_latest_pct": -4.9
    },
    "up": {
     "price": 7525.57,
@@ -662,10 +662,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 21.8
+    "from_latest_pct": 21.4
    },
-   "latest_price": 6181.1,
-   "latest_date": "2026-12-30"
+   "latest_price": 6200.35,
+   "latest_date": "2026-12-31"
   },
   "SEC_DEFENCE": {
    "month": "2026-12",
@@ -686,11 +686,11 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": -9.8
+    "from_latest_pct": -10.9
    },
    "up": null,
-   "latest_price": 9495.25,
-   "latest_date": "2026-12-30"
+   "latest_price": 9619.0,
+   "latest_date": "2026-12-31"
   },
   "SEC_INFRA": {
    "month": "2026-12",
@@ -711,7 +711,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": -0.6
+    "from_latest_pct": -1.2
    },
    "up": {
     "price": 11231.67,
@@ -719,10 +719,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 23.2
+    "from_latest_pct": 22.6
    },
-   "latest_price": 9113.15,
-   "latest_date": "2026-12-30"
+   "latest_price": 9164.65,
+   "latest_date": "2026-12-31"
   },
   "SEC_CONSUMPTION": {
    "month": "2026-12",
@@ -743,7 +743,7 @@
     "band": "Accumulate",
     "score": 50.0,
     "approx": false,
-    "from_latest_pct": -1.0
+    "from_latest_pct": -2.0
    },
    "up": {
     "price": 14221.59,
@@ -751,10 +751,10 @@
     "band": "Trim",
     "score": 65.0,
     "approx": true,
-    "from_latest_pct": 17.5
+    "from_latest_pct": 16.3
    },
-   "latest_price": 12105.4,
-   "latest_date": "2026-12-30"
+   "latest_price": 12224.55,
+   "latest_date": "2026-12-31"
   }
  }
 }

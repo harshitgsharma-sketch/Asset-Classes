@@ -417,9 +417,9 @@
       "avg_exposure": 0.66,
       "cagr": 21.7,
       "cagr_const": 7.5,
-      "maxdd": -51.0,
+      "maxdd": -51.1,
       "maxdd_const": -57.4,
-      "cagr_hold": -1.6
+      "cagr_hold": -1.7
      }
     },
     {
@@ -446,7 +446,7 @@
       "cagr_const": 2.4,
       "maxdd": -22.4,
       "maxdd_const": -31.2,
-      "cagr_hold": -3.5
+      "cagr_hold": -3.6
      }
     },
     {
@@ -470,7 +470,7 @@
       "months": 58,
       "avg_exposure": 0.66,
       "cagr": -11.1,
-      "cagr_const": 1.0,
+      "cagr_const": 1.1,
       "maxdd": -85.2,
       "maxdd_const": -70.8,
       "cagr_hold": -15.7

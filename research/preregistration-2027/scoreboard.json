@@ -26,14 +26,14 @@
    "n": 54,
    "graded": false,
    "in_test": false,
-   "rank_corr": 0.282,
-   "rank_corr_sectors": 0.358,
+   "rank_corr": 0.29,
+   "rank_corr_sectors": 0.371,
    "n_cheap": 12,
    "n_rich": 9,
    "med_cheap": 0.0192,
-   "med_rich": 0.0297,
+   "med_rich": 0.0306,
    "med_all": 0.0134,
-   "gap": -0.0105
+   "gap": -0.0114
   }
  ],
  "challenger_ledger": {
