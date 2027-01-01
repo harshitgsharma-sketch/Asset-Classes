@@ -7,6 +7,7 @@ Back-tests, experiments and reports. **Nothing here changes a live score** unles
 | [`preregistration-2027/`](preregistration-2027/README.md) | What exactly does the board claim for 2027, and does it beat doing nothing? | Rules frozen 31 Dec 2026 (SHA-256); monthly [scoreboard](preregistration-2027/scoreboard.md) |
 | [`model-court/`](model-court/README.md) | Did each clue actually predict what followed? | Shadow: proposes weights, changes nothing |
 | [`bands/`](bands/README.md) | Where on the 1–100 scale does history show an edge? | Shadow: shown in each reading's panel |
+| [`fetch-archive/`](fetch-archive/README.md) | What did each input file say on a given day, and which sources rewrote their past? | Daily index of every version (bytes stay in git); point-in-time reads for back-tests |
 | [`score-ranges/`](score-ranges/README.md) | How much would each score move if its cheap/rich lines and weights were set a little differently? | Shadow: shown in each reading's panel, refreshed daily |
 | [`challengers/`](challengers/README.md) | Would a slimmer engine, kept only on clues with a record, rank what followed better? | Shadow: back-test, panel line and a forward contest ledger |
 | [`alerts/`](alerts/replay.md) | Would the new alert rule have sent fewer false alarms? | One-off study (adopted) |

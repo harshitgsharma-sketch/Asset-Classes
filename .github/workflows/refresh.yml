@@ -78,11 +78,13 @@ jobs:
           python3 -I scripts/paper_portfolio.py live || echo "paper portfolio failed; continuing"
       - name: 2027 pre-registration scoreboard (board vs doing nothing; rule-freeze check)
         run: python3 -I scripts/scoreboard.py || echo "scoreboard failed; continuing"
+      - name: Fetch archive (one dated, fingerprinted row per new version of each fetched or researched input)
+        run: python3 -I scripts/fetch_archive.py || echo "fetch archive failed; continuing"
       - name: Commit if anything changed
         run: |
           git config user.name "board-refresh-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A models data knowledge research/provenance research/creators research/paper-portfolio research/preregistration-2027 research/challengers
+          git add -A models data knowledge research/provenance research/creators research/paper-portfolio research/preregistration-2027 research/challengers research/fetch-archive
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "Refresh board data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
