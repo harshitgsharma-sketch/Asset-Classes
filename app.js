@@ -298,6 +298,7 @@ function openDrawer(id){
     i.odds&&i.odds.up_pct!=null?dsec('History at similar scores (shadow)',oddsLine(i.odds)):'',
     i.range?dsec('Score range (shadow)',rangeLine(i)):'',
     i.challenger?dsec('Challenger engine (shadow)',challLine(i)):'',
+    i.bt?dsec('Back-test',btLine(i)):'',
     i.risk?dsec('Shared risk',riskLine(i.risk)):'',
     '',   // staged-entry plans lived on the My portfolio tab, now removed
     i.score!=null?dsec('Signal',`<div class="dsig"><b>${i.conv}</b><span class="cbar" style="width:140px;height:8px"><i style="width:${i.conv}%;background:${i.side==='buy'?'var(--b2)':'var(--b6)'}"></i></span><span>${convWord(i.conv)} ${i.side} signal</span></div>
@@ -326,7 +327,7 @@ function openDrawer(id){
   // ---- Facts
   const fct=[
     meta.length?dsec('Key facts',kv(meta.map(([k,v])=>[esc(k),esc(v)]))):'',
-    dsec('Confidence',kv([['Level',`${tierTag(i.tier)} ${TIERS[i.tier]}`],i.coverage!=null?['Indicator coverage',`${Math.round(i.coverage*100)}%`]:null,['Back-tested',DATA.backtest&&DATA.backtest.per_asset&&DATA.backtest.per_asset[i.id]?'Band check below (in-sample)':'No']])),
+    dsec('Confidence',kv([['Level',`${tierTag(i.tier)} ${TIERS[i.tier]}`],i.coverage!=null?['Indicator coverage',`${Math.round(i.coverage*100)}%`]:null,['Back-tested',i.bt&&i.bt.reading?`Yes, in-sample: engine ${esc((DATA.engine_grades[i.bt.engine]||{}).grade||'')} (see Back-test)`:DATA.backtest&&DATA.backtest.per_asset&&DATA.backtest.per_asset[i.id]?'Band check below (in-sample)':i.bt?'Not yet (see Back-test)':'No']])),
     (()=>{const P=DATA.proxy_backtest,k=i.model==='sectors'?'sectors':i.model==='global'?'global':null,x=k&&P&&P[k];if(!x||!x.per_item[i.id])return '';
       const r=x.per_item[i.id].filter(y=>y.n),now=x.proxy_now[i.id];
       return dsec('Price-only check',kv([now!=null?['Price-only score now',`<b>${now}</b> ${chip(now)}`]:null,...r.map(y=>[`${y.band} <span class="tag">(${y.n} m)</span>`,`<b>${fmtPct(y.median)}</b> median${k==='sectors'?' vs Nifty':''} · ${pct(y.hit)} positive`])])+`<div class="tag dnote">Only the price-based part of the model, on 10 years of daily prices: ${esc(x.measure)}. Not the full score.</div>`)})(),
@@ -835,6 +836,29 @@ function trigLine(i){const t=i.trigger,u=(PRICE_META[t.price_col]||[])[1]||'',fm
 function rangeLine(i){const r=i.range;
   return `<div style="white-space:normal">If the judgment calls were set a little differently: <b>${r.lo.toFixed(0)}–${r.hi.toFixed(0)}</b> (8 in 10 tries). Stays <b>${esc(i.band||'')}</b> in ${r.same_band_pct}% of tries${r.borderline?` <span class="pill">borderline: ${r.bands.map(esc).join(' / ')}</span>`:''}.</div><div class="tag" style="white-space:normal">Cheap and rich lines moved up to 10% of their span, weights up to 1.5× either way, 1,000 tries. A narrow range means robust to those choices, not right. <a href="https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/score-ranges/README.md" target="_blank" rel="noopener">Method</a></div>`}
 /* Challenger engine (enhancement #3): the same engine kept only on inputs whose record, as known at the time, points the right way. */
+/* ---------- back-test grades (research/backtest): one harness, every engine. In-sample where history exists. ---------- */
+const BT_URL='https://github.com/harshitgsharma-sketch/Asset-Classes/blob/main/research/backtest/README.md';
+const TAB_ENGINES={snapshot:['asset_classes'],india:['nifty','sectors','factors','stocks'],global:['global'],commod:['gold','commodities'],crypto:['btc','altcoins'],fixed:['fixed_income','carry'],realestate:['real_assets']};
+const BT_WHAT={'Evidence':'low scores came before gains more than chance explains','Some evidence':'leans the right way, not yet beyond chance','No evidence':'no reliable link between score and what followed','Wrong way':'high scores came before gains','Untested':'not enough history yet'};
+const mon=m=>{if(!m)return '';const [y,mo]=m.split('-');return new Date(+y,+mo-1,1).toLocaleDateString('en-GB',{month:'short',year:'numeric'})};
+function btGrade(g){return `<span class="btg">${esc(g)}</span>`}
+function gradeLine(t){const G=DATA.engine_grades,E=TAB_ENGINES[t];if(!G||!E)return '';
+  const parts=E.filter(e=>G[e]).map(e=>{const g=G[e];
+    return `${esc(g.name)} ${btGrade(g.grade)}${g.grade==='Untested'&&g.testable_from?` <span class="tag">until ${mon(g.testable_from)}</span>`:''}${g.proxy?` <span class="tag">(valuation-only stand-in: ${esc(g.proxy.grade)})</span>`:''}`});
+  if(!parts.length)return '';
+  const tested=E.some(e=>G[e]&&G[e].grade!=='Untested');
+  return `<div class="btline"><b>Back-test</b><span>${parts.join(' · ')}</span><span class="tag">${tested?'Graded on history the models were built with, so a best case. ':''}<a href="${BT_URL}" target="_blank" rel="noopener">How graded</a></span></div>`}
+function btLine(i){const G=DATA.engine_grades,b=i.bt;if(!G||!b||!G[b.engine])return '';const g=G[b.engine],r=b.reading;
+  let h=`<p style="margin:0 0 6px">${esc(g.name)} engine: ${btGrade(g.grade)} <span class="tag" style="white-space:normal">${esc(BT_WHAT[g.grade]||'')}</span></p>`;
+  if(g.grade==='Untested'){h+=`<p class="tag" style="white-space:normal;margin:0">${g.first_outcome?`Its scores start in ${mon(g.first_outcome.replace(/^(\d+)/,y=>y-1))}: the first 12-month result arrives in ${mon(g.first_outcome)}, and 48 months of results (enough to grade) in ${mon(g.testable_from)}.`:''}${g.proxy?` Stand-in: ten NSE indices scored on valuation alone, 2005–2026, grade ${esc(g.proxy.grade)} (rank correlation ${g.proxy.ic>0?'+':''}${g.proxy.ic.toFixed(2)}).`:''}</p>`;return h}
+  if(r){const t=r.timing,p=v=>v==null?'—':(v>0?'+':'')+v.toFixed(1)+'%';
+    h+=`<div class="kv"><div>This reading</div><div>${r.n} months, ${mon(r.from)} to ${mon(r.to)}</div>
+      <div>Rank correlation</div><div>${r.ic>0?'+':''}${r.ic.toFixed(2)} <span class="tag">(negative = cheap came before gains)</span></div>
+      <div>After a score ≤35</div><div>${p(r.med_cheap)} median over 12 months${r.n_cheap?`, rose ${r.up_cheap}% of ${r.n_cheap} times`:''}</div>
+      <div>After a score >65</div><div>${p(r.med_rich)} median${r.n_rich?`, rose ${r.up_rich}% of ${r.n_rich} times`:''}</div>
+      ${t?`<div>Holding by band</div><div>${p(t.cagr)} a year vs ${p(t.cagr_const)} holding ${Math.round(t.avg_exposure*100)}% throughout; worst fall ${t.maxdd}% vs ${t.maxdd_const}%</div>`:''}</div>`}
+  else h+=`<p class="tag" style="white-space:normal;margin:0">This reading has too little price history to test on its own; the grade is for the engine.</p>`;
+  return h+`<p class="tag" style="white-space:normal;margin:6px 0 0">Graded on history the engine's lines were set with, so a best case; no costs. <a href="${BT_URL}" target="_blank" rel="noopener">Method</a></p>`}
 function challLine(i){const c=i.challenger,sg=v=>(v>0?'+':'')+v.toFixed(1),cs=c.court_strict;
   const wf=c.walk_forward!=null?`Slimmer engine (${c.inputs-c.dropped} of ${c.inputs} inputs at full or half weight): <b>${c.walk_forward.toFixed(1)}</b> ${chip(c.walk_forward)} <span class="tag">(${sg(c.walk_forward-i.score)} vs live)</span>`:'';
   const ct=cs!=null?` · model court's pick: <b>${cs.toFixed(1)}</b> <span class="tag">(chosen with hindsight)</span>`:'';
@@ -1038,7 +1062,7 @@ function route(){
   const tl=TOOLS.filter(([k])=>!k||toolOK(t,k));   // a bar with only "Overview" in it is left out
   const bar=`<div class="tabhead"><div><h1 class="tabt">${TABS[t].t}</h1><p class="tabs">${TABS[t].sub}</p></div></div>
     ${tl.length>1?`<div class="tbar" aria-label="Views for ${TABS[t].t}">${tl.map(([k,l])=>`<a class="${k===tool?'on':''}" href="#${t}${k?'/'+k:''}" aria-current="${k===tool?'page':'false'}">${l}</a>`).join('')}</div>`:''}
-    ${!tool&&t!=='snapshot'?verdictLine(t):''}`;
+    ${!tool&&t!=='snapshot'?verdictLine(t):''}${!tool?gradeLine(t):''}`;
   let body,after=null;
   if(!tool){body=OVERVIEW[t]();after=()=>{OV_DRAW.forEach(f=>f());if(t==='india')drawSX()}}
   else{body=TOOLVIEW[tool][0]();after=TOOLVIEW[tool][1]}

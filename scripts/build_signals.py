@@ -330,6 +330,32 @@ try:
             dropped=sum(x['walk_forward']==0 for x in c['inputs_today']),inputs=len(c['inputs_today']),graded=c['graded_months'],
             rho_live=(g.get('live') or {}).get('rho'),rho_wf=(g.get('walk_forward') or {}).get('rho'))
 except Exception as e: print('WARN research/challengers/results.json:',e)
+# ---- one back-test for all 13 engines (enhancement #6, research/backtest): each engine's grade, and this reading's
+# own walk-forward numbers where its score history exists. In-sample; display only.
+engine_grades=None
+try:
+    _bt=json.load(open(os.path.join(ROOT,'research','backtest','results.json')))
+    engine_grades={}
+    for c in _bt['cards']:
+        sm=c['summary']; px=(c.get('proxy') or {}).get('summary')
+        engine_grades[c['engine']]={k:v for k,v in dict(name=c['name'],grade=sm['grade'],ic=sm.get('ic'),p=sm.get('p'),
+            n=sm.get('months_with_outcome'),med_cheap=sm.get('med_cheap'),med_rich=sm.get('med_rich'),
+            timing=f"{sm['timing_beats']} of {sm['timing_of']}" if sm.get('timing_of') else None,
+            first_outcome=c.get('first_outcome'),testable_from=c.get('testable_from'),
+            proxy=dict(grade=px['grade'],ic=px.get('ic'),p=px.get('p'),n=px.get('months_with_outcome')) if px else None).items() if v is not None}
+    _rd={r['id']:r for c in _bt['cards'] for r in c['readings']}
+    _eng={'sectors':'sectors','factors':'factors','stocks':'stocks','global':'global','commodities':'commodities',
+          'bonds':'fixed_income','carry':'carry','reits':'real_assets','property':'real_assets'}
+    for it in items:
+        m=it.get('model')
+        e={'GOLD':'gold','NIFTY50':'nifty','BTC':'btc'}.get(it['id']) or ('altcoins' if m=='crypto' else _eng.get(m))
+        if not e or e not in engine_grades: continue
+        it['bt']={'engine':e}
+        r=_rd.get(it['id']) if m in ('core','crypto','commodities') else None
+        if r and 'ic' in r:
+            it['bt']['reading']={k:r.get(k) for k in ('n','ic','halves','med_cheap','med_rich','up_cheap','up_rich','n_cheap','n_rich','from','to')}
+            if r.get('timing'): it['bt']['reading']['timing']=r['timing']
+except Exception as e: print('WARN research/backtest/results.json:',e)
 # ---- shared risk (board upgrade D9, research/independent-bets): which readings move together, and what a USD/INR,
 # repo or Brent shock would do to this one. Display only.
 try:
@@ -407,7 +433,7 @@ try:
             'cohort':(sb.get('cohorts') or [None])[-1],'cohorts':len(sb.get('cohorts') or []),'challenger_months':len((sb.get('challenger_ledger') or {}).get('months') or [])}
 except Exception as e: print('WARN prereg:',e)
 
-out={'prereg':prereg,'economy':economy,'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
+out={'engine_grades':engine_grades,'prereg':prereg,'economy':economy,'mood':mood_,'proxy_backtest':proxy,'track':track,'backtest':bt,'built_at':datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),'models':meta,'run_prices':run_prices,'prices':prices,'items':items,'assetClasses':ac,'parabolic':parabolic,'amfi':amfi,'nifty_gold':nifty_gold,'watchlist':watchlist,'size_rotation':size_rotation}
 os.makedirs(os.path.join(ROOT,'data'),exist_ok=True)
 json.dump(out,open(os.path.join(ROOT,'data','signals.json'),'w'),separators=(',',':'),allow_nan=False)
 print('signals.json:',len(items),'items;',{k:v['asof'] for k,v in meta.items()})
