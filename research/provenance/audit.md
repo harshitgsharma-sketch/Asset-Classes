@@ -1,4 +1,4 @@
-# Provenance audit (2027-01-01)
+# Provenance audit (2027-01-02)
 
 Written by `scripts/audit_provenance.py` on every refresh. Sources: `models/provenance/sources.csv`; one rule per input column: `models/provenance/ledger.csv`. A FAIL stops publishing.
 

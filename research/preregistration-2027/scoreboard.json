@@ -1,6 +1,6 @@
 {
  "about": "Scoreboard for the 2027 pre-registration (scripts/scoreboard.py). Display only.",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "freeze": {
   "changed": [
    "scripts/research/challengers.py"
@@ -26,14 +26,14 @@
    "n": 54,
    "graded": false,
    "in_test": false,
-   "rank_corr": 0.276,
-   "rank_corr_sectors": 0.292,
+   "rank_corr": 0.429,
+   "rank_corr_sectors": 0.332,
    "n_cheap": 12,
    "n_rich": 9,
-   "med_cheap": 0.0192,
-   "med_rich": 0.0335,
-   "med_all": 0.0134,
-   "gap": -0.0143
+   "med_cheap": -0.011,
+   "med_rich": 0.0353,
+   "med_all": -0.0073,
+   "gap": -0.0463
   }
  ],
  "challenger_ledger": {

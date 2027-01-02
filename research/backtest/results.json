@@ -1,6 +1,6 @@
 {
  "about": "Back-test harness report card (scripts/research/backtest.py). In-sample; display only.",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "cards": [
   {
    "engine": "gold",
@@ -374,10 +374,10 @@
      "from": "2021-11",
      "to": "2027-01",
      "n": 51,
-     "ic": -0.51,
+     "ic": -0.507,
      "halves": [
       -0.387,
-      -0.458
+      -0.445
      ],
      "n_cheap": 2,
      "n_rich": 10,
@@ -388,11 +388,11 @@
      "timing": {
       "months": 62,
       "avg_exposure": 0.62,
-      "cagr": 5.6,
-      "cagr_const": -6.7,
+      "cagr": 4.6,
+      "cagr_const": -7.3,
       "maxdd": -47.8,
       "maxdd_const": -50.3,
-      "cagr_hold": -18.6
+      "cagr_hold": -19.4
      }
     },
     {
@@ -404,7 +404,7 @@
      "ic": -0.683,
      "halves": [
       -0.671,
-      -0.651
+      -0.65
      ],
      "n_cheap": 13,
      "n_rich": 12,
@@ -415,11 +415,11 @@
      "timing": {
       "months": 62,
       "avg_exposure": 0.67,
-      "cagr": 9.9,
-      "cagr_const": 4.0,
+      "cagr": 9.1,
+      "cagr_const": 3.5,
       "maxdd": -55.9,
-      "maxdd_const": -59.4,
-      "cagr_hold": -5.6
+      "maxdd_const": -60.3,
+      "cagr_hold": -6.3
      }
     },
     {
@@ -442,11 +442,11 @@
      "timing": {
       "months": 62,
       "avg_exposure": 0.44,
-      "cagr": 8.4,
-      "cagr_const": 0.9,
-      "maxdd": -25.0,
-      "maxdd_const": -28.8,
-      "cagr_hold": -5.6
+      "cagr": 7.8,
+      "cagr_const": 0.6,
+      "maxdd": -27.1,
+      "maxdd_const": -29.9,
+      "cagr_hold": -6.3
      }
     },
     {
@@ -455,10 +455,10 @@
      "from": "2022-03",
      "to": "2027-01",
      "n": 47,
-     "ic": -0.352,
+     "ic": -0.344,
      "halves": [
       -0.515,
-      0.403
+      0.441
      ],
      "n_cheap": 15,
      "n_rich": 17,
@@ -469,18 +469,18 @@
      "timing": {
       "months": 58,
       "avg_exposure": 0.63,
-      "cagr": -9.0,
-      "cagr_const": 2.7,
+      "cagr": -10.0,
+      "cagr_const": 2.0,
       "maxdd": -84.5,
       "maxdd_const": -69.4,
-      "cagr_hold": -13.7
+      "cagr_hold": -14.6
      }
     }
    ],
    "summary": {
     "readings": 4,
     "months_with_outcome": 200,
-    "ic": -0.518,
+    "ic": -0.515,
     "p": 0.001,
     "p_wrong": 1.0,
     "med_cheap": 67.9,

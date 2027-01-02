@@ -1,6 +1,6 @@
 # Price audit
 
-Every Yahoo, World Bank and hand-rebuilt price history the engines read, checked month by month against a second, independent source. Written by `scripts/audit_prices.py`; updated 2027-01-01. Started after the altcoin month-ends turned out to be up to six days late (Yahoo had sent weekly bars).
+Every Yahoo, World Bank and hand-rebuilt price history the engines read, checked month by month against a second, independent source. Written by `scripts/audit_prices.py`; updated 2027-01-02. Started after the altcoin month-ends turned out to be up to six days late (Yahoo had sent weekly bars).
 
 **24 of 26 series agree** with their second source; 2 WARN, 0 FAIL, 0 could not be checked. Across input files, 11 of 11 shared columns agree.
 

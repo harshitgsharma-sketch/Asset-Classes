@@ -1,6 +1,6 @@
 # One back-test, all 13 engines
 
-Board upgrade #6. Method: `scripts/research/backtest.py`. Updated 2027-01-01. The same walk-forward tests for every engine whose score history exists: rank correlation of score with the next 12 months (the claim is negative: cheap before gains), tested against the score shifted in time; the sign in each half; the median 12-month result after a score of 35 or below against one above 65; and holding the asset by band against a constant holding at the same average exposure. Not investment advice.
+Board upgrade #6. Method: `scripts/research/backtest.py`. Updated 2027-01-02. The same walk-forward tests for every engine whose score history exists: rank correlation of score with the next 12 months (the claim is negative: cheap before gains), tested against the score shifted in time; the sign in each half; the median 12-month result after a score of 35 or below against one above 65; and holding the asset by band against a constant holding at the same average exposure. Not investment advice.
 
 **Read this first.** 5 of 13 engines can be tested on history in this repo, and all of them are **in-sample**: their cheap/rich lines and weights were set in 2026 knowing this history, so a pass is an upper bound. The first out-of-sample test is the [2027 pre-registration](../preregistration-2027/README.md). The other engines have two months of scores; each card says when a first test becomes possible.
 
@@ -61,10 +61,10 @@ Grades: **Evidence** = negative rank correlation with p < 0.05, right sign in bo
 
 | Reading | Months | Rank corr. | Halves | After ≤35 (up) | After >65 (up) | Band timing / same-exposure hold / buy and hold, a year | Worst fall, timing / hold |
 |---|---:|---:|---|---|---|---|---|
-| Ethereum | 51 | -0.51 | -0.39 / -0.46 | +20.5% (100% up, n 2) | -44.1% (0% up, n 10) | +5.6% / -6.7% / -18.6% (exposure 62%) | -48% / -50% |
-| XRP | 51 | -0.68 | -0.67 / -0.65 | +55.8% (92% up, n 13) | -42.4% (8% up, n 12) | +9.9% / +4.0% / -5.6% (exposure 67%) | -56% / -59% |
-| BNB | 51 | -0.51 | -0.79 / -0.23 | — (— up, n 0) | -5.6% (46% up, n 24) | +8.4% / +0.9% / -5.6% (exposure 44%) | -25% / -29% |
-| Solana | 47 | -0.35 | -0.52 / +0.40 | +319.7% (67% up, n 15) | +0.3% (53% up, n 17) | -9.0% / +2.7% / -13.7% (exposure 63%) | -84% / -69% |
+| Ethereum | 51 | -0.51 | -0.39 / -0.45 | +20.5% (100% up, n 2) | -44.1% (0% up, n 10) | +4.6% / -7.3% / -19.4% (exposure 62%) | -48% / -50% |
+| XRP | 51 | -0.68 | -0.67 / -0.65 | +55.8% (92% up, n 13) | -42.4% (8% up, n 12) | +9.1% / +3.5% / -6.3% (exposure 67%) | -56% / -60% |
+| BNB | 51 | -0.51 | -0.79 / -0.23 | — (— up, n 0) | -5.6% (46% up, n 24) | +7.8% / +0.6% / -6.3% (exposure 44%) | -27% / -30% |
+| Solana | 47 | -0.34 | -0.52 / +0.44 | +319.7% (67% up, n 15) | +0.3% (53% up, n 17) | -10.0% / +2.0% / -14.6% (exposure 63%) | -84% / -69% |
 
 ## Sector and size indices
 
